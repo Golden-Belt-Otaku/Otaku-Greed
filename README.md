@@ -1,0 +1,2 @@
+# Otaku-Greed
+Greed Software
