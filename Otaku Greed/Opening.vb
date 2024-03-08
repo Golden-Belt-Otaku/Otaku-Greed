@@ -1,0 +1,28 @@
+﻿Public Class Opening
+    Friend players(6) As String 'set players as a string array
+    Dim count As Integer = 0 'declare count as Integer
+
+    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
+        'add one to count
+        count += 1
+
+        'check if count is at 7
+        If count = 8 Then
+            RightToStay.Show()
+        Else
+            'perform annouce player
+            annoucePlayer()
+        End If
+    End Sub
+
+    Sub annoucePlayer()
+        Select Case count
+            Case < 7
+                'play theme song
+                My.Computer.Audio.Play(My.Resources.Background_Music, AudioPlayMode.BackgroundLoop)
+
+                'show openingscript
+                OpeningScript.Visible = True
+        End Select
+    End Sub
+End Class
