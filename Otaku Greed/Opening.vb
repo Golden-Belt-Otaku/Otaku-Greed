@@ -17,10 +17,16 @@
 
     Sub annoucePlayer()
         Select Case count
-            Case < 7
+            Case 0
+                'play opeining theme
+                My.Computer.Audio.Play(My.Resources.Ending_Theme, AudioPlayMode.Background)
+            Case 1
                 'play theme song
                 My.Computer.Audio.Play(My.Resources.Background_Music, AudioPlayMode.BackgroundLoop)
 
+                'show opening script
+                OpeningScript.Visible = True
+            Case 2 To 7
                 'show openingscript
                 OpeningScript.Visible = True
         End Select

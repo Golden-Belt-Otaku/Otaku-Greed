@@ -156,7 +156,6 @@
                 FirstHalfPlayerScreen.Player4.Text = FirstHalfPlayerScreen.team(3)
                 FirstHalfPlayerScreen.Player5.Text = FirstHalfPlayerScreen.team(5)
 
-
                 'open mainrules
                 MainRules.Show()
         End Select
