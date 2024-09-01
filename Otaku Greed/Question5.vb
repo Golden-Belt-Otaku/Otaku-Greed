@@ -1,7 +1,7 @@
 ﻿Public Class Question5
-    Dim choices(4) As String
     Dim answers(4) As String
     Dim answerChoice(4) As Integer
+    Dim officialAnswers(4) As Integer
     Dim seconds As Integer = 120
     Dim count As Integer = 0
     Dim answerCount As Integer = 0
@@ -20,23 +20,27 @@
         My.Computer.Audio.Play(My.Resources.Questions_5_and_8_Think_Cue, AudioPlayMode.BackgroundLoop)
 
         'Load Data
-        QuestionText1.Text = ""
-        QuestionText2.Text = ""
-        QuestionText3.Text = ""
-        Choice1.Text = ""
-        Choice2.Text = ""
-        Choice3.Text = ""
-        Choice4.Text = ""
-        Choice5.Text = ""
-        Choice6.Text = ""
-        answers(0) = ""
-        answers(1) = ""
-        answers(2) = ""
-        answers(3) = ""
+        QuestionText1.Text = "Which four of the following six"
+        QuestionText2.Text = "Real Life Characters played"
+        QuestionText3.Text = "Sword Art Online?"
+        Choice1.Text = "Alice Zuberg"
+        Choice2.Text = "Andrew Gilbert Mills"
+        Choice3.Text = "Kazuto Narusaka"
+        Choice4.Text = "Rika Shinozaki"
+        Choice5.Text = "Suguha Kirigaya"
+        Choice6.Text = "Asuna Yuuki"
+        answers(0) = "Andrew Gilbert Mills"
+        answers(1) = "Kazuto Narusaka"
+        answers(2) = "Rika Shinozaki"
+        answers(3) = "Asuna Yuuki"
         answerChoice(0) = 1
         answerChoice(1) = 2
         answerChoice(2) = 3
         answerChoice(3) = 4
+        officialAnswers(0) = 2
+        officialAnswers(1) = 3
+        officialAnswers(2) = 4
+        officialAnswers(3) = 6
     End Sub
 
     Private Sub MasterButton_Click(sender As Object, e As EventArgs) Handles MasterButton.Click
@@ -138,8 +142,8 @@
                 'Change to Show First Correct Answer
                 MasterButton.Text = "Show First Correct Answer"
             Case 9
-                Select Case choices(0)
-                    Case answers(0) Or answers(1) Or answers(2) Or answers(3)
+                Select Case answerChoice(0)
+                    Case officialAnswers(0) Or officialAnswers(1) Or officialAnswers(2) Or officialAnswers(3)
                         'perform correct
                         correct()
 
@@ -160,8 +164,8 @@
                         count = 12
                 End Select
             Case 10
-                Select Case choices(1)
-                    Case answers(0) Or answers(1) Or answers(2) Or answers(3)
+                Select Case answerChoice(1)
+                    Case officialAnswers(0) Or officialAnswers(1) Or officialAnswers(2) Or officialAnswers(3)
                         'perform correct
                         correct()
 
@@ -182,8 +186,8 @@
                         count = 12
                 End Select
             Case 11
-                Select Case choices(2)
-                    Case answers(0) Or answers(1) Or answers(2) Or answers(3)
+                Select Case answerChoice(2)
+                    Case officialAnswers(0) Or officialAnswers(1) Or officialAnswers(2) Or officialAnswers(3)
                         'perform correct
                         correct()
 
@@ -208,8 +212,8 @@
                         count = 12
                 End Select
             Case 12
-                Select Case choices(3)
-                    Case answers(0) Or answers(1) Or answers(2) Or answers(3)
+                Select Case answerChoice(3)
+                    Case officialAnswers(0) Or officialAnswers(1) Or officialAnswers(2) Or officialAnswers(3)
                         'perform correct
                         correct()
 
@@ -256,13 +260,13 @@
         'choice check
         Select Case answerCount
             Case 0
-                choices(0) = Choice1.Text
+                answerChoice(0) = 1
             Case 1
-                choices(1) = Choice1.Text
+                answerChoice(1) = 1
             Case 2
-                choices(2) = Choice1.Text
+                answerChoice(2) = 1
             Case 3
-                choices(3) = Choice1.Text
+                answerChoice(3) = 1
         End Select
 
         'add one to answerCount
@@ -287,13 +291,13 @@
         'choice check
         Select Case answerCount
             Case 0
-                choices(0) = Choice2.Text
+                answerChoice(0) = 2
             Case 1
-                choices(1) = Choice2.Text
+                answerChoice(1) = 2
             Case 2
-                choices(2) = Choice2.Text
+                answerChoice(2) = 2
             Case 3
-                choices(3) = Choice2.Text
+                answerChoice(3) = 2
         End Select
 
         'add one to answerCount
@@ -318,13 +322,13 @@
         'choice check
         Select Case answerCount
             Case 0
-                choices(0) = Choice3.Text
+                answerChoice(0) = 3
             Case 1
-                choices(1) = Choice3.Text
+                answerChoice(1) = 3
             Case 2
-                choices(2) = Choice3.Text
+                answerChoice(2) = 3
             Case 3
-                choices(3) = Choice3.Text
+                answerChoice(3) = 3
         End Select
 
         'add one to answerCount
@@ -349,13 +353,13 @@
         'choice check
         Select Case answerCount
             Case 0
-                choices(0) = Choice4.Text
+                answerChoice(0) = 4
             Case 1
-                choices(1) = Choice4.Text
+                answerChoice(1) = 4
             Case 2
-                choices(2) = Choice4.Text
+                answerChoice(2) = 4
             Case 3
-                choices(3) = Choice4.Text
+                answerChoice(3) = 4
         End Select
 
         'add one to answerCount
@@ -380,13 +384,13 @@
         'choice check
         Select Case answerCount
             Case 0
-                choices(0) = Choice5.Text
+                answerChoice(0) = 5
             Case 1
-                choices(1) = Choice5.Text
+                answerChoice(1) = 5
             Case 2
-                choices(2) = Choice5.Text
+                answerChoice(2) = 5
             Case 3
-                choices(3) = Choice5.Text
+                answerChoice(3) = 5
         End Select
 
         'add one to answerCount
@@ -411,13 +415,13 @@
         'choice check
         Select Case answerCount
             Case 0
-                choices(0) = Choice6.Text
+                answerChoice(0) = 6
             Case 1
-                choices(1) = Choice6.Text
+                answerChoice(1) = 6
             Case 2
-                choices(2) = Choice6.Text
+                answerChoice(2) = 6
             Case 3
-                choices(3) = Choice6.Text
+                answerChoice(3) = 6
         End Select
 
         'add one to answerCount
@@ -452,141 +456,141 @@
     Sub correct()
         Select Case count
             Case 9
-                Select Case choices(0)
-                    Case Choice1.Text
+                Select Case answerChoice(0)
+                    Case 1
                         'turn choice1 to green
                         Choice1.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to green
                         Choice2.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to green
                         Choice3.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to green
                         Choice4.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to green
                         Choice5.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to green
                         Choice6.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
                 End Select
             Case 10
-                Select Case choices(1)
-                    Case Choice1.Text
+                Select Case answerChoice(1)
+                    Case 1
                         'turn choice1 to green
                         Choice1.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to green
                         Choice2.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to green
                         Choice3.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to green
                         Choice4.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to green
                         Choice5.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to green
                         Choice6.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
                 End Select
             Case 11
-                Select Case choices(2)
-                    Case Choice1.Text
+                Select Case answerChoice(2)
+                    Case 1
                         'turn choice1 to green
                         Choice1.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to green
                         Choice2.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to green
                         Choice3.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to green
                         Choice4.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to green
                         Choice5.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to green
                         Choice6.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
                 End Select
             Case 12
-                Select Case choices(3)
-                    Case Choice1.Text
+                Select Case answerChoice(3)
+                    Case 1
                         'turn choice1 to green
                         Choice1.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to green
                         Choice2.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to green
                         Choice3.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to green
                         Choice4.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to green
                         Choice5.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to green
                         Choice6.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
                 End Select
             Case 13
-                Select Case answers(0)
-                    Case Choice1.Text
+                Select Case answerChoice(0)
+                    Case 1
                         'turn choice1 to green
                         Choice1.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to green
                         Choice2.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to green
                         Choice3.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to green
                         Choice4.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to green
                         Choice5.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to green
                         Choice6.BackColor = Color.Green
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
                 End Select
-
+            Case Else
                 Select Case answers(1)
                     Case Choice1.Text
                         'turn choice1 to green
@@ -673,271 +677,271 @@
     Sub incorrect()
         Select Case count
             Case 9
-                Select Case choices(0)
-                    Case Choice1.Text
+                Select Case answerChoice(0)
+                    Case 1
                         'turn choice1 to red
                         Choice1.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to red
                         Choice2.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to red
                         Choice3.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to red
                         Choice4.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to red
                         Choice5.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to red
                         Choice6.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
                 End Select
 
-                Select Case choices(1)
-                    Case Choice1.Text
+                Select Case answerChoice(1)
+                    Case 1
                         'turn choice1 to red
                         Choice1.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to red
                         Choice2.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to red
                         Choice3.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to red
                         Choice4.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to red
                         Choice5.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to red
                         Choice6.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
                 End Select
 
-                Select Case choices(2)
-                    Case Choice1.Text
+                Select Case answerChoice(2)
+                    Case 1
                         'turn choice1 to red
                         Choice1.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to red
                         Choice2.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to red
                         Choice3.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to red
                         Choice4.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to red
                         Choice5.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to red
                         Choice6.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
                 End Select
 
-                Select Case choices(3)
-                    Case Choice1.Text
+                Select Case answerChoice(3)
+                    Case 1
                         'turn choice1 to red
                         Choice1.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to red
                         Choice2.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to red
                         Choice3.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to red
                         Choice4.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to red
                         Choice5.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to red
                         Choice6.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
                 End Select
             Case 10
-                Select Case choices(1)
-                    Case Choice1.Text
+                Select Case answerChoice(1)
+                    Case 1
                         'turn choice1 to red
                         Choice1.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to red
                         Choice2.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to red
                         Choice3.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to red
                         Choice4.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to red
                         Choice5.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to red
                         Choice6.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
                 End Select
 
-                Select Case choices(2)
-                    Case Choice1.Text
+                Select Case answerChoice(2)
+                    Case 1
                         'turn choice1 to red
                         Choice1.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to red
                         Choice2.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to red
                         Choice3.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to red
                         Choice4.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to red
                         Choice5.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to red
                         Choice6.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
                 End Select
 
-                Select Case choices(3)
-                    Case Choice1.Text
+                Select Case answerChoice(3)
+                    Case 1
                         'turn choice1 to red
                         Choice1.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to red
                         Choice2.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to red
                         Choice3.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to red
                         Choice4.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to red
                         Choice5.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to red
                         Choice6.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
                 End Select
             Case 11
-                Select Case choices(2)
-                    Case Choice1.Text
+                Select Case answerChoice(2)
+                    Case 1
                         'turn choice1 to red
                         Choice1.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to red
                         Choice2.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to red
                         Choice3.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to red
                         Choice4.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to red
                         Choice5.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to red
                         Choice6.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
                 End Select
 
-                Select Case choices(3)
-                    Case Choice1.Text
+                Select Case answerChoice(3)
+                    Case 1
                         'turn choice1 to red
                         Choice1.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to red
                         Choice2.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to red
                         Choice3.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to red
                         Choice4.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to red
                         Choice5.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to red
                         Choice6.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
                 End Select
             Case 12
-                Select Case choices(3)
-                    Case Choice1.Text
+                Select Case answerChoice(3)
+                    Case 1
                         'turn choice1 to red
                         Choice1.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor
-                    Case Choice2.Text
+                    Case 2
                         'turn choice2 to red
                         Choice2.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor
-                    Case Choice3.Text
+                    Case 3
                         'turn choice3 to red
                         Choice3.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor
-                    Case Choice4.Text
+                    Case 4
                         'turn choice4 to red
                         Choice4.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor
-                    Case Choice5.Text
+                    Case 5
                         'turn choice5 to red
                         Choice5.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor
-                    Case Choice6.Text
+                    Case 6
                         'turn choice6 to red
                         Choice6.BackColor = Color.Red
                         Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor
@@ -952,7 +956,7 @@
         Dim wrongAnswerSelector As Integer
         Dim computer As New Random
 
-        Do Until wrongAnswerSelector <> answerChoice(0) And wrongAnswerSelector <> answerChoice(1) And wrongAnswerSelector <> answerChoice(2) And wrongAnswerSelector <> answerChoice(3)
+        Do Until wrongAnswerSelector <> officialAnswers(0) And wrongAnswerSelector <> officialAnswers(1) And wrongAnswerSelector <> officialAnswers(2) And wrongAnswerSelector <> officialAnswers(3)
             wrongAnswerSelector = computer.Next(1, 7)
         Loop
 

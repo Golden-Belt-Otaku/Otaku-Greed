@@ -16,14 +16,14 @@
 
         'Load Data
         QuestionText1.Text = ""
-        QuestionText2.Text = ""
+        QuestionText2.Text = "“"Tenchi Muyo! War on Geminar”" is known by what Japanese Name."
         QuestionText3.Text = ""
-        Choice1.Text = ""
-        Choice2.Text = ""
-        Choice3.Text = ""
-        Choice4.Text = ""
-        Choice5.Text = ""
-        answer = ""
+        Choice1.Text = "Tenchimuyō! U~indōzu-jō no sensō"
+        Choice2.Text = "Tenchimuyō! Locatations no sensō"
+        Choice3.Text = "Isekai no Seikishi Monogatari"
+        Choice4.Text = "Tenchimuyō! Tōmorokoshi no sensō"
+        Choice5.Text = "Tenchi Muyō! Ryōōki"
+        answer = "Isekai no Seikishi Monogatari"
     End Sub
 
     Private Sub MasterButton_Click(sender As Object, e As EventArgs) Handles MasterButton.Click

@@ -16,13 +16,13 @@
 
         'Load Data
         QuestionText1.Text = ""
-        QuestionText2.Text = ""
+        QuestionText2.Text = "Which California county is Anime Expo located?"
         QuestionText3.Text = ""
-        Choice1.Text = ""
-        Choice2.Text = ""
-        Choice3.Text = ""
-        Choice4.Text = ""
-        answer = ""
+        Choice1.Text = "Los Angeles"
+        Choice2.Text = "Orange"
+        Choice3.Text = "Kern"
+        Choice4.Text = "Little Tokyo"
+        answer = "Los Angeles"
     End Sub
 
     Private Sub MasterButton_Click(sender As Object, e As EventArgs) Handles MasterButton.Click

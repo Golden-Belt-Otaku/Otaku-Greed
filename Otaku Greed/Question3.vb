@@ -16,14 +16,14 @@
 
         'Load Data
         QuestionText1.Text = ""
-        QuestionText2.Text = ""
+        QuestionText2.Text = "Which anime has the theme song, ""Ash Like Snow""?"
         QuestionText3.Text = ""
-        Choice1.Text = ""
-        Choice2.Text = ""
-        Choice3.Text = ""
-        Choice4.Text = ""
-        Choice5.Text = ""
-        answer = ""
+        Choice1.Text = "Mobile Suit Gundam 00"
+        Choice2.Text = "Darker than Black"
+        Choice3.Text = "Madlax"
+        Choice4.Text = "Naruto"
+        Choice5.Text = "Noir"
+        answer = "Mobile Suit Gundam 00"
     End Sub
 
     Private Sub MasterButton_Click(sender As Object, e As EventArgs) Handles MasterButton.Click

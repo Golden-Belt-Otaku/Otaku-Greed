@@ -16,14 +16,14 @@
         My.Computer.Audio.Play(My.Resources.Question_2_Think_Cue, AudioPlayMode.Background)
 
         'Load Data
-        QuestionText1.Text = ""
-        QuestionText2.Text = ""
-        QuestionText3.Text = ""
-        Choice1.Text = ""
-        Choice2.Text = ""
-        Choice3.Text = ""
-        Choice4.Text = ""
-        answer = ""
+        QuestionText1.Text = "In Japanese, which is not a real color on"
+        QuestionText2.Text = "either the Shikon no Tama or the"
+        QuestionText3.Text = "Shikon no Tama Keychain?"
+        Choice1.Text = "Aka"
+        Choice2.Text = "Pinku"
+        Choice3.Text = "Burakku"
+        Choice4.Text = "Murasakino"
+        answer = "Aka"
     End Sub
 
     Private Sub MasterButton_Click(sender As Object, e As EventArgs) Handles MasterButton.Click
