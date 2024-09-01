@@ -1,11 +1,13 @@
 ﻿using System;
-using Microsoft.VisualBasic;
+using System.Media;
+using Otaku_Greed.My.Resources;
 
 namespace Otaku_Greed
 {
     public partial class FirstSafeHaven
     {
         private int count = 0;
+        private SoundPlayer player;
 
         public FirstSafeHaven()
         {
@@ -22,7 +24,8 @@ namespace Otaku_Greed
             Player5.Text = My.MyProject.Forms.FirstHalfPlayerScreen.Player5.Text;
 
             // play background music
-            My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.BackgroundLoop);
+            player = new SoundPlayer(Resources.Background_Music);
+            player.PlayLooping();
 
             // show Questions5and6PlayerScreen
             My.MyProject.Forms.Questions5and6PlayerScreen.Show();
@@ -43,8 +46,9 @@ namespace Otaku_Greed
                 case 2:
                     {
                         // cue terminator sound
-                        My.MyProject.Computer.Audio.Stop();
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Terminator_Theme, AudioPlayMode.Background);
+                        player.Stop();
+                        player= new SoundPlayer(Resources.Terminator_Theme);
+                        player.Play();
 
                         // Show Terminator Rules
                         Script.Text = "That's the sound of my friend, but for some of you, it might be your nightmare." + Environment.NewLine + "It's the sound of the Terminator. It gives one player" + Environment.NewLine + "a chance to eliminate another player and take his or her score. Once more," + Environment.NewLine + "the elimminated player's safety net will be removed." + Environment.NewLine + "The player can keep the team the way it is, but to sweeten the offer" + Environment.NewLine + "I'm going to offer the selected player ¥10,000, win or lose." + Environment.NewLine + "I'm going to activate the Terminator now.";

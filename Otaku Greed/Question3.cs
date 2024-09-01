@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Drawing;
-using Microsoft.VisualBasic;
+using System.Media;
+using Otaku_Greed.My.Resources;
 
 namespace Otaku_Greed
 {
@@ -11,6 +12,7 @@ namespace Otaku_Greed
         private int seconds = 60;
         private int count = 0;
         private string change = "No";
+        private SoundPlayer player;
 
         public Question3()
         {
@@ -24,8 +26,9 @@ namespace Otaku_Greed
             Player3.Text = My.MyProject.Forms.FiftyWon.Player3.Text;
 
             // plays question 3
-            My.MyProject.Computer.Audio.Stop();
-            My.MyProject.Computer.Audio.Play(My.Resources.Resources.Question_3_Think_Cue, AudioPlayMode.Background);
+            player.Stop();
+            player = new SoundPlayer(Resources.Question_3_Think_Cue);
+            player.Play();
 
             // Load Data
             QuestionText1.Text = "";
@@ -145,7 +148,7 @@ namespace Otaku_Greed
                 case 8:
                     {
                         // stop music
-                        My.MyProject.Computer.Audio.Stop();
+                        player.Stop();
 
                         if ((choice ?? "") == (answer ?? ""))
                         {
@@ -161,7 +164,8 @@ namespace Otaku_Greed
                             incorrect();
 
                             // play background music
-                            My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.Background);
+                            player = new SoundPlayer(Resources.Background_Music);
+                            player.PlayLooping();
                         }
 
                         break;
