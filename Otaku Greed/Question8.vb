@@ -572,7 +572,7 @@
             seconds -= 1
 
             'transfer to QuestionTime
-            Clock.Text = seconds
+            Clock.Text = Convert.ToString(seconds)
             Questions7and8PlayerScreen.Clock.Text = Clock.Text
         Else
             'stop QuestionClock
@@ -580,7 +580,7 @@
 
             'reset clock to ten seconds
             seconds = 10000
-            Clock.Text = seconds
+            Clock.Text = Convert.ToString(seconds)
             Questions7and8PlayerScreen.Clock.Text = Clock.Text
 
             'change background to red
@@ -600,7 +600,7 @@
             seconds -= 1
 
             'transfer to QuestionTime
-            Clock.Text = seconds
+            Clock.Text = Convert.ToString(seconds)
             Questions7and8PlayerScreen.Clock.Text = Clock.Text
         Else
             'stop QuestionClock

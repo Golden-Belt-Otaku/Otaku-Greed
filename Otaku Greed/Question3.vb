@@ -159,7 +159,8 @@
             QuestionClock.Stop()
 
             'reset clock to 30
-            Clock.Text = 30
+            seconds = 30
+            Clock.Text = Convert.ToString(seconds)
 
             'restart QuestionClock
             QuestionClock.Start()
@@ -227,7 +228,8 @@
             QuestionClock.Stop()
 
             'reset clock to 30
-            Clock.Text = 30
+            seconds = 30
+            Clock.Text = Convert.ToString(seconds)
 
             'restart QuestionClock
             QuestionClock.Start()
@@ -295,7 +297,8 @@
             QuestionClock.Stop()
 
             'reset clock to 30
-            Clock.Text = 30
+            seconds = 30
+            Clock.Text = Convert.ToString(seconds)
 
             'restart QuestionClock
             QuestionClock.Start()
@@ -363,7 +366,8 @@
             QuestionClock.Stop()
 
             'reset clock to 30
-            Clock.Text = 30
+            seconds = 30
+            Clock.Text = Convert.ToString(seconds)
 
             'restart QuestionClock
             QuestionClock.Start()
@@ -431,7 +435,8 @@
             QuestionClock.Stop()
 
             'reset clock to 30
-            Clock.Text = 30
+            seconds = 30
+            Clock.Text = Convert.ToString(seconds)
 
             'restart QuestionClock
             QuestionClock.Start()
@@ -489,7 +494,7 @@
             seconds -= 1
 
             'transfer to QuestionTime
-            Clock.Text = seconds
+            Clock.Text = Convert.ToString(seconds)
             FirstHalfPlayerScreen.Clock.Text = Clock.Text
         Else
             'stop QuestionClock

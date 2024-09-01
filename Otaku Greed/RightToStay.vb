@@ -17,37 +17,37 @@
         Dim random As New Random
         selection = random.Next(1, 7)
 
-        LabelA.Text = selection
+        LabelA.Text = Convert.ToString(selection)
 
         Do
             selection = random.Next(1, 7)
-        Loop Until selection <> LabelA.Text
+        Loop Until selection <> CInt(LabelA.Text)
 
-        LabelB.Text = selection
-
-        Do
-            selection = random.Next(1, 7)
-        Loop Until (selection <> LabelA.Text And selection <> LabelB.Text)
-
-        LabelC.Text = selection
+        LabelB.Text = Convert.ToString(selection)
 
         Do
             selection = random.Next(1, 7)
-        Loop Until (selection <> LabelA.Text And selection <> LabelB.Text And selection <> LabelC.Text)
+        Loop Until (selection <> CInt(LabelA.Text) And selection <> CInt(LabelB.Text))
 
-        LabelD.Text = selection
-
-        Do
-            selection = random.Next(1, 7)
-        Loop Until (selection <> LabelA.Text And selection <> LabelB.Text And selection <> LabelC.Text And selection <> LabelD.Text)
-
-        LabelE.Text = selection
+        LabelC.Text = Convert.ToString(selection)
 
         Do
             selection = random.Next(1, 7)
-        Loop Until (selection <> LabelA.Text And selection <> LabelB.Text And selection <> LabelC.Text And selection <> LabelD.Text And selection <> LabelE.Text)
+        Loop Until (selection <> CInt(LabelA.Text) And selection <> CInt(LabelB.Text) And selection <> CInt(LabelC.Text))
 
-        LabelF.Text = selection
+        LabelD.Text = Convert.ToString(selection)
+
+        Do
+            selection = random.Next(1, 7)
+        Loop Until (selection <> CInt(LabelA.Text) And selection <> CInt(LabelB.Text) And selection <> CInt(LabelC.Text) And selection <> CInt(LabelD.Text))
+
+        LabelE.Text = Convert.ToString(selection)
+
+        Do
+            selection = random.Next(1, 7)
+        Loop Until (selection <> CInt(LabelA.Text) And selection <> CInt(LabelB.Text) And selection <> CInt(LabelC.Text) And selection <> CInt(LabelD.Text) And selection <> CInt(LabelE.Text))
+
+        LabelF.Text = Convert.ToString(selection)
     End Sub
 
 
@@ -176,98 +176,98 @@
             FirstHalfPlayerScreen.RightToStayA.Text = LabelA.Text
 
             Select Case LabelA.Text
-                Case 1
+                Case "1"
                     Script.Text = "It’s Number 1. You are the team captain. " & Environment.NewLine & "Your seat at position number 1 in the center."
-                Case 2
+                Case "2"
                     Script.Text = "It’s Number 2. Your seat at position number 2 on the left of center."
-                Case 3
+                Case "3"
                     Script.Text = "It’s Number 3. Your seat at position number 3 on the far left."
-                Case 4
+                Case "4"
                     Script.Text = "It’s Number 4. Your seat at position number 4 on the right of center."
-                Case 5
+                Case "5"
                     Script.Text = "It’s Number 5. Your seat at position number 5 on the far left."
-                Case 6
+                Case "6"
                     Script.Text = "It’s Number 6. You are out of this Right to Stay Game."
             End Select
 
-            If LabelA.Text <> 6 Then
+            If LabelA.Text <> "6" Then
                 Select Case count
                     Case 1
                         Select Case LabelA.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(0)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(0)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(0)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(0)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(0)
                         End Select
                     Case 2
                         Select Case LabelA.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(1)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(1)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(1)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(1)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(1)
                         End Select
                     Case 3
                         Select Case LabelA.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(2)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(2)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(2)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(2)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(2)
                         End Select
                     Case 4
                         Select Case LabelA.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(3)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(3)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(3)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(3)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(3)
                         End Select
                     Case 5
                         Select Case LabelA.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(4)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(4)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(4)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(4)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(4)
                         End Select
                     Case 6
                         Select Case LabelA.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(5)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(5)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(5)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(5)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(5)
                         End Select
                 End Select
@@ -293,98 +293,98 @@
             FirstHalfPlayerScreen.RightToStayB.Text = LabelB.Text
 
             Select Case LabelB.Text
-                Case 1
+                Case "1"
                     Script.Text = "It’s Number 1. You are the team captain. " & Environment.NewLine & "Your seat at position number 1 in the center."
-                Case 2
+                Case "2"
                     Script.Text = "It’s Number 2. Your seat at position number 2 on the left of center."
-                Case 3
+                Case "3"
                     Script.Text = "It’s Number 3. Your seat at position number 3 on the far left."
-                Case 4
+                Case "4"
                     Script.Text = "It’s Number 4. Your seat at position number 4 on the right of center."
-                Case 5
+                Case "5"
                     Script.Text = "It’s Number 5. Your seat at position number 5 on the far left."
-                Case 6
+                Case "6"
                     Script.Text = "It’s Number 6. You are out of this Right to Stay Game."
             End Select
 
-            If LabelB.Text <> 6 Then
+            If LabelB.Text <> "6" Then
                 Select Case count
                     Case 1
                         Select Case LabelB.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(0)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(0)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(0)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(0)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(0)
                         End Select
                     Case 2
                         Select Case LabelB.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(1)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(1)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(1)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(1)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(1)
                         End Select
                     Case 3
                         Select Case LabelB.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(2)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(2)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(2)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(2)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(2)
                         End Select
                     Case 4
                         Select Case LabelB.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(3)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(3)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(3)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(3)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(3)
                         End Select
                     Case 5
                         Select Case LabelB.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(4)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(4)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(4)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(4)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(4)
                         End Select
                     Case 6
                         Select Case LabelB.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(5)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(5)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(5)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(5)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(5)
                         End Select
                 End Select
@@ -410,99 +410,99 @@
             FirstHalfPlayerScreen.RightToStayC.Text = LabelC.Text
 
             Select Case LabelC.Text
-                Case 1
+                Case "1"
                     Script.Text = "It’s Number 1. You are the team captain. " & Environment.NewLine & "Your seat at position number 1 in the center."
-                Case 2
+                Case "2"
                     Script.Text = "It’s Number 2. Your seat at position number 2 on the left of center."
-                Case 3
+                Case "3"
                     Script.Text = "It’s Number 3. Your seat at position number 3 on the far left."
-                Case 4
+                Case "4"
                     Script.Text = "It’s Number 4. Your seat at position number 4 on the right of center."
-                Case 5
+                Case "5"
                     Script.Text = "It’s Number 5. Your seat at position number 5 on the far left."
-                Case 6
+                Case "6"
                     Script.Text = "It’s Number 6. You are out of this Right to Stay Game."
             End Select
 
 
-            If LabelC.Text <> 6 Then
+            If LabelC.Text <> "6" Then
                 Select Case count
                     Case 1
                         Select Case LabelC.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(0)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(0)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(0)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(0)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(0)
                         End Select
                     Case 2
                         Select Case LabelC.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(1)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(1)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(1)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(1)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(1)
                         End Select
                     Case 3
                         Select Case LabelC.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(2)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(2)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(2)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(2)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(2)
                         End Select
                     Case 4
                         Select Case LabelC.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(3)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(3)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(3)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(3)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(3)
                         End Select
                     Case 5
                         Select Case LabelC.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(4)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(4)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(4)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(4)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(4)
                         End Select
                     Case 6
                         Select Case LabelC.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(5)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(5)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(5)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(5)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(5)
                         End Select
                 End Select
@@ -528,99 +528,99 @@
             FirstHalfPlayerScreen.RightToStayD.Text = LabelD.Text
 
             Select Case LabelD.Text
-                Case 1
+                Case "1"
                     Script.Text = "It’s Number 1. You are the team captain. " & Environment.NewLine & "Your seat at position number 1 in the center."
-                Case 2
+                Case "2"
                     Script.Text = "It’s Number 2. Your seat at position number 2 on the left of center."
-                Case 3
+                Case "3"
                     Script.Text = "It’s Number 3. Your seat at position number 3 on the far left."
-                Case 4
+                Case "4"
                     Script.Text = "It’s Number 4. Your seat at position number 4 on the right of center."
-                Case 5
+                Case "5"
                     Script.Text = "It’s Number 5. Your seat at position number 5 on the far left."
-                Case 6
+                Case "6"
                     Script.Text = "It’s Number 6. You are out of this Right to Stay Game."
             End Select
 
 
-            If LabelD.Text <> 6 Then
+            If LabelD.Text <> "6" Then
                 Select Case count
                     Case 1
                         Select Case LabelD.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(0)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(0)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(0)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(0)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(0)
                         End Select
                     Case 2
                         Select Case LabelD.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(1)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(1)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(1)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(1)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(1)
                         End Select
                     Case 3
                         Select Case LabelD.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(2)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(2)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(2)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(2)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(2)
                         End Select
                     Case 4
                         Select Case LabelD.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(3)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(3)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(3)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(3)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(3)
                         End Select
                     Case 5
                         Select Case LabelD.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(4)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(4)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(4)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(4)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(4)
                         End Select
                     Case 6
                         Select Case LabelD.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(5)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(5)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(5)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(5)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(5)
                         End Select
                 End Select
@@ -646,98 +646,98 @@
             FirstHalfPlayerScreen.RightToStayE.Text = LabelE.Text
 
             Select Case LabelE.Text
-                Case 1
+                Case "1"
                     Script.Text = "It’s Number 1. You are the team captain. " & Environment.NewLine & "Your seat at position number 1 in the center."
-                Case 2
+                Case "2"
                     Script.Text = "It’s Number 2. Your seat at position number 2 on the left of center."
-                Case 3
+                Case "3"
                     Script.Text = "It’s Number 3. Your seat at position number 3 on the far left."
-                Case 4
+                Case "4"
                     Script.Text = "It’s Number 4. Your seat at position number 4 on the right of center."
-                Case 5
+                Case "5"
                     Script.Text = "It’s Number 5. Your seat at position number 5 on the far left."
-                Case 6
+                Case "6"
                     Script.Text = "It’s Number 6. You are out of this Right to Stay Game."
             End Select
 
-            If LabelE.Text <> 6 Then
+            If LabelE.Text <> "6" Then
                 Select Case count
                     Case 1
                         Select Case LabelE.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(0)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(0)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(0)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(0)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(0)
                         End Select
                     Case 2
                         Select Case LabelE.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(1)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(1)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(1)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(1)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(1)
                         End Select
                     Case 3
                         Select Case LabelE.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(2)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(2)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(2)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(2)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(2)
                         End Select
                     Case 4
                         Select Case LabelE.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(3)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(3)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(3)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(3)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(3)
                         End Select
                     Case 5
                         Select Case LabelE.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(4)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(4)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(4)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(4)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(4)
                         End Select
                     Case 6
                         Select Case LabelE.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(5)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(5)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(5)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(5)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(5)
                         End Select
                 End Select
@@ -763,98 +763,98 @@
             FirstHalfPlayerScreen.RightToStayF.Text = LabelF.Text
 
             Select Case LabelF.Text
-                Case 1
+                Case "1"
                     Script.Text = "It’s Number 1. You are the team captain. " & Environment.NewLine & "Your seat at position number 1 in the center."
-                Case 2
+                Case "2"
                     Script.Text = "It’s Number 2. Your seat at position number 2 on the left of center."
-                Case 3
+                Case "3"
                     Script.Text = "It’s Number 3. Your seat at position number 3 on the far left."
-                Case 4
+                Case "4"
                     Script.Text = "It’s Number 4. Your seat at position number 4 on the right of center."
-                Case 5
+                Case "5"
                     Script.Text = "It’s Number 5. Your seat at position number 5 on the far left."
-                Case 6
+                Case "6"
                     Script.Text = "It’s Number 6. You are out of this Right to Stay Game."
             End Select
 
-            If LabelF.Text <> 6 Then
+            If LabelF.Text <> "6" Then
                 Select Case count
                     Case 1
                         Select Case LabelF.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(0)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(0)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(0)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(0)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(0)
                         End Select
                     Case 2
                         Select Case LabelF.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(1)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(1)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(1)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(1)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(1)
                         End Select
                     Case 3
                         Select Case LabelF.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(2)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(2)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(2)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(2)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(2)
                         End Select
                     Case 4
                         Select Case LabelF.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(3)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(3)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(3)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(3)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(3)
                         End Select
                     Case 5
                         Select Case LabelF.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(4)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(4)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(4)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(4)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(4)
                         End Select
                     Case 6
                         Select Case LabelF.Text
-                            Case 1
+                            Case "1"
                                 FirstHalfPlayerScreen.team(0) = players(5)
-                            Case 2
+                            Case "2"
                                 FirstHalfPlayerScreen.team(1) = players(5)
-                            Case 3
+                            Case "3"
                                 FirstHalfPlayerScreen.team(2) = players(5)
-                            Case 4
+                            Case "4"
                                 FirstHalfPlayerScreen.team(3) = players(5)
-                            Case 5
+                            Case "5"
                                 FirstHalfPlayerScreen.team(4) = players(5)
                         End Select
                 End Select

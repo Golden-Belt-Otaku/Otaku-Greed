@@ -482,7 +482,7 @@
             seconds -= 1
 
             'transfer to QuestionTime
-            Clock.Text = seconds
+            Clock.Text = Convert.ToString(seconds)
             Questions5and6PlayerScreen.Clock.Text = Clock.Text
         Else
             'stop QuestionClock
