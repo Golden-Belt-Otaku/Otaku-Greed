@@ -1,6 +1,6 @@
 ﻿using System;
 using System.Drawing;
-using Microsoft.VisualBasic;
+using Otaku_Greed.My.Resources;
 
 namespace Otaku_Greed
 {
@@ -23,8 +23,8 @@ namespace Otaku_Greed
             Player5.Text = My.MyProject.Forms.FirstHalfPlayerScreen.Player5.Text;
 
             // play background music
-            My.MyProject.Computer.Audio.Stop();
-            My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.BackgroundLoop);
+            System.Media.SoundPlayer player = new System.Media.SoundPlayer(Resources.Background_Music);
+            player.PlayLooping();
 
             // hide Right To Stay
             My.MyProject.Forms.RightToStay.Hide();
@@ -65,7 +65,7 @@ namespace Otaku_Greed
                         Money2.BackColor = Color.Green;
                         Money2.ForeColor = Color.White;
 
-                        Script.Text = "Then, it goes by ¥25,000 increments and $5 Crunchyroll" + Environment.NewLine + "Gift Card increments to ¥100,000 and $25 Crunchyroll Gift Card" + Environment.NewLine + "which is the first of two safe havens in Otaku Greed.";
+                        Script.Text = "Then, it goes by ¥25,000 increments" + Environment.NewLine + "increments to ¥100,000 and $20 Crunchyroll Gift Card" + Environment.NewLine + "which is the first of two safe havens in Otaku Greed.";
                         break;
                     }
                 case 4:
@@ -90,7 +90,7 @@ namespace Otaku_Greed
                         Money5.BackColor = Color.Green;
                         Money5.ForeColor = Color.White;
 
-                        Script.Text = "... ¥200,000 which results in a $30 Crunchyroll Gift Card" + Environment.NewLine + "for each surviving member. Then, the value goes to ...";
+                        Script.Text = "... ¥200,000 which results in a $25 Crunchyroll Gift Card" + Environment.NewLine + "for each surviving member. Then, the value goes to ...";
                         break;
                     }
                 case 7:
@@ -99,7 +99,7 @@ namespace Otaku_Greed
                         Money6.BackColor = Color.Green;
                         Money6.ForeColor = Color.White;
 
-                        Script.Text = "... ¥500,000 which results in a $40 Crunchyroll Gift Card" + Environment.NewLine + "for each surviving member which is the final" + Environment.NewLine + "of the two safe havens in Otaku Greed. The value doubles to ...";
+                        Script.Text = "... ¥500,000 which results in a $30 Crunchyroll Gift Card" + Environment.NewLine + "for each surviving member which is the final" + Environment.NewLine + "of the two safe havens in Otaku Greed. The value doubles to ...";
                         break;
                     }
                 case 8:
@@ -108,7 +108,7 @@ namespace Otaku_Greed
                         Money7.BackColor = Color.Green;
                         Money7.ForeColor = Color.White;
 
-                        Script.Text = "... ¥1,000,000 which results in a $50 Crunchyroll Gift Card" + Environment.NewLine + " for each surviving member. The value for both the question and the Crunchyroll Gift Card doubles to ...";
+                        Script.Text = "... ¥1,000,000 which results in a $35 Crunchyroll Gift Card" + Environment.NewLine + " for each surviving member. The value for both the question doubles to ...";
                         break;
                     }
                 case 9:
@@ -117,7 +117,7 @@ namespace Otaku_Greed
                         Money8.BackColor = Color.Gold;
                         Money8.ForeColor = Color.White;
 
-                        Script.Text = "... ¥2,000,000 and $100 respectively for each surviving member.";
+                        Script.Text = "... ¥2,000,000 and a $50 Crunchyroll Gift Card respectively for each surviving member.";
                         break;
                     }
                 case 10:

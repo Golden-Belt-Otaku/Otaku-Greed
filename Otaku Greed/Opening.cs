@@ -1,5 +1,5 @@
-﻿using System;
-using Microsoft.VisualBasic;
+﻿using Otaku_Greed.My.Resources;
+using System;
 
 namespace Otaku_Greed
 {
@@ -37,13 +37,16 @@ namespace Otaku_Greed
                 case 0:
                     {
                         // play opeining theme
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Ending_Theme, AudioPlayMode.Background);
+                        System.Media.SoundPlayer player = new System.Media.SoundPlayer(Resources.Ending_Theme);
+                        player.Play();
                         break;
                     }
                 case 1:
                     {
                         // play theme song
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.BackgroundLoop);
+                        // play the question Transiton Music
+                        System.Media.SoundPlayer player = new System.Media.SoundPlayer(Resources.Background_Music);
+                        player.PlayLooping();
 
                         // show opening script
                         OpeningScript.Visible = true;

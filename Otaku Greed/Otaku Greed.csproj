@@ -1,41 +1,27 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
-    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{DE2CECCC-1F08-002F-19B4-F35DE7B1B835}</ProjectGuid>
+    <TargetFramework>net8.0-windows</TargetFramework>
     <OutputType>WinExe</OutputType>
     <StartupObject>Otaku_Greed.My.MyApplication</StartupObject>
     <RootNamespace>Otaku_Greed</RootNamespace>
-    <AssemblyName>Otaku Greed</AssemblyName>
-    <FileAlignment>512</FileAlignment>
     <MyType>WindowsForms</MyType>
-    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
-    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
-    <Deterministic>true</Deterministic>
     <DefaultItemExcludes>$(DefaultItemExcludes);$(ProjectDir)**\*.vb</DefaultItemExcludes>
     <LangVersion>latest</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
-    <PlatformTarget>AnyCPU</PlatformTarget>
-    <DebugSymbols>true</DebugSymbols>
-    <DebugType>full</DebugType>
-    <OutputPath>bin\Debug\</OutputPath>
     <DocumentationFile>bin\Debug\Otaku Greed.xml</DocumentationFile>
-    <NoWarn></NoWarn>
+    <NoWarn>
+    </NoWarn>
     <WarningsAsErrors>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036</WarningsAsErrors>
-    <DefineConstants>TRACE;DEBUG</DefineConstants>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
-    <PlatformTarget>AnyCPU</PlatformTarget>
-    <DebugType>pdbonly</DebugType>
-    <Optimize>true</Optimize>
-    <OutputPath>bin\Release\</OutputPath>
     <DocumentationFile>bin\Release\Otaku Greed.xml</DocumentationFile>
-    <NoWarn></NoWarn>
+    <NoWarn>
+    </NoWarn>
     <WarningsAsErrors>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036</WarningsAsErrors>
-    <DefineConstants>TRACE</DefineConstants>
   </PropertyGroup>
   <PropertyGroup>
     <OptionExplicit>On</OptionExplicit>
@@ -48,20 +34,12 @@
   </PropertyGroup>
   <PropertyGroup>
     <OptionInfer>Off</OptionInfer>
+    <AssemblyTitle>Otaku Greed</AssemblyTitle>
+    <Product>Otaku Greed</Product>
+    <Copyright>Copyright ©  2023</Copyright>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
   </PropertyGroup>
-  <ItemGroup>
-    <Reference Include="Microsoft.VisualBasic" />
-    <Reference Include="System" />
-    <Reference Include="System.Data" />
-    <Reference Include="System.Deployment" />
-    <Reference Include="System.Drawing" />
-    <Reference Include="System.Windows.Forms" />
-    <Reference Include="System.Xml" />
-    <Reference Include="System.Core" />
-    <Reference Include="System.Xml.Linq" />
-    <Reference Include="System.Data.DataSetExtensions" />
-    <Reference Include="System.Net.Http" />
-  </ItemGroup>
   <ItemGroup>
     <Import Include="Microsoft.VisualBasic" />
     <Import Include="System" />
@@ -76,353 +54,20 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="My Project\MyNamespace.Dynamic.Designer.cs" />
-    <Compile Include="My Project\MyNamespace.Static.1.Designer.cs" />
-    <Compile Include="My Project\MyNamespace.Static.2.Designer.cs" />
-    <Compile Include="My Project\MyNamespace.Static.3.Designer.cs" />
-    <Compile Include="FiftyWon.Designer.cs">
-      <DependentUpon>FiftyWon.cs</DependentUpon>
-    </Compile>
-    <Compile Include="FiftyWon.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FinalChoice.Designer.cs">
-      <DependentUpon>FinalChoice.cs</DependentUpon>
-    </Compile>
-    <Compile Include="FinalChoice.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FirstSafeHaven.Designer.cs">
-      <DependentUpon>FirstSafeHaven.cs</DependentUpon>
-    </Compile>
-    <Compile Include="FirstSafeHaven.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="MainRules.Designer.cs">
-      <DependentUpon>MainRules.cs</DependentUpon>
-    </Compile>
-    <Compile Include="MainRules.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Opening.Designer.cs">
-      <DependentUpon>Opening.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Opening.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FirstHalfPlayerScreen.Designer.cs">
-      <DependentUpon>FirstHalfPlayerScreen.cs</DependentUpon>
-    </Compile>
-    <Compile Include="FirstHalfPlayerScreen.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="PostScript.Designer.cs">
-      <DependentUpon>PostScript.cs</DependentUpon>
-    </Compile>
-    <Compile Include="PostScript.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Question1.Designer.cs">
-      <DependentUpon>Question1.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Question1.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Question2.Designer.cs">
-      <DependentUpon>Question2.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Question2.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Question3.Designer.cs">
-      <DependentUpon>Question3.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Question3.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Question4.Designer.cs">
-      <DependentUpon>Question4.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Question4.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Question5.Designer.cs">
-      <DependentUpon>Question5.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Question5.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Question6.Designer.cs">
-      <DependentUpon>Question6.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Question6.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Question7.Designer.cs">
-      <DependentUpon>Question7.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Question7.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Question8.Designer.cs">
-      <DependentUpon>Question8.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Question8.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Questions7and8PlayerScreen.Designer.cs">
-      <DependentUpon>Questions7and8PlayerScreen.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Questions7and8PlayerScreen.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="RightToStay.Designer.cs">
-      <DependentUpon>RightToStay.cs</DependentUpon>
-    </Compile>
-    <Compile Include="RightToStay.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Questions5and6PlayerScreen.Designer.cs">
-      <DependentUpon>Questions5and6PlayerScreen.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Questions5and6PlayerScreen.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="SecondSafeHaven.Designer.cs">
-      <DependentUpon>SecondSafeHaven.cs</DependentUpon>
-    </Compile>
-    <Compile Include="SecondSafeHaven.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="SeventyFiveWon.Designer.cs">
-      <DependentUpon>SeventyFiveWon.cs</DependentUpon>
-    </Compile>
-    <Compile Include="SeventyFiveWon.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Terminator1.Designer.cs">
-      <DependentUpon>Terminator1.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Terminator1.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Terminator2.Designer.cs">
-      <DependentUpon>Terminator2.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Terminator2.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Terminator3.Designer.cs">
-      <DependentUpon>Terminator3.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Terminator3.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="TwentyFiveWon.Designer.cs">
-      <DependentUpon>TwentyFiveWon.cs</DependentUpon>
-    </Compile>
-    <Compile Include="TwentyFiveWon.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="TwoHundrandWon.Designer.cs">
-      <DependentUpon>TwoHundrandWon.cs</DependentUpon>
-    </Compile>
-    <Compile Include="TwoHundrandWon.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Victory.Designer.cs">
-      <DependentUpon>Victory.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Victory.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Welcome.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Welcome.Designer.cs">
-      <DependentUpon>Welcome.cs</DependentUpon>
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="My Project\AssemblyInfo.cs" />
-    <Compile Include="My Project\Application.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Application.myapp</DependentUpon>
-      <DesignTime>True</DesignTime>
-    </Compile>
-    <Compile Include="Resources.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>Resources.resx</DependentUpon>
-    </Compile>
-    <Compile Include="My Project\Settings.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Settings.settings</DependentUpon>
-      <DesignTimeSharedInput>True</DesignTimeSharedInput>
-    </Compile>
-  </ItemGroup>
-  <ItemGroup>
-    <EmbeddedResource Include="FiftyWon.resx">
-      <DependentUpon>FiftyWon.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="FinalChoice.resx">
-      <DependentUpon>FinalChoice.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="FirstSafeHaven.resx">
-      <DependentUpon>FirstSafeHaven.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="MainRules.resx">
-      <DependentUpon>MainRules.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Opening.resx">
-      <DependentUpon>Opening.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="FirstHalfPlayerScreen.resx">
-      <DependentUpon>FirstHalfPlayerScreen.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="PostScript.resx">
-      <DependentUpon>PostScript.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Question1.resx">
-      <DependentUpon>Question1.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Question2.resx">
-      <DependentUpon>Question2.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Question3.resx">
-      <DependentUpon>Question3.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Question4.resx">
-      <DependentUpon>Question4.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Question5.resx">
-      <DependentUpon>Question5.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Question6.resx">
-      <DependentUpon>Question6.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Question7.resx">
-      <DependentUpon>Question7.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Question8.resx">
-      <DependentUpon>Question8.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Questions7and8PlayerScreen.resx">
-      <DependentUpon>Questions7and8PlayerScreen.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="RightToStay.resx">
-      <DependentUpon>RightToStay.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Questions5and6PlayerScreen.resx">
-      <DependentUpon>Questions5and6PlayerScreen.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="SecondSafeHaven.resx">
-      <DependentUpon>SecondSafeHaven.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="SeventyFiveWon.resx">
-      <DependentUpon>SeventyFiveWon.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Terminator1.resx">
-      <DependentUpon>Terminator1.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Terminator2.resx">
-      <DependentUpon>Terminator2.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Terminator3.resx">
-      <DependentUpon>Terminator3.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="TwentyFiveWon.resx">
-      <DependentUpon>TwentyFiveWon.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="TwoHundrandWon.resx">
-      <DependentUpon>TwoHundrandWon.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Victory.resx">
-      <DependentUpon>Victory.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Welcome.resx">
-      <DependentUpon>Welcome.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Resources.resx">
-      <Generator>ResXFileCodeGenerator</Generator>
-      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
-      <CustomToolNamespace>Otaku_Greed.My.Resources</CustomToolNamespace>
-      <SubType>Designer</SubType>
-    </EmbeddedResource>
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="My Project\Application.myapp">
+    <None Update="My Project\Application.myapp">
       <Generator>MyApplicationCodeGenerator</Generator>
       <LastGenOutput>Application.Designer.cs</LastGenOutput>
     </None>
-    <None Include="My Project\Settings.settings">
-      <Generator>SettingsSingleFileGenerator</Generator>
-      <CustomToolNamespace>Otaku_Greed.My</CustomToolNamespace>
-      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
-    </None>
-    <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\Otaku Greed %28Software%29.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\1M JPY Think Cue.wav" />
+    <PackageReference Include="Microsoft.VisualBasic" Version="10.3.0" />
+    <PackageReference Include="Microsoft.Windows.Compatibility" Version="8.0.8" />
+    <PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\25,000 JPY Think Cue.wav" />
+    <EmbeddedResource Remove="My Project\Resources.resx" />
   </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\50,000 JPY Think Cue.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\75,000 JPY Think Cue.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\100,000 JPY Think Cue.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\200,000 JPY &amp; 2M JPYJackpot Think Cue.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\500,000 JPY Think Cue.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Background Music.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Final Choice.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Question 1 Think Cue.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Question 2 Think Cue.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Question 3 Think Cue.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Question 4 Think Cue.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Question 6 Think Cue.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Question 7 Think Cue.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Questions 5 and 8 Think Cue.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Right to Stay.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Terminator Cue.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Terminator Theme.wav" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Ending Theme.wav" />
-  </ItemGroup>
-  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

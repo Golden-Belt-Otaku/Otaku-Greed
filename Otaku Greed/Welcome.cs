@@ -1,4 +1,6 @@
-﻿using System;
+﻿using Otaku_Greed.My.Resources;
+using System;
+using System.Windows.Forms;
 
 namespace Otaku_Greed
 {

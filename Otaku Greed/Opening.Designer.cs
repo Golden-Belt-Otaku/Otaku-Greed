@@ -35,26 +35,28 @@ namespace Otaku_Greed
         [DebuggerStepThrough()]
         private void InitializeComponent()
         {
-            var resources = new System.ComponentModel.ComponentResourceManager(typeof(Opening));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Opening));
             Button1 = new Button();
-            Button1.Click += new EventHandler(Button1_Click);
             OpeningScript = new Label();
             SuspendLayout();
             // 
             // Button1
             // 
-            Button1.Location = new Point(819, 479);
+            Button1.Location = new Point(955, 553);
+            Button1.Margin = new Padding(4, 3, 4, 3);
             Button1.Name = "Button1";
-            Button1.Size = new Size(146, 23);
+            Button1.Size = new Size(170, 27);
             Button1.TabIndex = 0;
             Button1.Text = "Next";
             Button1.UseVisualStyleBackColor = true;
+            Button1.Click += Button1_Click;
             // 
             // OpeningScript
             // 
             OpeningScript.AutoSize = true;
-            OpeningScript.Font = new Font("Microsoft Sans Serif", 27.75f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            OpeningScript.Location = new Point(-7, 26);
+            OpeningScript.Font = new Font("Microsoft Sans Serif", 27.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            OpeningScript.Location = new Point(13, 30);
+            OpeningScript.Margin = new Padding(4, 0, 4, 0);
             OpeningScript.Name = "OpeningScript";
             OpeningScript.Size = new Size(946, 336);
             OpeningScript.TabIndex = 1;
@@ -63,16 +65,16 @@ namespace Otaku_Greed
             // 
             // Opening
             // 
-            AutoScaleDimensions = new SizeF(6.0f, 13.0f);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1008, 537);
+            ClientSize = new Size(1176, 620);
             Controls.Add(OpeningScript);
             Controls.Add(Button1);
+            Margin = new Padding(4, 3, 4, 3);
             Name = "Opening";
             Text = "Opening";
             ResumeLayout(false);
             PerformLayout();
-
         }
 
         internal Button Button1;

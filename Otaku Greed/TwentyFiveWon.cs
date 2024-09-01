@@ -1,11 +1,13 @@
 ﻿using System;
-using Microsoft.VisualBasic;
+using System.Media;
+using Otaku_Greed.My.Resources;
 
 namespace Otaku_Greed
 {
     public partial class TwentyFiveWon
     {
         private int count = 0;
+        private SoundPlayer player;
 
         public TwentyFiveWon()
         {
@@ -22,7 +24,8 @@ namespace Otaku_Greed
             Player5.Text = My.MyProject.Forms.FirstHalfPlayerScreen.Player5.Text;
 
             // play background music
-            My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.BackgroundLoop);
+            player = new SoundPlayer(Resources.Background_Music);
+            player.PlayLooping();
         }
 
         private void EndGame_Click(object sender, EventArgs e)

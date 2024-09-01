@@ -1,6 +1,6 @@
 ﻿using System;
-using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
+using Otaku_Greed.My.Resources;
 
 namespace Otaku_Greed
 {
@@ -19,8 +19,8 @@ namespace Otaku_Greed
         private void RightToStay_Load(object sender, EventArgs e)
         {
             // Play Right to Stay Music
-            My.MyProject.Computer.Audio.Stop();
-            My.MyProject.Computer.Audio.Play(My.Resources.Resources.Right_to_Stay, AudioPlayMode.BackgroundLoop);
+            System.Media.SoundPlayer player = new System.Media.SoundPlayer(Resources.Right_to_Stay);
+            player.PlayLooping();
         }
 
         private void Script_Click(object sender, EventArgs e)
