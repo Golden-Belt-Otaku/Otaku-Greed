@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Drawing;
-using Microsoft.VisualBasic;
+using System.Media;
+using Otaku_Greed.My.Resources;
 
 namespace Otaku_Greed
 {
@@ -9,6 +10,7 @@ namespace Otaku_Greed
         private int count = 0;
         private int players;
         private int selector = 0;
+        private SoundPlayer player;
 
         public Terminator3()
         {
@@ -38,7 +40,8 @@ namespace Otaku_Greed
             if (players == 5)
             {
                 // play Terminator Selection cue
-                My.MyProject.Computer.Audio.Play(My.Resources.Resources.Terminator_Cue, AudioPlayMode.WaitToComplete);
+                player = new SoundPlayer(Resources.Terminator_Cue);
+                player.PlaySync();
 
                 // perform random selection
                 var TerminatorChallenger = new Random();
@@ -49,7 +52,8 @@ namespace Otaku_Greed
                 while (string.IsNullOrEmpty(Player2.Text) | string.IsNullOrEmpty(Player3.Text) | string.IsNullOrEmpty(Player4.Text) | string.IsNullOrEmpty(Player5.Text))
                 {
                     // play Terminator Selection cue
-                    My.MyProject.Computer.Audio.Play(My.Resources.Resources.Terminator_Cue, AudioPlayMode.WaitToComplete);
+                    player = new SoundPlayer(Resources.Terminator_Cue);
+                    player.PlaySync();
 
                     // perform random selection
                     var TerminatorChallenger = new Random();
@@ -125,7 +129,8 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions5and6PlayerScreen.Player1.BackColor = Player1.BackColor;
 
                         // play Terminator Theme cue
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Terminator_Theme, AudioPlayMode.Background);
+                        player = new SoundPlayer(Resources.Terminator_Theme);
+                        player.Play();
 
                         // script change
                         if (selector == My.MyProject.Forms.Terminator1.selector & players < 5)
@@ -145,7 +150,8 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions5and6PlayerScreen.Player2.BackColor = Player2.BackColor;
 
                         // play Terminator Theme cue
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Terminator_Theme, AudioPlayMode.Background);
+                        player = new SoundPlayer(Resources.Terminator_Theme);
+                        player.Play();
 
                         // script change
                         if (selector == My.MyProject.Forms.Terminator1.selector & players < 5)
@@ -165,7 +171,8 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions5and6PlayerScreen.Player3.BackColor = Player3.BackColor;
 
                         // play Terminator Theme cue
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Terminator_Theme, AudioPlayMode.Background);
+                        player = new SoundPlayer(Resources.Terminator_Theme);
+                        player.Play();
 
                         // script change
                         if (selector == My.MyProject.Forms.Terminator1.selector & players < 5)
@@ -185,7 +192,8 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions5and6PlayerScreen.Player4.BackColor = Player4.BackColor;
 
                         // play Terminator Theme cue
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Terminator_Theme, AudioPlayMode.Background);
+                        player = new SoundPlayer(Resources.Terminator_Theme);
+                        player.Play();
 
                         // script change
                         if (selector == My.MyProject.Forms.Terminator1.selector & players < 5)
@@ -205,7 +213,8 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions5and6PlayerScreen.Player5.BackColor = Player5.BackColor;
 
                         // play Terminator Theme cue
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Terminator_Theme, AudioPlayMode.Background);
+                        player = new SoundPlayer(Resources.Terminator_Theme);
+                        player.Play();
 
                         // script change
                         if (selector == My.MyProject.Forms.Terminator1.selector & players < 5)
@@ -351,8 +360,10 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions7and8PlayerScreen.Player1.BackColor = Player1.BackColor;
 
                         // stop terminator music and play background music
-                        My.MyProject.Computer.Audio.Stop();
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.Background);
+                        // stop terminator music and play background music
+                        player.Stop();
+                        player = new SoundPlayer(Resources.Background_Music);
+                        player.Play();
 
                         // script
                         if (players == 4)
@@ -405,8 +416,10 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions7and8PlayerScreen.Player2.BackColor = Player2.BackColor;
 
                         // stop terminator music and play background music
-                        My.MyProject.Computer.Audio.Stop();
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.Background);
+                        // stop terminator music and play background music
+                        player.Stop();
+                        player = new SoundPlayer(Resources.Background_Music);
+                        player.Play();
 
                         if (Player1.BackColor == Color.Orange)
                         {
@@ -514,8 +527,10 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions7and8PlayerScreen.Player3.BackColor = Player3.BackColor;
 
                         // stop terminator music and play background music
-                        My.MyProject.Computer.Audio.Stop();
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.Background);
+                        // stop terminator music and play background music
+                        player.Stop();
+                        player = new SoundPlayer(Resources.Background_Music);
+                        player.Play();
 
                         if (Player1.BackColor == Color.Orange)
                         {
@@ -623,8 +638,10 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions7and8PlayerScreen.Player4.BackColor = Player4.BackColor;
 
                         // stop terminator music and play background music
-                        My.MyProject.Computer.Audio.Stop();
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.Background);
+                        // stop terminator music and play background music
+                        player.Stop();
+                        player = new SoundPlayer(Resources.Background_Music);
+                        player.Play();
 
                         if (Player1.BackColor == Color.Orange)
                         {
@@ -732,8 +749,10 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions7and8PlayerScreen.Player5.BackColor = Player5.BackColor;
 
                         // stop terminator music and play background music
-                        My.MyProject.Computer.Audio.Stop();
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.Background);
+                        // stop terminator music and play background music
+                        player.Stop();
+                        player = new SoundPlayer(Resources.Background_Music);
+                        player.Play();
 
                         if (Player1.BackColor == Color.Orange)
                         {
