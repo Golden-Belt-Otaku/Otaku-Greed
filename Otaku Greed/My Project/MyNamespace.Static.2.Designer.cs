@@ -4,7 +4,6 @@ using System.Data;
 using System.Diagnostics;
 using System.Linq;
 using System.Xml.Linq;
-using Microsoft.VisualBasic;
 // Licensed to the .NET Foundation under one or more agreements.
 // The .NET Foundation licenses this file to you under the MIT license.
 // See the LICENSE file in the project root for more information.
@@ -12,7 +11,6 @@ using Microsoft.VisualBasic;
 // See Compiler::LoadXmlSolutionExtension
 namespace Otaku_Greed.My
 {
-    [Embedded()]
     [DebuggerNonUserCode()]
     [System.Runtime.CompilerServices.CompilerGenerated()]
     [System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]
