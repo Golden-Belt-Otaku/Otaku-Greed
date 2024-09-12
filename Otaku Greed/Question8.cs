@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Drawing;
-using Microsoft.VisualBasic;
+using System.Media;
+using Otaku_Greed.My.Resources;
 
 namespace Otaku_Greed
 {
@@ -13,6 +14,7 @@ namespace Otaku_Greed
         private int count = 0;
         private int answerCount = 0;
         internal int freebieUsed;
+        private SoundPlayer player;
 
         public Question8()
         {
@@ -29,8 +31,9 @@ namespace Otaku_Greed
             Player5.Text = My.MyProject.Forms.Questions7and8PlayerScreen.Player5.Text;
 
             // play question 8 music
-            My.MyProject.Computer.Audio.Stop();
-            My.MyProject.Computer.Audio.Play(My.Resources.Resources.Questions_5_and_8_Think_Cue, AudioPlayMode.Background);
+            player.Stop();
+            player = new SoundPlayer(Resources.Questions_5_and_8_Think_Cue);
+            player.Play();
 
             // Load Data
             QuestionText1.Text = "Which four of the folllowing nine were";
@@ -256,8 +259,9 @@ namespace Otaku_Greed
                                     incorrect();
 
                                     // play background music
-                                    My.MyProject.Computer.Audio.Stop();
-                                    My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.Background);
+                                    player.Stop();
+                                    player = new SoundPlayer(Resources.Background_Music);
+                                    player.Play();
 
                                     // reveal Correct Answers
                                     MasterButton.Text = "Show Correct Answers";
@@ -290,8 +294,9 @@ namespace Otaku_Greed
                                     incorrect();
 
                                     // play background music
-                                    My.MyProject.Computer.Audio.Stop();
-                                    My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.Background);
+                                    player.Stop();
+                                    player = new SoundPlayer(Resources.Background_Music);
+                                    player.Play();
 
                                     // reveal Correct Answers
                                     MasterButton.Text = "Show Correct Answers";
@@ -313,9 +318,8 @@ namespace Otaku_Greed
                                     // perform correct
                                     correct();
 
-                                    // play Final Choice
-                                    My.MyProject.Computer.Audio.Stop();
-                                    My.MyProject.Computer.Audio.Play(My.Resources.Resources.Final_Choice, AudioPlayMode.Background);
+                                    // stop audio
+                                    player.Stop();
 
                                     // Change to Show Forth Correct Answer
                                     MasterButton.Text = "Show Forth Correct Answer";
@@ -328,8 +332,9 @@ namespace Otaku_Greed
                                     incorrect();
 
                                     // play background music
-                                    My.MyProject.Computer.Audio.Stop();
-                                    My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.Background);
+                                    player.Stop();
+                                    player = new SoundPlayer(Resources.Background_Music);
+                                    player.Play();
 
                                     // reveal Correct Answers
                                     MasterButton.Text = "Show Correct Answers";
@@ -345,8 +350,8 @@ namespace Otaku_Greed
                 case 16:
                     {
                         // play tense music for ¥2,000,000
-                        My.MyProject.Computer.Audio.Stop();
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Final_Choice, AudioPlayMode.WaitToComplete);
+                        player = new SoundPlayer(Resources.Final_Choice);
+                        player.PlaySync();
 
                         switch (answerChoice[3])
                         {
@@ -372,8 +377,9 @@ namespace Otaku_Greed
                         }
 
                         // play background music
-                        My.MyProject.Computer.Audio.Stop();
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.Background);
+                        player.Stop();
+                        player = new SoundPlayer(Resources.Background_Music);
+                        player.Play();
                         break;
                     }
                 case 17:
@@ -397,7 +403,9 @@ namespace Otaku_Greed
                 case 18:
                     {
                         // play ending theme
-                        My.MyProject.Computer.Audio.Play(My.Resources.Resources.Ending_Theme, AudioPlayMode.WaitToComplete);
+                        player.Stop();
+                        player = new SoundPlayer(Resources.Ending_Theme);
+                        player.PlaySync();
 
                         // end the game
                         Environment.Exit(0);

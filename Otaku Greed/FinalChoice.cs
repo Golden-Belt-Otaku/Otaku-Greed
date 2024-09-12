@@ -1,7 +1,8 @@
 ﻿using System;
 using System.Drawing;
+using System.Media;
 using System.Windows.Forms;
-using Microsoft.VisualBasic;
+using Otaku_Greed.My.Resources;
 
 namespace Otaku_Greed
 {
@@ -9,6 +10,7 @@ namespace Otaku_Greed
     {
         internal int finalPlayers = 1;
         private int count = 0;
+        private SoundPlayer player;
 
         public FinalChoice()
         {
@@ -25,7 +27,9 @@ namespace Otaku_Greed
             Player5.Text = My.MyProject.Forms.Questions7and8PlayerScreen.Player5.Text;
 
             // play background music
-            My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.BackgroundLoop);
+            player.Stop();
+            player = new SoundPlayer(Resources.Background_Music);
+            player.PlayLooping();
 
             if (!string.IsNullOrEmpty(Player2.Text))
             {
@@ -182,14 +186,20 @@ namespace Otaku_Greed
                     {
                         if (finalPlayers == 0)
                         {
+                            //play end theme
+                            player.Stop();
+                            player = new SoundPlayer(Resources.Ending_Theme);
+                            player.PlaySync();
+                            
                             // end the game
                             Environment.Exit(0);
                         }
                         else
                         {
                             // play tense music
-                            My.MyProject.Computer.Audio.Stop();
-                            My.MyProject.Computer.Audio.Play(My.Resources.Resources.Final_Choice, AudioPlayMode.Background);
+                            player.Stop();
+                            player = new SoundPlayer(Resources.Final_Choice);
+                            player.Play();
 
                             // script
                             Script.Text = "Please go to Jackpot Hill as we continue the game." + Environment.NewLine + "Now, we know who is playing for what everyone is playing for a $100 Crunchyroll Gift Card." + Environment.NewLine + "The time limit for the question is 30 seconds for thinking" + Environment.NewLine + "and 10 seconds to give the 4 answers (which only one of you will do that part)." + Environment.NewLine + "The clock starts when I finish reading the last answer or after Freebie usage." + Environment.NewLine + "You can work together, but once the four answers are in," + Environment.NewLine + "they are locked. Here is your ¥2,000,000 question.";

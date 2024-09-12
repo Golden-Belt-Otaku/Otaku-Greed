@@ -1,10 +1,13 @@
 ﻿using System;
-using Microsoft.VisualBasic;
+using System.Media;
+using Otaku_Greed.My.Resources;
 
 namespace Otaku_Greed
 {
     public partial class SecondSafeHaven
     {
+        private SoundPlayer player;
+
         public SecondSafeHaven()
         {
             InitializeComponent();
@@ -19,7 +22,9 @@ namespace Otaku_Greed
             Player5.Text = My.MyProject.Forms.Questions5and6PlayerScreen.Player5.Text;
 
             // play background music
-            My.MyProject.Computer.Audio.Play(My.Resources.Resources.Background_Music, AudioPlayMode.BackgroundLoop);
+            player.Stop();
+            player = new SoundPlayer(Resources.Background_Music);
+            player.PlayLooping();
 
             // show Questions7and8PlayerScreen
             My.MyProject.Forms.Questions7and8PlayerScreen.Show();
@@ -28,7 +33,7 @@ namespace Otaku_Greed
         private void PlayOn_Click(object sender, EventArgs e)
         {
             // stop audio
-            My.MyProject.Computer.Audio.Stop();
+            player.Stop();
 
             // terminator3
             My.MyProject.Forms.Terminator3.Show();
@@ -39,6 +44,12 @@ namespace Otaku_Greed
 
         private void EndGame_Click(object sender, EventArgs e)
         {
+            //play end theme
+            player.Stop();
+            player = new SoundPlayer(Resources.Ending_Theme);
+            player.PlaySync();
+
+
             // PostScript
             Environment.Exit(0);
 
