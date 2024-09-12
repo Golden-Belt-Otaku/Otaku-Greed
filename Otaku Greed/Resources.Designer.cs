@@ -11,7 +11,6 @@
 
 using System.Diagnostics;
 using System.Drawing;
-using Microsoft.VisualBasic;
 
 namespace Otaku_Greed.My.Resources
 {
@@ -26,7 +25,6 @@ namespace Otaku_Greed.My.Resources
     [System.CodeDom.Compiler.GeneratedCode("System.Resources.Tools.StronglyTypedResourceBuilder", "17.0.0.0")]
     [DebuggerNonUserCode()]
     [System.Runtime.CompilerServices.CompilerGenerated()]
-    [HideModuleName()]
     internal static class Resources
     {
 
