@@ -35,19 +35,13 @@ namespace Otaku_Greed
         [DebuggerStepThrough()]
         private void InitializeComponent()
         {
-            var resources = new System.ComponentModel.ComponentResourceManager(typeof(RightToStay));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(RightToStay));
             ButtonA = new Button();
-            ButtonA.Click += new EventHandler(ButtonA_Click);
             ButtonB = new Button();
-            ButtonB.Click += new EventHandler(ButtonB_Click);
             ButtonC = new Button();
-            ButtonC.Click += new EventHandler(ButtonC_Click);
             ButtonD = new Button();
-            ButtonD.Click += new EventHandler(ButtonD_Click);
             ButtonE = new Button();
-            ButtonE.Click += new EventHandler(ButtonE_Click);
             ButtonF = new Button();
-            ButtonF.Click += new EventHandler(ButtonF_Click);
             LabelA = new Label();
             LabelB = new Label();
             LabelC = new Label();
@@ -55,77 +49,88 @@ namespace Otaku_Greed
             LabelE = new Label();
             LabelF = new Label();
             MasterButton = new Button();
-            MasterButton.Click += new EventHandler(MasterButton_Click);
             Script = new Label();
-            Script.Click += new EventHandler(Script_Click);
             SuspendLayout();
             // 
             // ButtonA
             // 
-            ButtonA.Location = new Point(108, 364);
+            ButtonA.Location = new Point(126, 420);
+            ButtonA.Margin = new Padding(4, 3, 4, 3);
             ButtonA.Name = "ButtonA";
-            ButtonA.Size = new Size(75, 23);
+            ButtonA.Size = new Size(88, 27);
             ButtonA.TabIndex = 0;
             ButtonA.Text = "Button1";
             ButtonA.UseVisualStyleBackColor = true;
             ButtonA.Visible = false;
+            ButtonA.Click += ButtonA_Click;
             // 
             // ButtonB
             // 
-            ButtonB.Location = new Point(245, 364);
+            ButtonB.Location = new Point(286, 420);
+            ButtonB.Margin = new Padding(4, 3, 4, 3);
             ButtonB.Name = "ButtonB";
-            ButtonB.Size = new Size(75, 23);
+            ButtonB.Size = new Size(88, 27);
             ButtonB.TabIndex = 1;
             ButtonB.Text = "Button2";
             ButtonB.UseVisualStyleBackColor = true;
             ButtonB.Visible = false;
+            ButtonB.Click += ButtonB_Click;
             // 
             // ButtonC
             // 
-            ButtonC.Location = new Point(372, 364);
+            ButtonC.Location = new Point(434, 420);
+            ButtonC.Margin = new Padding(4, 3, 4, 3);
             ButtonC.Name = "ButtonC";
-            ButtonC.Size = new Size(75, 23);
+            ButtonC.Size = new Size(88, 27);
             ButtonC.TabIndex = 2;
             ButtonC.Text = "Button3";
             ButtonC.UseVisualStyleBackColor = true;
             ButtonC.Visible = false;
+            ButtonC.Click += ButtonC_Click;
             // 
             // ButtonD
             // 
-            ButtonD.Location = new Point(526, 364);
+            ButtonD.Location = new Point(614, 420);
+            ButtonD.Margin = new Padding(4, 3, 4, 3);
             ButtonD.Name = "ButtonD";
-            ButtonD.Size = new Size(75, 23);
+            ButtonD.Size = new Size(88, 27);
             ButtonD.TabIndex = 3;
             ButtonD.Text = "Button4";
             ButtonD.UseVisualStyleBackColor = true;
             ButtonD.Visible = false;
+            ButtonD.Click += ButtonD_Click;
             // 
             // ButtonE
             // 
-            ButtonE.Location = new Point(645, 364);
+            ButtonE.Location = new Point(752, 420);
+            ButtonE.Margin = new Padding(4, 3, 4, 3);
             ButtonE.Name = "ButtonE";
-            ButtonE.Size = new Size(75, 23);
+            ButtonE.Size = new Size(88, 27);
             ButtonE.TabIndex = 4;
             ButtonE.Text = "Button5";
             ButtonE.UseVisualStyleBackColor = true;
             ButtonE.Visible = false;
+            ButtonE.Click += ButtonE_Click;
             // 
             // ButtonF
             // 
-            ButtonF.Location = new Point(761, 364);
+            ButtonF.Location = new Point(888, 420);
+            ButtonF.Margin = new Padding(4, 3, 4, 3);
             ButtonF.Name = "ButtonF";
-            ButtonF.Size = new Size(75, 23);
+            ButtonF.Size = new Size(88, 27);
             ButtonF.TabIndex = 5;
             ButtonF.Text = "Button6";
             ButtonF.UseVisualStyleBackColor = true;
             ButtonF.Visible = false;
+            ButtonF.Click += ButtonF_Click;
             // 
             // LabelA
             // 
             LabelA.AutoSize = true;
-            LabelA.Location = new Point(129, 369);
+            LabelA.Location = new Point(150, 426);
+            LabelA.Margin = new Padding(4, 0, 4, 0);
             LabelA.Name = "LabelA";
-            LabelA.Size = new Size(39, 13);
+            LabelA.Size = new Size(41, 15);
             LabelA.TabIndex = 6;
             LabelA.Text = "Label1";
             LabelA.Visible = false;
@@ -133,9 +138,10 @@ namespace Otaku_Greed
             // LabelB
             // 
             LabelB.AutoSize = true;
-            LabelB.Location = new Point(264, 369);
+            LabelB.Location = new Point(308, 426);
+            LabelB.Margin = new Padding(4, 0, 4, 0);
             LabelB.Name = "LabelB";
-            LabelB.Size = new Size(39, 13);
+            LabelB.Size = new Size(41, 15);
             LabelB.TabIndex = 7;
             LabelB.Text = "Label2";
             LabelB.Visible = false;
@@ -143,9 +149,10 @@ namespace Otaku_Greed
             // LabelC
             // 
             LabelC.AutoSize = true;
-            LabelC.Location = new Point(390, 369);
+            LabelC.Location = new Point(455, 426);
+            LabelC.Margin = new Padding(4, 0, 4, 0);
             LabelC.Name = "LabelC";
-            LabelC.Size = new Size(39, 13);
+            LabelC.Size = new Size(41, 15);
             LabelC.TabIndex = 8;
             LabelC.Text = "Label3";
             LabelC.Visible = false;
@@ -153,9 +160,10 @@ namespace Otaku_Greed
             // LabelD
             // 
             LabelD.AutoSize = true;
-            LabelD.Location = new Point(544, 369);
+            LabelD.Location = new Point(635, 426);
+            LabelD.Margin = new Padding(4, 0, 4, 0);
             LabelD.Name = "LabelD";
-            LabelD.Size = new Size(39, 13);
+            LabelD.Size = new Size(41, 15);
             LabelD.TabIndex = 9;
             LabelD.Text = "Label4";
             LabelD.Visible = false;
@@ -163,9 +171,10 @@ namespace Otaku_Greed
             // LabelE
             // 
             LabelE.AutoSize = true;
-            LabelE.Location = new Point(662, 369);
+            LabelE.Location = new Point(772, 426);
+            LabelE.Margin = new Padding(4, 0, 4, 0);
             LabelE.Name = "LabelE";
-            LabelE.Size = new Size(39, 13);
+            LabelE.Size = new Size(41, 15);
             LabelE.TabIndex = 10;
             LabelE.Text = "Label5";
             LabelE.Visible = false;
@@ -173,37 +182,42 @@ namespace Otaku_Greed
             // LabelF
             // 
             LabelF.AutoSize = true;
-            LabelF.Location = new Point(779, 369);
+            LabelF.Location = new Point(909, 426);
+            LabelF.Margin = new Padding(4, 0, 4, 0);
             LabelF.Name = "LabelF";
-            LabelF.Size = new Size(39, 13);
+            LabelF.Size = new Size(41, 15);
             LabelF.TabIndex = 11;
             LabelF.Text = "Label6";
             LabelF.Visible = false;
             // 
             // MasterButton
             // 
-            MasterButton.Location = new Point(421, 442);
+            MasterButton.Location = new Point(491, 510);
+            MasterButton.Margin = new Padding(4, 3, 4, 3);
             MasterButton.Name = "MasterButton";
-            MasterButton.Size = new Size(123, 23);
+            MasterButton.Size = new Size(144, 27);
             MasterButton.TabIndex = 12;
             MasterButton.Text = "Load Right to Stay";
             MasterButton.UseVisualStyleBackColor = true;
+            MasterButton.Click += MasterButton_Click;
             // 
             // Script
             // 
             Script.AutoSize = true;
-            Script.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Script.Location = new Point(12, 9);
+            Script.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Script.Location = new Point(13, 9);
+            Script.Margin = new Padding(4, 0, 4, 0);
             Script.Name = "Script";
-            Script.Size = new Size(999, 406);
+            Script.Size = new Size(1169, 377);
             Script.TabIndex = 13;
             Script.Text = resources.GetString("Script.Text");
+            Script.Click += Script_Click;
             // 
             // RightToStay
             // 
-            AutoScaleDimensions = new SizeF(6.0f, 13.0f);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1008, 537);
+            ClientSize = new Size(1176, 620);
             Controls.Add(Script);
             Controls.Add(MasterButton);
             Controls.Add(ButtonF);
@@ -218,12 +232,12 @@ namespace Otaku_Greed
             Controls.Add(LabelB);
             Controls.Add(ButtonA);
             Controls.Add(LabelA);
+            Margin = new Padding(4, 3, 4, 3);
             Name = "RightToStay";
             Text = "Right To Stay";
-            Load += new EventHandler(RightToStay_Load);
+            Load += RightToStay_Load;
             ResumeLayout(false);
             PerformLayout();
-
         }
 
         internal Button ButtonA;

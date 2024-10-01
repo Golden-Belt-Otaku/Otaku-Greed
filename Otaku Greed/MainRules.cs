@@ -117,7 +117,7 @@ namespace Otaku_Greed
                         Money8.BackColor = Color.Gold;
                         Money8.ForeColor = Color.White;
 
-                        Script.Text = "... ¥2,000,000 and a $50 Crunchyroll Gift Card respectively for each surviving member.";
+                        Script.Text = "... ¥2,000,000 and a $50 Crunchyroll Gift Card respectively for each surviving member. Any team that misses a question in the first" + Environment.NewLine +"four questions will only lose their Gift Cards, the DVD is not at risk.";
                         break;
                     }
                 case 10:
