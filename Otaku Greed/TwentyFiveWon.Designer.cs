@@ -50,18 +50,16 @@ namespace Otaku_Greed
             Player5 = new Label();
             Script = new Label();
             EndGame = new Button();
-            EndGame.Click += new EventHandler(EndGame_Click);
             PlayOn = new Button();
-            PlayOn.Click += new EventHandler(PlayOn_Click);
             MasterButton = new Button();
-            MasterButton.Click += new EventHandler(MasterButtonShow_Click);
             SuspendLayout();
             // 
             // Money8
             // 
             Money8.AutoSize = true;
-            Money8.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Money8.Location = new Point(26, 190);
+            Money8.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Money8.Location = new Point(30, 219);
+            Money8.Margin = new Padding(4, 0, 4, 0);
             Money8.Name = "Money8";
             Money8.Size = new Size(129, 29);
             Money8.TabIndex = 37;
@@ -70,8 +68,9 @@ namespace Otaku_Greed
             // Money7
             // 
             Money7.AutoSize = true;
-            Money7.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Money7.Location = new Point(26, 219);
+            Money7.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Money7.Location = new Point(30, 253);
+            Money7.Margin = new Padding(4, 0, 4, 0);
             Money7.Name = "Money7";
             Money7.Size = new Size(129, 29);
             Money7.TabIndex = 36;
@@ -80,8 +79,9 @@ namespace Otaku_Greed
             // Money6
             // 
             Money6.AutoSize = true;
-            Money6.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Money6.Location = new Point(26, 248);
+            Money6.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Money6.Location = new Point(30, 286);
+            Money6.Margin = new Padding(4, 0, 4, 0);
             Money6.Name = "Money6";
             Money6.Size = new Size(110, 29);
             Money6.TabIndex = 35;
@@ -90,8 +90,9 @@ namespace Otaku_Greed
             // Money5
             // 
             Money5.AutoSize = true;
-            Money5.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Money5.Location = new Point(26, 277);
+            Money5.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Money5.Location = new Point(30, 320);
+            Money5.Margin = new Padding(4, 0, 4, 0);
             Money5.Name = "Money5";
             Money5.Size = new Size(110, 29);
             Money5.TabIndex = 34;
@@ -100,8 +101,9 @@ namespace Otaku_Greed
             // Money4
             // 
             Money4.AutoSize = true;
-            Money4.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Money4.Location = new Point(26, 306);
+            Money4.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Money4.Location = new Point(30, 353);
+            Money4.Margin = new Padding(4, 0, 4, 0);
             Money4.Name = "Money4";
             Money4.Size = new Size(110, 29);
             Money4.TabIndex = 33;
@@ -110,8 +112,9 @@ namespace Otaku_Greed
             // Money3
             // 
             Money3.AutoSize = true;
-            Money3.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Money3.Location = new Point(26, 335);
+            Money3.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Money3.Location = new Point(30, 387);
+            Money3.Margin = new Padding(4, 0, 4, 0);
             Money3.Name = "Money3";
             Money3.Size = new Size(97, 29);
             Money3.TabIndex = 32;
@@ -120,8 +123,9 @@ namespace Otaku_Greed
             // Money2
             // 
             Money2.AutoSize = true;
-            Money2.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Money2.Location = new Point(26, 364);
+            Money2.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Money2.Location = new Point(30, 420);
+            Money2.Margin = new Padding(4, 0, 4, 0);
             Money2.Name = "Money2";
             Money2.Size = new Size(97, 29);
             Money2.TabIndex = 31;
@@ -131,9 +135,10 @@ namespace Otaku_Greed
             // 
             Money1.AutoSize = true;
             Money1.BackColor = Color.Green;
-            Money1.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Money1.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
             Money1.ForeColor = Color.White;
-            Money1.Location = new Point(26, 393);
+            Money1.Location = new Point(30, 453);
+            Money1.Margin = new Padding(4, 0, 4, 0);
             Money1.Name = "Money1";
             Money1.Size = new Size(97, 29);
             Money1.TabIndex = 30;
@@ -142,8 +147,9 @@ namespace Otaku_Greed
             // Player3
             // 
             Player3.AutoSize = true;
-            Player3.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Player3.Location = new Point(823, 36);
+            Player3.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Player3.Location = new Point(960, 42);
+            Player3.Margin = new Padding(4, 0, 4, 0);
             Player3.Name = "Player3";
             Player3.Size = new Size(94, 29);
             Player3.TabIndex = 29;
@@ -152,8 +158,9 @@ namespace Otaku_Greed
             // Player2
             // 
             Player2.AutoSize = true;
-            Player2.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Player2.Location = new Point(648, 36);
+            Player2.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Player2.Location = new Point(756, 42);
+            Player2.Margin = new Padding(4, 0, 4, 0);
             Player2.Name = "Player2";
             Player2.Size = new Size(94, 29);
             Player2.TabIndex = 28;
@@ -162,8 +169,9 @@ namespace Otaku_Greed
             // Player1
             // 
             Player1.AutoSize = true;
-            Player1.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Player1.Location = new Point(468, 36);
+            Player1.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Player1.Location = new Point(546, 42);
+            Player1.Margin = new Padding(4, 0, 4, 0);
             Player1.Name = "Player1";
             Player1.Size = new Size(94, 29);
             Player1.TabIndex = 27;
@@ -172,8 +180,9 @@ namespace Otaku_Greed
             // Player4
             // 
             Player4.AutoSize = true;
-            Player4.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Player4.Location = new Point(292, 36);
+            Player4.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Player4.Location = new Point(341, 42);
+            Player4.Margin = new Padding(4, 0, 4, 0);
             Player4.Name = "Player4";
             Player4.Size = new Size(94, 29);
             Player4.TabIndex = 26;
@@ -182,8 +191,9 @@ namespace Otaku_Greed
             // Player5
             // 
             Player5.AutoSize = true;
-            Player5.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Player5.Location = new Point(134, 36);
+            Player5.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Player5.Location = new Point(156, 42);
+            Player5.Margin = new Padding(4, 0, 4, 0);
             Player5.Name = "Player5";
             Player5.Size = new Size(94, 29);
             Player5.TabIndex = 25;
@@ -192,45 +202,52 @@ namespace Otaku_Greed
             // Script
             // 
             Script.AutoSize = true;
-            Script.Font = new Font("Microsoft Sans Serif", 18.0f, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Script.Location = new Point(274, 118);
+            Script.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Script.Location = new Point(320, 136);
+            Script.Margin = new Padding(4, 0, 4, 0);
             Script.Name = "Script";
             Script.Size = new Size(568, 116);
             Script.TabIndex = 24;
-            Script.Text = "Wow! ¥25,000. Next one is ¥50,000. This one results" + '\r' + '\n' + "in winning a $15 Crunchyroll" + " Gift Card." + '\r' + '\n' + "Now do you want to quit," + '\r' + '\n' + "or do you feel the need for Otaku Greed?";
+            Script.Text = "Wow! ¥25,000. Next one is ¥50,000. This one results\r\nin winning a $12.50 Crunchyroll Gift Card.\r\nNow do you want to quit,\r\nor do you feel the need for Otaku Greed?";
             // 
             // EndGame
             // 
-            EndGame.Location = new Point(313, 398);
+            EndGame.Location = new Point(365, 459);
+            EndGame.Margin = new Padding(4, 3, 4, 3);
             EndGame.Name = "EndGame";
-            EndGame.Size = new Size(138, 23);
+            EndGame.Size = new Size(161, 27);
             EndGame.TabIndex = 38;
             EndGame.Text = "Quit";
             EndGame.UseVisualStyleBackColor = true;
+            EndGame.Click += EndGame_Click;
             // 
             // PlayOn
             // 
-            PlayOn.Location = new Point(604, 393);
+            PlayOn.Location = new Point(705, 453);
+            PlayOn.Margin = new Padding(4, 3, 4, 3);
             PlayOn.Name = "PlayOn";
-            PlayOn.Size = new Size(138, 23);
+            PlayOn.Size = new Size(161, 27);
             PlayOn.TabIndex = 39;
             PlayOn.Text = "Play On";
             PlayOn.UseVisualStyleBackColor = true;
+            PlayOn.Click += PlayOn_Click;
             // 
             // MasterButton
             // 
-            MasterButton.Location = new Point(828, 461);
+            MasterButton.Location = new Point(966, 532);
+            MasterButton.Margin = new Padding(4, 3, 4, 3);
             MasterButton.Name = "MasterButton";
-            MasterButton.Size = new Size(138, 23);
+            MasterButton.Size = new Size(161, 27);
             MasterButton.TabIndex = 40;
             MasterButton.Text = "Next";
             MasterButton.UseVisualStyleBackColor = true;
+            MasterButton.Click += MasterButtonShow_Click;
             // 
             // TwentyFiveWon
             // 
-            AutoScaleDimensions = new SizeF(6.0f, 13.0f);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1068, 537);
+            ClientSize = new Size(1246, 620);
             Controls.Add(MasterButton);
             Controls.Add(PlayOn);
             Controls.Add(EndGame);
@@ -248,12 +265,12 @@ namespace Otaku_Greed
             Controls.Add(Player4);
             Controls.Add(Player5);
             Controls.Add(Script);
+            Margin = new Padding(4, 3, 4, 3);
             Name = "TwentyFiveWon";
             Text = "Twenty Five Won";
-            Load += new EventHandler(TwentyFiveWon_Load);
+            Load += TwentyFiveWon_Load;
             ResumeLayout(false);
             PerformLayout();
-
         }
 
         internal Label Money8;

@@ -254,7 +254,7 @@ namespace Otaku_Greed
                 case 2:
                     {
                         // set script
-                        Script.Text = "Now, here is how this works." + Environment.NewLine + "I'm going to ask an otaku related question" + Environment.NewLine + "that only has two choices. One of which is the correct answer." + Environment.NewLine + "If you know the answer at anytime, buzz in;" + Environment.NewLine + "however, if I did not finish the question," + Environment.NewLine + "you must give me the answer that is on the card." + Environment.NewLine + "The winner may take the loser share" + Environment.NewLine + "of the pot and played for ¥400,000 (¥600,000) [¥800,000]." + Environment.NewLine + "The loser may fall to the safety net and may be out of the game.";
+                        Script.Text = "Now, here is how this works." + Environment.NewLine + "I'm going to ask an otaku related question" + Environment.NewLine + "that only has two choices. One of which is the correct answer." + Environment.NewLine + "If you know the answer at anytime, buzz in;" + Environment.NewLine + "however, if I did not finish the question," + Environment.NewLine + "you must give me the answer that is on the card." + Environment.NewLine + "The winner may take the loser share" + Environment.NewLine + "of the pot and played for ¥400,000 (¥600,000) [¥800,000]." + Environment.NewLine + "The loser will leave with a $15 Crunchyroll Gift Card and will be out of the game.";
 
                         // disable Master button
                         MasterButton.Enabled = false;
@@ -287,7 +287,7 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions7and8PlayerScreen.Player1.BackColor = Player1.BackColor;
 
                         // script detail
-                        Script.Text = "Okay, please let me give you the buzz controlers that you may be using in this question.";
+                        Script.Text = "Okay, please let me give you the buzz controllers that you may be using in this question.";
 
                         // button Rules
                         MasterButton.Text = "Rules";
@@ -396,7 +396,7 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions7and8PlayerScreen.Player2.BackColor = Player2.BackColor;
 
                         // script detail
-                        Script.Text = "Okay, please let me give you the buzz controlers that you may be using in this question.";
+                        Script.Text = "Okay, please let me give you the buzz controllers that you may be using in this question.";
 
                         // button Rules
                         MasterButton.Text = "Rules";
@@ -507,7 +507,7 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions7and8PlayerScreen.Player3.BackColor = Player3.BackColor;
 
                         // script detail
-                        Script.Text = "Okay, please let me give you the buzz controlers that you may be using in this question.";
+                        Script.Text = "Okay, please let me give you the buzz controllers that you may be using in this question.";
 
                         // button Rules
                         MasterButton.Text = "Rules";
@@ -618,7 +618,7 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions7and8PlayerScreen.Player4.BackColor = Player4.BackColor;
 
                         // script detail
-                        Script.Text = "Okay, please let me give you the buzz controlers that you may be using in this question.";
+                        Script.Text = "Okay, please let me give you the buzz controllers that you may be using in this question.";
 
                         // button Rules
                         MasterButton.Text = "Rules";
@@ -729,7 +729,7 @@ namespace Otaku_Greed
                         My.MyProject.Forms.Questions7and8PlayerScreen.Player5.BackColor = Player5.BackColor;
 
                         // script detail
-                        Script.Text = "Okay, please let me give you the buzz controlers that you may be using in this question.";
+                        Script.Text = "Okay, please let me give you the buzz controllers that you may be using in this question.";
 
                         // button Rules
                         MasterButton.Text = "Rules";

@@ -47,11 +47,11 @@ namespace Otaku_Greed
                     {
                         // cue terminator sound
                         player.Stop();
-                        player= new SoundPlayer(Resources.Terminator_Theme);
+                        player = new SoundPlayer(Resources.Terminator_Theme);
                         player.Play();
 
                         // Show Terminator Rules
-                        Script.Text = "That's the sound of my friend, but for some of you, it might be your nightmare." + Environment.NewLine + "It's the sound of the Terminator. It gives one player" + Environment.NewLine + "a chance to eliminate another player and take his or her score. Once more," + Environment.NewLine + "the elimminated player's safety net will be removed." + Environment.NewLine + "The player can keep the team the way it is, but to sweeten the offer" + Environment.NewLine + "I'm going to offer the selected player ¥10,000, win or lose." + Environment.NewLine + "I'm going to activate the Terminator now.";
+                        Script.Text = "That's the sound of my friend, but for some of you, it might be your nightmare." + Environment.NewLine + "It's the sound of the Terminator. It gives one player" + Environment.NewLine + "a chance to eliminate another player and take his or her score. Once more," + Environment.NewLine + "the eliminated player's safety net will be reduced to ¥25,000 or $10 Crunchyroll Gift Card." + Environment.NewLine + "The player can keep the team the way it is, but to sweeten the offer" + Environment.NewLine + "I'm going to offer the selected player ¥10,000, win or lose." + Environment.NewLine + "Players can only get one Terminator Bonus and Terminator Bonuses are NOT at risk." + Environment.NewLine + "All Terminators will have their shares at risk for special event purposes." + Environment.NewLine + "I'm going to activate the Terminator now.";
                         break;
                     }
             }
@@ -67,7 +67,7 @@ namespace Otaku_Greed
                 case 1:
                     {
                         // show ¥200,000 topic to host
-                        Script.Text = "Up to now, you only need one answer for each question." + Environment.NewLine + "For the rest of your game, all questions will have four answers." + Environment.NewLine + "Now " + Player1.Text + ", you will need all of your teammates to get your four answers." + Environment.NewLine + "Now, the next question is for ¥200,000 which results in a $30 Crunchyroll Gift Card." + Environment.NewLine + "Before you decide if you want to play on," + Environment.NewLine + "I'll going to give you the topic for the ¥200,000 question." + Environment.NewLine + "It's Sword Art Online. Do you want to quit or do you feed the need for Otaku Greed?";
+                        Script.Text = "Up to now, you only need one answer for each question." + Environment.NewLine + "For the rest of your game, all questions will have four answers." + Environment.NewLine + "Now " + Player1.Text + ", you will need all of your teammates to get your four answers." + Environment.NewLine + "Now, the next question is for ¥200,000 which results in a $25 Crunchyroll Gift Card." + Environment.NewLine + "Before you decide if you want to play on," + Environment.NewLine + "I'll going to give you the topic for the ¥200,000 question." + Environment.NewLine + "It's Sword Art Online. Do you want to quit or do you feed the need for Otaku Greed?";
 
                         // enable PlayOn and EndGame
                         EndGame.Enabled = true;
@@ -91,6 +91,5 @@ namespace Otaku_Greed
                     }
             }
         }
-
     }
 }
