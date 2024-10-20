@@ -24,8 +24,6 @@ Partial Class Question1
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container()
         Me.Clock = New System.Windows.Forms.Label()
-        Me.Player1 = New System.Windows.Forms.Label()
-        Me.Player5 = New System.Windows.Forms.Label()
         Me.Money = New System.Windows.Forms.Label()
         Me.MasterButton = New System.Windows.Forms.Button()
         Me.QuestionText1 = New System.Windows.Forms.Label()
@@ -38,6 +36,8 @@ Partial Class Question1
         Me.QuestionClock = New System.Windows.Forms.Timer(Me.components)
         Me.Accept = New System.Windows.Forms.Button()
         Me.Reject = New System.Windows.Forms.Button()
+        Me.Player1 = New System.Windows.Forms.Label()
+        Me.Player5 = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'Clock
@@ -49,26 +49,6 @@ Partial Class Question1
         Me.Clock.Size = New System.Drawing.Size(64, 46)
         Me.Clock.TabIndex = 0
         Me.Clock.Text = "30"
-        '
-        'Player1
-        '
-        Me.Player1.AutoSize = True
-        Me.Player1.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Player1.Location = New System.Drawing.Point(459, 25)
-        Me.Player1.Name = "Player1"
-        Me.Player1.Size = New System.Drawing.Size(94, 29)
-        Me.Player1.TabIndex = 18
-        Me.Player1.Text = "Player1"
-        '
-        'Player5
-        '
-        Me.Player5.AutoSize = True
-        Me.Player5.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Player5.Location = New System.Drawing.Point(125, 25)
-        Me.Player5.Name = "Player5"
-        Me.Player5.Size = New System.Drawing.Size(94, 29)
-        Me.Player5.TabIndex = 16
-        Me.Player5.Text = "Player5"
         '
         'Money
         '
@@ -192,6 +172,26 @@ Partial Class Question1
         Me.Reject.Text = "Reject"
         Me.Reject.UseVisualStyleBackColor = True
         '
+        'Player1
+        '
+        Me.Player1.AutoSize = True
+        Me.Player1.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Player1.Location = New System.Drawing.Point(459, 25)
+        Me.Player1.Name = "Player1"
+        Me.Player1.Size = New System.Drawing.Size(94, 29)
+        Me.Player1.TabIndex = 18
+        Me.Player1.Text = "Player1"
+        '
+        'Player5
+        '
+        Me.Player5.AutoSize = True
+        Me.Player5.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Player5.Location = New System.Drawing.Point(125, 25)
+        Me.Player5.Name = "Player5"
+        Me.Player5.Size = New System.Drawing.Size(94, 29)
+        Me.Player5.TabIndex = 16
+        Me.Player5.Text = "Player5"
+        '
         'Question1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -219,8 +219,6 @@ Partial Class Question1
     End Sub
 
     Friend WithEvents Clock As Label
-    Friend WithEvents Player1 As Label
-    Friend WithEvents Player5 As Label
     Friend WithEvents Money As Label
     Friend WithEvents MasterButton As Button
     Friend WithEvents QuestionText1 As Label
@@ -233,4 +231,6 @@ Partial Class Question1
     Friend WithEvents QuestionClock As Timer
     Friend WithEvents Accept As Button
     Friend WithEvents Reject As Button
+    Friend WithEvents Player1 As Label
+    Friend WithEvents Player5 As Label
 End Class

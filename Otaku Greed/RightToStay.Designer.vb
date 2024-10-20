@@ -35,6 +35,12 @@ Partial Class RightToStay
         Me.LabelE = New System.Windows.Forms.Label()
         Me.LabelF = New System.Windows.Forms.Label()
         Me.MasterButton = New System.Windows.Forms.Button()
+        Me.Player3 = New System.Windows.Forms.Label()
+        Me.Player2 = New System.Windows.Forms.Label()
+        Me.Player1 = New System.Windows.Forms.Label()
+        Me.Player4 = New System.Windows.Forms.Label()
+        Me.Player5 = New System.Windows.Forms.Label()
+        Me.Script = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'ButtonA
@@ -166,11 +172,82 @@ Partial Class RightToStay
         Me.MasterButton.Text = "Load Right to Stay"
         Me.MasterButton.UseVisualStyleBackColor = True
         '
+        'Player3
+        '
+        Me.Player3.AutoSize = True
+        Me.Player3.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Player3.Location = New System.Drawing.Point(805, 28)
+        Me.Player3.Name = "Player3"
+        Me.Player3.Size = New System.Drawing.Size(94, 29)
+        Me.Player3.TabIndex = 20
+        Me.Player3.Text = "Player3"
+        Me.Player3.Visible = False
+        '
+        'Player2
+        '
+        Me.Player2.AutoSize = True
+        Me.Player2.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Player2.Location = New System.Drawing.Point(630, 28)
+        Me.Player2.Name = "Player2"
+        Me.Player2.Size = New System.Drawing.Size(94, 29)
+        Me.Player2.TabIndex = 19
+        Me.Player2.Text = "Player2"
+        Me.Player2.Visible = False
+        '
+        'Player1
+        '
+        Me.Player1.AutoSize = True
+        Me.Player1.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Player1.Location = New System.Drawing.Point(450, 28)
+        Me.Player1.Name = "Player1"
+        Me.Player1.Size = New System.Drawing.Size(94, 29)
+        Me.Player1.TabIndex = 18
+        Me.Player1.Text = "Player1"
+        Me.Player1.Visible = False
+        '
+        'Player4
+        '
+        Me.Player4.AutoSize = True
+        Me.Player4.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Player4.Location = New System.Drawing.Point(274, 28)
+        Me.Player4.Name = "Player4"
+        Me.Player4.Size = New System.Drawing.Size(94, 29)
+        Me.Player4.TabIndex = 17
+        Me.Player4.Text = "Player4"
+        Me.Player4.Visible = False
+        '
+        'Player5
+        '
+        Me.Player5.AutoSize = True
+        Me.Player5.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Player5.Location = New System.Drawing.Point(116, 28)
+        Me.Player5.Name = "Player5"
+        Me.Player5.Size = New System.Drawing.Size(94, 29)
+        Me.Player5.TabIndex = 16
+        Me.Player5.Text = "Player5"
+        Me.Player5.Visible = False
+        '
+        'Script
+        '
+        Me.Script.AutoSize = True
+        Me.Script.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Script.Location = New System.Drawing.Point(24, 76)
+        Me.Script.Name = "Script"
+        Me.Script.Size = New System.Drawing.Size(457, 29)
+        Me.Script.TabIndex = 21
+        Me.Script.Text = "Every Otaku Team has a common enemy."
+        '
         'RightToStay
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(1008, 537)
+        Me.Controls.Add(Me.Script)
+        Me.Controls.Add(Me.Player3)
+        Me.Controls.Add(Me.Player2)
+        Me.Controls.Add(Me.Player1)
+        Me.Controls.Add(Me.Player4)
+        Me.Controls.Add(Me.Player5)
         Me.Controls.Add(Me.ButtonA)
         Me.Controls.Add(Me.ButtonB)
         Me.Controls.Add(Me.ButtonC)
@@ -204,4 +281,10 @@ Partial Class RightToStay
     Friend WithEvents LabelE As Label
     Friend WithEvents LabelF As Label
     Friend WithEvents MasterButton As Button
+    Friend WithEvents Player3 As Label
+    Friend WithEvents Player2 As Label
+    Friend WithEvents Player1 As Label
+    Friend WithEvents Player4 As Label
+    Friend WithEvents Player5 As Label
+    Friend WithEvents Script As Label
 End Class

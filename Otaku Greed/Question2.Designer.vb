@@ -24,7 +24,6 @@ Partial Class Question2
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container()
         Me.Player1 = New System.Windows.Forms.Label()
-        Me.Player4 = New System.Windows.Forms.Label()
         Me.Reject = New System.Windows.Forms.Button()
         Me.Accept = New System.Windows.Forms.Button()
         Me.Choice4 = New System.Windows.Forms.CheckBox()
@@ -38,6 +37,7 @@ Partial Class Question2
         Me.Money = New System.Windows.Forms.Label()
         Me.Clock = New System.Windows.Forms.Label()
         Me.QuestionClock = New System.Windows.Forms.Timer(Me.components)
+        Me.Player4 = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'Player1
@@ -49,16 +49,6 @@ Partial Class Question2
         Me.Player1.Size = New System.Drawing.Size(94, 29)
         Me.Player1.TabIndex = 32
         Me.Player1.Text = "Player1"
-        '
-        'Player4
-        '
-        Me.Player4.AutoSize = True
-        Me.Player4.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Player4.Location = New System.Drawing.Point(259, 37)
-        Me.Player4.Name = "Player4"
-        Me.Player4.Size = New System.Drawing.Size(94, 29)
-        Me.Player4.TabIndex = 31
-        Me.Player4.Text = "Player4"
         '
         'Reject
         '
@@ -192,6 +182,16 @@ Partial Class Question2
         '
         Me.QuestionClock.Interval = 1000
         '
+        'Player4
+        '
+        Me.Player4.AutoSize = True
+        Me.Player4.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Player4.Location = New System.Drawing.Point(259, 37)
+        Me.Player4.Name = "Player4"
+        Me.Player4.Size = New System.Drawing.Size(94, 29)
+        Me.Player4.TabIndex = 31
+        Me.Player4.Text = "Player4"
+        '
         'Question2
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -218,7 +218,6 @@ Partial Class Question2
 
     End Sub
     Friend WithEvents Player1 As Label
-    Friend WithEvents Player4 As Label
     Friend WithEvents Reject As Button
     Friend WithEvents Accept As Button
     Friend WithEvents Choice4 As CheckBox
@@ -232,4 +231,5 @@ Partial Class Question2
     Friend WithEvents Money As Label
     Friend WithEvents Clock As Label
     Friend WithEvents QuestionClock As Timer
+    Friend WithEvents Player4 As Label
 End Class
