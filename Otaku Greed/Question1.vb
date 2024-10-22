@@ -15,14 +15,14 @@
         My.Computer.Audio.Play(My.Resources.Question_1_Think_Cue, AudioPlayMode.Background)
 
         'Load Data
-        QuestionText1.Text = "In the manga "“Tsubasa: Reservoir Chronicle,"”"
-        QuestionText2.Text = "who is the princess of the Kingdom of Clow?"
+        QuestionText1.Text = ""
+        QuestionText2.Text = ""
         QuestionText3.Text = ""
-        Choice1.Text = "Fei-Wang Reed"
-        Choice2.Text = "Mokona Modoki"
-        Choice3.Text = "Kurogane"
-        Choice4.Text = "Sakura"
-        answer = "Sakura"
+        Choice1.Text = ""
+        Choice2.Text = ""
+        Choice3.Text = ""
+        Choice4.Text = ""
+        answer = ""
     End Sub
 
     Private Sub MasterButton_Click(sender As Object, e As EventArgs) Handles MasterButton.Click

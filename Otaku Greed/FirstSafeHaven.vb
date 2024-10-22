@@ -47,7 +47,7 @@
         Select Case count
             Case 1
                 'show ¥200,000 topic to host
-                Script.Text = "Up to now, you only need one answer for each question." & Environment.NewLine & "For the rest of your game, all questions will have four answers." & Environment.NewLine & "Now " + Player1.Text + ", you will need all of your teammates to get your four answers." & Environment.NewLine & "Now, the next question is for ¥200,000 which results in a $30 Crunchyroll Gift Card." & Environment.NewLine & "Before you decide if you want to play on," & Environment.NewLine & "I'll going to give you the topic for the ¥200,000 question." & Environment.NewLine & "It's 2010s in Anime. Do you want to quit or do you feed the need for Otaku Greed?"
+                Script.Text = "Up to now, you only need one answer for each question." & Environment.NewLine & "For the rest of your game, all questions will have four answers." & Environment.NewLine & "Now " + Player1.Text + ", you will need all of your teammates to get your four answers." & Environment.NewLine & "Now, the next question is for ¥200,000 which results in a $30 Crunchyroll Gift Card." & Environment.NewLine & "Before you decide if you want to play on," & Environment.NewLine & "I'll going to give you the topic for the ¥200,000 question." & Environment.NewLine & "It's ____________. Do you want to quit" & Environment.NewLine & "or do you feed the need for Otaku Greed?"
 
                 'enable PlayOn and EndGame
                 EndGame.Enabled = True

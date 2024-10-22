@@ -17,13 +17,13 @@
 
         'Load Data
         QuestionText1.Text = ""
-        QuestionText2.Text = "The Zala Team consist of Athrun, Dearka, Nicol, and who."
+        QuestionText2.Text = ""
         QuestionText3.Text = ""
-        Choice1.Text = "Tolle"
-        Choice2.Text = "Mu"
-        Choice3.Text = "Yzak"
-        Choice4.Text = "Sai"
-        answer = "Yzak"
+        Choice1.Text = ""
+        Choice2.Text = ""
+        Choice3.Text = ""
+        Choice4.Text = ""
+        answer = ""
     End Sub
 
     Private Sub MasterButton_Click(sender As Object, e As EventArgs) Handles MasterButton.Click

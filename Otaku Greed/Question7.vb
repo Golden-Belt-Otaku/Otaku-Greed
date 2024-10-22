@@ -20,21 +20,21 @@
         My.Computer.Audio.Play(My.Resources.Question_7_Think_Cue, AudioPlayMode.Background)
 
         'Load Data
-        QuestionText1.Text = "Which four of the following eight"
-        QuestionText2.Text = "US Soap Operas ended before the"
-        QuestionText3.Text = "Japanese airing of Gundam Seed?"
-        Choice1.Text = "Another World"
-        Choice2.Text = "Port Charles"
-        Choice3.Text = "The Young and the Restless"
-        Choice4.Text = "Hawkins Falls, Population 6200"
-        Choice5.Text = "Guiding Light"
-        Choice6.Text = "Search for Tomorrow"
-        Choice7.Text = "Days of Our Lives"
-        Choice8.Text = "Sunset Beach"
-        answers(0) = "Another World"
-        answers(1) = "Hawkins Falls, Population 6200"
-        answers(2) = "Search for Tomorrow"
-        answers(3) = "Sunset Beach"
+        QuestionText1.Text = ""
+        QuestionText2.Text = ""
+        QuestionText3.Text = ""
+        Choice1.Text = ""
+        Choice2.Text = ""
+        Choice3.Text = ""
+        Choice4.Text = ""
+        Choice5.Text = ""
+        Choice6.Text = ""
+        Choice7.Text = ""
+        Choice8.Text = ""
+        answers(0) = ""
+        answers(1) = ""
+        answers(2) = ""
+        answers(3) = ""
         answerChoice(0) = 1
         answerChoice(1) = 2
         answerChoice(2) = 3

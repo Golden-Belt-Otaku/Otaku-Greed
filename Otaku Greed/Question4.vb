@@ -15,15 +15,15 @@
         My.Computer.Audio.Play(My.Resources.Question_4_Think_Cue, AudioPlayMode.Background)
 
         'Load Data
-        QuestionText1.Text = "The English Translation of the Shikon no Tama means"
-        QuestionText2.Text = "The Jewel of How Many Souls."
+        QuestionText1.Text = ""
+        QuestionText2.Text = ""
         QuestionText3.Text = ""
-        Choice1.Text = "Two"
-        Choice2.Text = "Three"
-        Choice3.Text = "Four"
-        Choice4.Text = "Five"
-        Choice5.Text = "Six"
-        answer = "Four"
+        Choice1.Text = ""
+        Choice2.Text = ""
+        Choice3.Text = ""
+        Choice4.Text = ""
+        Choice5.Text = ""
+        answer = ""
     End Sub
 
     Private Sub MasterButton_Click(sender As Object, e As EventArgs) Handles MasterButton.Click

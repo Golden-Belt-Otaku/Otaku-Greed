@@ -20,22 +20,22 @@
         My.Computer.Audio.Play(My.Resources.Questions_5_and_8_Think_Cue, AudioPlayMode.Background)
 
         'Load Data
-        QuestionText1.Text = "Which four of the folllowing nine were"
-        QuestionText2.Text = "nominated for Best Actor when Snow"
-        QuestionText3.Text = "White with the Red Hair aired in Japan?"
-        Choice1.Text = "Sylvester Stallone"
-        Choice2.Text = "Michael Fassbender"
-        Choice3.Text = "Leonardo DiCaprio"
-        Choice4.Text = "Tom Hardy"
-        Choice5.Text = "Ethan Hawke"
-        Choice6.Text = "Michael Keaton"
-        Choice7.Text = "Bryan Cranston"
-        Choice8.Text = "Ryan Gosling"
-        Choice9.Text = "Eddie Redmayne"
-        answers(0) = "Michael Fassbender"
-        answers(1) = "Leonardo DiCaprio"
-        answers(2) = "Bryan Cranston"
-        answers(3) = "Eddie Redmayne"
+        QuestionText1.Text = ""
+        QuestionText2.Text = ""
+        QuestionText3.Text = ""
+        Choice1.Text = ""
+        Choice2.Text = ""
+        Choice3.Text = ""
+        Choice4.Text = ""
+        Choice5.Text = ""
+        Choice6.Text = ""
+        Choice7.Text = ""
+        Choice8.Text = ""
+        Choice9.Text = ""
+        answers(0) = ""
+        answers(1) = ""
+        answers(2) = ""
+        answers(3) = ""
         answerChoice(0) = 1
         answerChoice(1) = 2
         answerChoice(2) = 3

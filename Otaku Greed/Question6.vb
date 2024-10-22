@@ -20,20 +20,20 @@
         My.Computer.Audio.Play(My.Resources.Question_6_Think_Cue, AudioPlayMode.Background)
 
         'Load Data
-        QuestionText1.Text = "Which four of the following seven"
-        QuestionText2.Text = "Gundam Series were aired on TV in"
-        QuestionText3.Text = "Japan in the 21st Century?"
-        Choice1.Text = "Mobile Suit Gundam ZZ"
-        Choice2.Text = "Mobile Suit Gundam Wing"
-        Choice3.Text = "Gundam Build Divers"
-        Choice4.Text = "Mobile Suit Gundam 00"
-        Choice5.Text = "Mobile Suit Gundam 0083: Stardust Memory"
-        Choice6.Text = "Mobile Suit Gundam SEED Destiny"
-        Choice7.Text = "Mobile Suit Gundam: The Witch from Mercury"
-        answers(0) = "Gundam Build Divers"
-        answers(1) = "Mobile Suit Gundam 00"
-        answers(2) = "Mobile Suit Gundam SEED Destiny"
-        answers(3) = "Mobile Suit Gundam: The Witch from Mercury"
+        QuestionText1.Text = ""
+        QuestionText2.Text = ""
+        QuestionText3.Text = ""
+        Choice1.Text = ""
+        Choice2.Text = ""
+        Choice3.Text = ""
+        Choice4.Text = ""
+        Choice5.Text = ""
+        Choice6.Text = ""
+        Choice7.Text = ""
+        answers(0) = ""
+        answers(1) = ""
+        answers(2) = ""
+        answers(3) = ""
         answerChoice(0) = 1
         answerChoice(1) = 2
         answerChoice(2) = 3

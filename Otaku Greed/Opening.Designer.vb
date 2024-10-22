@@ -40,7 +40,7 @@ Partial Class Opening
         '
         Me.OpeningScript.AutoSize = True
         Me.OpeningScript.Font = New System.Drawing.Font("Microsoft Sans Serif", 27.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.OpeningScript.Location = New System.Drawing.Point(-7, 26)
+        Me.OpeningScript.Location = New System.Drawing.Point(19, 26)
         Me.OpeningScript.Name = "OpeningScript"
         Me.OpeningScript.Size = New System.Drawing.Size(946, 336)
         Me.OpeningScript.TabIndex = 1

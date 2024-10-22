@@ -15,15 +15,15 @@
         My.Computer.Audio.Play(My.Resources.Question_3_Think_Cue, AudioPlayMode.Background)
 
         'Load Data
-        QuestionText1.Text = "In which ""Valvrave the Liberator"" episode"
-        QuestionText2.Text = "does Shōko won the Module 77 Election?"
+        QuestionText1.Text = ""
+        QuestionText2.Text = ""
         QuestionText3.Text = ""
-        Choice1.Text = "Campaign Promise of Love"
-        Choice2.Text = "Sadness is Like the Falling Snow"
-        Choice3.Text = "The Heretic Activates"
-        Choice4.Text = "The Cost of Lies"
-        Choice5.Text = "The Operation to Retake Module 77"
-        answer = "Campaign Promise of Love"
+        Choice1.Text = ""
+        Choice2.Text = ""
+        Choice3.Text = ""
+        Choice4.Text = ""
+        Choice5.Text = ""
+        answer = ""
     End Sub
 
     Private Sub MasterButton_Click(sender As Object, e As EventArgs) Handles MasterButton.Click

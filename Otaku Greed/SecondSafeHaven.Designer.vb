@@ -207,7 +207,7 @@ Partial Class SecondSafeHaven
         Me.Script.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Script.Location = New System.Drawing.Point(191, 107)
         Me.Script.Name = "Script"
-        Me.Script.Size = New System.Drawing.Size(819, 290)
+        Me.Script.Size = New System.Drawing.Size(787, 290)
         Me.Script.TabIndex = 91
         Me.Script.Text = resources.GetString("Script.Text")
         '

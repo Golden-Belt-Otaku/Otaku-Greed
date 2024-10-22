@@ -20,19 +20,19 @@
         My.Computer.Audio.Play(My.Resources.Questions_5_and_8_Think_Cue, AudioPlayMode.BackgroundLoop)
 
         'Load Data
-        QuestionText1.Text = "Which four of the following six"
-        QuestionText2.Text = "anime series debut in 2014?"
+        QuestionText1.Text = ""
+        QuestionText2.Text = ""
         QuestionText3.Text = ""
-        Choice1.Text = "Sailor Moon Crystal"
-        Choice2.Text = "Girly Air Force"
-        Choice3.Text = "Akame ga Kill!"
-        Choice4.Text = "Blade & Soul"
-        Choice5.Text = "Fairy Tail"
-        Choice6.Text = "Your Lie in April"
-        answers(0) = "Sailor Moon Crystal"
-        answers(1) = "Akame ga Kill!"
-        answers(2) = "Blade & Soul"
-        answers(3) = "Your Lie in April"
+        Choice1.Text = ""
+        Choice2.Text = ""
+        Choice3.Text = ""
+        Choice4.Text = ""
+        Choice5.Text = ""
+        Choice6.Text = ""
+        answers(0) = ""
+        answers(1) = ""
+        answers(2) = ""
+        answers(3) = ""
         answerChoice(0) = 1
         answerChoice(1) = 2
         answerChoice(2) = 3

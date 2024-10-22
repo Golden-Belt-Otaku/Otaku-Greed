@@ -201,7 +201,7 @@ Partial Class Victory
         Me.Script.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Script.Location = New System.Drawing.Point(185, 105)
         Me.Script.Name = "Script"
-        Me.Script.Size = New System.Drawing.Size(465, 203)
+        Me.Script.Size = New System.Drawing.Size(455, 203)
         Me.Script.TabIndex = 123
         Me.Script.Text = resources.GetString("Script.Text")
         '
