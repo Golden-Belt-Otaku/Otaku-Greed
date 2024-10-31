@@ -71,7 +71,7 @@
                 Money7.BackColor = Color.Green
                 Money7.ForeColor = Color.White
 
-                Script.Text = "... ¥1,000,000 which results in a $35 Crunchyroll Gift Card" & Environment.NewLine & " for each surviving member. The value for both the question  doubles to ..."
+                Script.Text = "... ¥1,000,000 which results in a $35 Crunchyroll Gift Card" & Environment.NewLine & " for each surviving member. The value for the question  doubles to ..."
             Case 9
                 'Money8 to Gold
                 Money8.BackColor = Color.Gold

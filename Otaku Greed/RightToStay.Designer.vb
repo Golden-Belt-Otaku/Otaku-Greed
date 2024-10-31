@@ -40,7 +40,12 @@ Partial Class RightToStay
         Me.Player1 = New System.Windows.Forms.Label()
         Me.Player4 = New System.Windows.Forms.Label()
         Me.Player5 = New System.Windows.Forms.Label()
-        Me.Script = New System.Windows.Forms.Label()
+        Me.Pool1 = New System.Windows.Forms.Label()
+        Me.Pool2 = New System.Windows.Forms.Label()
+        Me.Pool3 = New System.Windows.Forms.Label()
+        Me.Pool4 = New System.Windows.Forms.Label()
+        Me.Pool5 = New System.Windows.Forms.Label()
+        Me.Pool6 = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'ButtonA
@@ -227,22 +232,77 @@ Partial Class RightToStay
         Me.Player5.Text = "Player5"
         Me.Player5.Visible = False
         '
-        'Script
+        'Pool1
         '
-        Me.Script.AutoSize = True
-        Me.Script.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Script.Location = New System.Drawing.Point(24, 76)
-        Me.Script.Name = "Script"
-        Me.Script.Size = New System.Drawing.Size(457, 29)
-        Me.Script.TabIndex = 21
-        Me.Script.Text = "Every Otaku Team has a common enemy."
+        Me.Pool1.AutoSize = True
+        Me.Pool1.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Pool1.Location = New System.Drawing.Point(56, 178)
+        Me.Pool1.Name = "Pool1"
+        Me.Pool1.Size = New System.Drawing.Size(76, 29)
+        Me.Pool1.TabIndex = 21
+        Me.Pool1.Text = "Pool1"
+        '
+        'Pool2
+        '
+        Me.Pool2.AutoSize = True
+        Me.Pool2.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Pool2.Location = New System.Drawing.Point(191, 178)
+        Me.Pool2.Name = "Pool2"
+        Me.Pool2.Size = New System.Drawing.Size(76, 29)
+        Me.Pool2.TabIndex = 22
+        Me.Pool2.Text = "Pool2"
+        '
+        'Pool3
+        '
+        Me.Pool3.AutoSize = True
+        Me.Pool3.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Pool3.Location = New System.Drawing.Point(350, 178)
+        Me.Pool3.Name = "Pool3"
+        Me.Pool3.Size = New System.Drawing.Size(76, 29)
+        Me.Pool3.TabIndex = 23
+        Me.Pool3.Text = "Pool3"
+        '
+        'Pool4
+        '
+        Me.Pool4.AutoSize = True
+        Me.Pool4.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Pool4.Location = New System.Drawing.Point(506, 178)
+        Me.Pool4.Name = "Pool4"
+        Me.Pool4.Size = New System.Drawing.Size(76, 29)
+        Me.Pool4.TabIndex = 24
+        Me.Pool4.Text = "Pool4"
+        '
+        'Pool5
+        '
+        Me.Pool5.AutoSize = True
+        Me.Pool5.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Pool5.Location = New System.Drawing.Point(649, 178)
+        Me.Pool5.Name = "Pool5"
+        Me.Pool5.Size = New System.Drawing.Size(76, 29)
+        Me.Pool5.TabIndex = 25
+        Me.Pool5.Text = "Pool5"
+        '
+        'Pool6
+        '
+        Me.Pool6.AutoSize = True
+        Me.Pool6.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Pool6.Location = New System.Drawing.Point(805, 178)
+        Me.Pool6.Name = "Pool6"
+        Me.Pool6.Size = New System.Drawing.Size(76, 29)
+        Me.Pool6.TabIndex = 26
+        Me.Pool6.Text = "Pool6"
         '
         'RightToStay
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(1008, 537)
-        Me.Controls.Add(Me.Script)
+        Me.Controls.Add(Me.Pool6)
+        Me.Controls.Add(Me.Pool5)
+        Me.Controls.Add(Me.Pool4)
+        Me.Controls.Add(Me.Pool3)
+        Me.Controls.Add(Me.Pool2)
+        Me.Controls.Add(Me.Pool1)
         Me.Controls.Add(Me.Player3)
         Me.Controls.Add(Me.Player2)
         Me.Controls.Add(Me.Player1)
@@ -286,5 +346,10 @@ Partial Class RightToStay
     Friend WithEvents Player1 As Label
     Friend WithEvents Player4 As Label
     Friend WithEvents Player5 As Label
-    Friend WithEvents Script As Label
+    Friend WithEvents Pool1 As Label
+    Friend WithEvents Pool2 As Label
+    Friend WithEvents Pool3 As Label
+    Friend WithEvents Pool4 As Label
+    Friend WithEvents Pool5 As Label
+    Friend WithEvents Pool6 As Label
 End Class

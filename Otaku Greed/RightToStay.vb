@@ -9,6 +9,14 @@
         My.Computer.Audio.Stop()
         My.Computer.Audio.Play(My.Resources.Right_to_Stay, AudioPlayMode.BackgroundLoop)
 
+        'pool order
+        Pool1.Text = players(0)
+        Pool2.Text = players(1)
+        Pool3.Text = players(2)
+        Pool4.Text = players(3)
+        Pool5.Text = players(4)
+        Pool6.Text = players(5)
+
         'Close opening
         Opening.Close()
     End Sub
@@ -101,7 +109,7 @@
                 FirstHalfPlayerScreen.Player2.Text = FirstHalfPlayerScreen.team(1)
                 FirstHalfPlayerScreen.Player3.Text = FirstHalfPlayerScreen.team(2)
                 FirstHalfPlayerScreen.Player4.Text = FirstHalfPlayerScreen.team(3)
-                FirstHalfPlayerScreen.Player5.Text = FirstHalfPlayerScreen.team(5)
+                FirstHalfPlayerScreen.Player5.Text = FirstHalfPlayerScreen.team(4)
 
                 'open mainrules
                 MainRules.Show()
@@ -124,80 +132,80 @@
                 Case 1
                     Select Case LabelA.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(0)
+                            FirstHalfPlayerScreen.team(0) = Pool1.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(0)
+                            FirstHalfPlayerScreen.team(1) = Pool1.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(0)
+                            FirstHalfPlayerScreen.team(2) = Pool1.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(0)
+                            FirstHalfPlayerScreen.team(3) = Pool1.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(0)
+                            FirstHalfPlayerScreen.team(4) = Pool1.Text
                     End Select
                 Case 2
                     Select Case LabelA.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(1)
+                            FirstHalfPlayerScreen.team(0) = Pool2.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(1)
+                            FirstHalfPlayerScreen.team(1) = Pool2.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(1)
+                            FirstHalfPlayerScreen.team(2) = Pool2.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(1)
+                            FirstHalfPlayerScreen.team(3) = Pool2.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(1)
+                            FirstHalfPlayerScreen.team(4) = Pool2.Text
                     End Select
                 Case 3
                     Select Case LabelA.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(2)
+                            FirstHalfPlayerScreen.team(0) = Pool3.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(2)
+                            FirstHalfPlayerScreen.team(1) = Pool3.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(2)
+                            FirstHalfPlayerScreen.team(2) = Pool3.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(2)
+                            FirstHalfPlayerScreen.team(3) = Pool3.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(2)
+                            FirstHalfPlayerScreen.team(4) = Pool3.Text
                     End Select
                 Case 4
                     Select Case LabelA.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(3)
+                            FirstHalfPlayerScreen.team(0) = Pool4.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(3)
+                            FirstHalfPlayerScreen.team(1) = Pool4.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(3)
+                            FirstHalfPlayerScreen.team(2) = Pool4.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(3)
+                            FirstHalfPlayerScreen.team(3) = Pool4.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(3)
+                            FirstHalfPlayerScreen.team(4) = Pool4.Text
                     End Select
                 Case 5
                     Select Case LabelA.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(4)
+                            FirstHalfPlayerScreen.team(0) = Pool5.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(4)
+                            FirstHalfPlayerScreen.team(1) = Pool5.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(4)
+                            FirstHalfPlayerScreen.team(2) = Pool5.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(4)
+                            FirstHalfPlayerScreen.team(3) = Pool5.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(4)
+                            FirstHalfPlayerScreen.team(4) = Pool5.Text
                     End Select
                 Case 6
                     Select Case LabelA.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(5)
+                            FirstHalfPlayerScreen.team(0) = Pool6.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(5)
+                            FirstHalfPlayerScreen.team(1) = Pool6.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(5)
+                            FirstHalfPlayerScreen.team(2) = Pool6.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(5)
+                            FirstHalfPlayerScreen.team(3) = Pool6.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(5)
+                            FirstHalfPlayerScreen.team(4) = Pool6.Text
                     End Select
             End Select
         End If
@@ -221,80 +229,80 @@
                 Case 1
                     Select Case LabelB.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(0)
+                            FirstHalfPlayerScreen.team(0) = Pool1.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(0)
+                            FirstHalfPlayerScreen.team(1) = Pool1.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(0)
+                            FirstHalfPlayerScreen.team(2) = Pool1.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(0)
+                            FirstHalfPlayerScreen.team(3) = Pool1.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(0)
+                            FirstHalfPlayerScreen.team(4) = Pool1.Text
                     End Select
                 Case 2
                     Select Case LabelB.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(1)
+                            FirstHalfPlayerScreen.team(0) = Pool2.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(1)
+                            FirstHalfPlayerScreen.team(1) = Pool2.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(1)
+                            FirstHalfPlayerScreen.team(2) = Pool2.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(1)
+                            FirstHalfPlayerScreen.team(3) = Pool2.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(1)
+                            FirstHalfPlayerScreen.team(4) = Pool2.Text
                     End Select
                 Case 3
                     Select Case LabelB.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(2)
+                            FirstHalfPlayerScreen.team(0) = Pool3.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(2)
+                            FirstHalfPlayerScreen.team(1) = Pool3.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(2)
+                            FirstHalfPlayerScreen.team(2) = Pool3.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(2)
+                            FirstHalfPlayerScreen.team(3) = Pool3.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(2)
+                            FirstHalfPlayerScreen.team(4) = Pool3.Text
                     End Select
                 Case 4
                     Select Case LabelB.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(3)
+                            FirstHalfPlayerScreen.team(0) = Pool4.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(3)
+                            FirstHalfPlayerScreen.team(1) = Pool4.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(3)
+                            FirstHalfPlayerScreen.team(2) = Pool4.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(3)
+                            FirstHalfPlayerScreen.team(3) = Pool4.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(3)
+                            FirstHalfPlayerScreen.team(4) = Pool4.Text
                     End Select
                 Case 5
                     Select Case LabelB.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(4)
+                            FirstHalfPlayerScreen.team(0) = Pool5.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(4)
+                            FirstHalfPlayerScreen.team(1) = Pool5.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(4)
+                            FirstHalfPlayerScreen.team(2) = Pool5.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(4)
+                            FirstHalfPlayerScreen.team(3) = Pool5.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(4)
+                            FirstHalfPlayerScreen.team(4) = Pool5.Text
                     End Select
                 Case 6
                     Select Case LabelB.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(5)
+                            FirstHalfPlayerScreen.team(0) = Pool6.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(5)
+                            FirstHalfPlayerScreen.team(1) = Pool6.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(5)
+                            FirstHalfPlayerScreen.team(2) = Pool6.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(5)
+                            FirstHalfPlayerScreen.team(3) = Pool6.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(5)
+                            FirstHalfPlayerScreen.team(4) = Pool6.Text
                     End Select
             End Select
         End If
@@ -318,80 +326,80 @@
                 Case 1
                     Select Case LabelC.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(0)
+                            FirstHalfPlayerScreen.team(0) = Pool1.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(0)
+                            FirstHalfPlayerScreen.team(1) = Pool1.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(0)
+                            FirstHalfPlayerScreen.team(2) = Pool1.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(0)
+                            FirstHalfPlayerScreen.team(3) = Pool1.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(0)
+                            FirstHalfPlayerScreen.team(4) = Pool1.Text
                     End Select
                 Case 2
                     Select Case LabelC.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(1)
+                            FirstHalfPlayerScreen.team(0) = Pool2.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(1)
+                            FirstHalfPlayerScreen.team(1) = Pool2.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(1)
+                            FirstHalfPlayerScreen.team(2) = Pool2.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(1)
+                            FirstHalfPlayerScreen.team(3) = Pool2.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(1)
+                            FirstHalfPlayerScreen.team(4) = Pool2.Text
                     End Select
                 Case 3
                     Select Case LabelC.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(2)
+                            FirstHalfPlayerScreen.team(0) = Pool3.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(2)
+                            FirstHalfPlayerScreen.team(1) = Pool3.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(2)
+                            FirstHalfPlayerScreen.team(2) = Pool3.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(2)
+                            FirstHalfPlayerScreen.team(3) = Pool3.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(2)
+                            FirstHalfPlayerScreen.team(4) = Pool3.Text
                     End Select
                 Case 4
                     Select Case LabelC.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(3)
+                            FirstHalfPlayerScreen.team(0) = Pool4.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(3)
+                            FirstHalfPlayerScreen.team(1) = Pool4.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(3)
+                            FirstHalfPlayerScreen.team(2) = Pool4.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(3)
+                            FirstHalfPlayerScreen.team(3) = Pool4.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(3)
+                            FirstHalfPlayerScreen.team(4) = Pool4.Text
                     End Select
                 Case 5
                     Select Case LabelC.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(4)
+                            FirstHalfPlayerScreen.team(0) = Pool5.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(4)
+                            FirstHalfPlayerScreen.team(1) = Pool5.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(4)
+                            FirstHalfPlayerScreen.team(2) = Pool5.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(4)
+                            FirstHalfPlayerScreen.team(3) = Pool5.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(4)
+                            FirstHalfPlayerScreen.team(4) = Pool5.Text
                     End Select
                 Case 6
                     Select Case LabelC.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(5)
+                            FirstHalfPlayerScreen.team(0) = Pool6.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(5)
+                            FirstHalfPlayerScreen.team(1) = Pool6.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(5)
+                            FirstHalfPlayerScreen.team(2) = Pool6.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(5)
+                            FirstHalfPlayerScreen.team(3) = Pool6.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(5)
+                            FirstHalfPlayerScreen.team(4) = Pool6.Text
                     End Select
             End Select
         End If
@@ -415,80 +423,80 @@
                 Case 1
                     Select Case LabelD.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(0)
+                            FirstHalfPlayerScreen.team(0) = Pool1.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(0)
+                            FirstHalfPlayerScreen.team(1) = Pool1.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(0)
+                            FirstHalfPlayerScreen.team(2) = Pool1.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(0)
+                            FirstHalfPlayerScreen.team(3) = Pool1.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(0)
+                            FirstHalfPlayerScreen.team(4) = Pool1.Text
                     End Select
                 Case 2
                     Select Case LabelD.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(1)
+                            FirstHalfPlayerScreen.team(0) = Pool2.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(1)
+                            FirstHalfPlayerScreen.team(1) = Pool2.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(1)
+                            FirstHalfPlayerScreen.team(2) = Pool2.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(1)
+                            FirstHalfPlayerScreen.team(3) = Pool2.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(1)
+                            FirstHalfPlayerScreen.team(4) = Pool2.Text
                     End Select
                 Case 3
                     Select Case LabelD.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(2)
+                            FirstHalfPlayerScreen.team(0) = Pool3.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(2)
+                            FirstHalfPlayerScreen.team(1) = Pool3.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(2)
+                            FirstHalfPlayerScreen.team(2) = Pool3.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(2)
+                            FirstHalfPlayerScreen.team(3) = Pool3.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(2)
+                            FirstHalfPlayerScreen.team(4) = Pool3.Text
                     End Select
                 Case 4
                     Select Case LabelD.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(3)
+                            FirstHalfPlayerScreen.team(0) = Pool4.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(3)
+                            FirstHalfPlayerScreen.team(1) = Pool4.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(3)
+                            FirstHalfPlayerScreen.team(2) = Pool4.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(3)
+                            FirstHalfPlayerScreen.team(3) = Pool4.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(3)
+                            FirstHalfPlayerScreen.team(4) = Pool4.Text
                     End Select
                 Case 5
                     Select Case LabelD.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(4)
+                            FirstHalfPlayerScreen.team(0) = Pool5.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(4)
+                            FirstHalfPlayerScreen.team(1) = Pool5.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(4)
+                            FirstHalfPlayerScreen.team(2) = Pool5.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(4)
+                            FirstHalfPlayerScreen.team(3) = Pool5.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(4)
+                            FirstHalfPlayerScreen.team(4) = Pool5.Text
                     End Select
                 Case 6
                     Select Case LabelD.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(5)
+                            FirstHalfPlayerScreen.team(0) = Pool6.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(5)
+                            FirstHalfPlayerScreen.team(1) = Pool6.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(5)
+                            FirstHalfPlayerScreen.team(2) = Pool6.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(5)
+                            FirstHalfPlayerScreen.team(3) = Pool6.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(5)
+                            FirstHalfPlayerScreen.team(4) = Pool6.Text
                     End Select
             End Select
         End If
@@ -512,80 +520,80 @@
                 Case 1
                     Select Case LabelE.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(0)
+                            FirstHalfPlayerScreen.team(0) = Pool1.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(0)
+                            FirstHalfPlayerScreen.team(1) = Pool1.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(0)
+                            FirstHalfPlayerScreen.team(2) = Pool1.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(0)
+                            FirstHalfPlayerScreen.team(3) = Pool1.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(0)
+                            FirstHalfPlayerScreen.team(4) = Pool1.Text
                     End Select
                 Case 2
                     Select Case LabelE.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(1)
+                            FirstHalfPlayerScreen.team(0) = Pool2.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(1)
+                            FirstHalfPlayerScreen.team(1) = Pool2.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(1)
+                            FirstHalfPlayerScreen.team(2) = Pool2.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(1)
+                            FirstHalfPlayerScreen.team(3) = Pool2.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(1)
+                            FirstHalfPlayerScreen.team(4) = Pool2.Text
                     End Select
                 Case 3
                     Select Case LabelE.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(2)
+                            FirstHalfPlayerScreen.team(0) = Pool3.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(2)
+                            FirstHalfPlayerScreen.team(1) = Pool3.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(2)
+                            FirstHalfPlayerScreen.team(2) = Pool3.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(2)
+                            FirstHalfPlayerScreen.team(3) = Pool3.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(2)
+                            FirstHalfPlayerScreen.team(4) = Pool3.Text
                     End Select
                 Case 4
                     Select Case LabelE.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(3)
+                            FirstHalfPlayerScreen.team(0) = Pool4.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(3)
+                            FirstHalfPlayerScreen.team(1) = Pool4.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(3)
+                            FirstHalfPlayerScreen.team(2) = Pool4.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(3)
+                            FirstHalfPlayerScreen.team(3) = Pool4.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(3)
+                            FirstHalfPlayerScreen.team(4) = Pool4.Text
                     End Select
                 Case 5
                     Select Case LabelE.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(4)
+                            FirstHalfPlayerScreen.team(0) = Pool5.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(4)
+                            FirstHalfPlayerScreen.team(1) = Pool5.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(4)
+                            FirstHalfPlayerScreen.team(2) = Pool5.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(4)
+                            FirstHalfPlayerScreen.team(3) = Pool5.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(4)
+                            FirstHalfPlayerScreen.team(4) = Pool5.Text
                     End Select
                 Case 6
                     Select Case LabelE.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(5)
+                            FirstHalfPlayerScreen.team(0) = Pool6.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(5)
+                            FirstHalfPlayerScreen.team(1) = Pool6.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(5)
+                            FirstHalfPlayerScreen.team(2) = Pool6.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(5)
+                            FirstHalfPlayerScreen.team(3) = Pool6.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(5)
+                            FirstHalfPlayerScreen.team(4) = Pool6.Text
                     End Select
             End Select
         End If
@@ -609,80 +617,80 @@
                 Case 1
                     Select Case LabelF.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(0)
+                            FirstHalfPlayerScreen.team(0) = Pool1.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(0)
+                            FirstHalfPlayerScreen.team(1) = Pool1.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(0)
+                            FirstHalfPlayerScreen.team(2) = Pool1.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(0)
+                            FirstHalfPlayerScreen.team(3) = Pool1.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(0)
+                            FirstHalfPlayerScreen.team(4) = Pool1.Text
                     End Select
                 Case 2
                     Select Case LabelF.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(1)
+                            FirstHalfPlayerScreen.team(0) = Pool2.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(1)
+                            FirstHalfPlayerScreen.team(1) = Pool2.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(1)
+                            FirstHalfPlayerScreen.team(2) = Pool2.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(1)
+                            FirstHalfPlayerScreen.team(3) = Pool2.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(1)
+                            FirstHalfPlayerScreen.team(4) = Pool2.Text
                     End Select
                 Case 3
                     Select Case LabelF.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(2)
+                            FirstHalfPlayerScreen.team(0) = Pool3.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(2)
+                            FirstHalfPlayerScreen.team(1) = Pool3.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(2)
+                            FirstHalfPlayerScreen.team(2) = Pool3.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(2)
+                            FirstHalfPlayerScreen.team(3) = Pool3.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(2)
+                            FirstHalfPlayerScreen.team(4) = Pool3.Text
                     End Select
                 Case 4
                     Select Case LabelF.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(3)
+                            FirstHalfPlayerScreen.team(0) = Pool4.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(3)
+                            FirstHalfPlayerScreen.team(1) = Pool4.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(3)
+                            FirstHalfPlayerScreen.team(2) = Pool4.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(3)
+                            FirstHalfPlayerScreen.team(3) = Pool4.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(3)
+                            FirstHalfPlayerScreen.team(4) = Pool4.Text
                     End Select
                 Case 5
                     Select Case LabelF.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(4)
+                            FirstHalfPlayerScreen.team(0) = Pool5.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(4)
+                            FirstHalfPlayerScreen.team(1) = Pool5.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(4)
+                            FirstHalfPlayerScreen.team(2) = Pool5.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(4)
+                            FirstHalfPlayerScreen.team(3) = Pool5.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(4)
+                            FirstHalfPlayerScreen.team(4) = Pool5.Text
                     End Select
                 Case 6
                     Select Case LabelF.Text
                         Case "1"
-                            FirstHalfPlayerScreen.team(0) = players(5)
+                            FirstHalfPlayerScreen.team(0) = Pool6.Text
                         Case "2"
-                            FirstHalfPlayerScreen.team(1) = players(5)
+                            FirstHalfPlayerScreen.team(1) = Pool6.Text
                         Case "3"
-                            FirstHalfPlayerScreen.team(2) = players(5)
+                            FirstHalfPlayerScreen.team(2) = Pool6.Text
                         Case "4"
-                            FirstHalfPlayerScreen.team(3) = players(5)
+                            FirstHalfPlayerScreen.team(3) = Pool6.Text
                         Case "5"
-                            FirstHalfPlayerScreen.team(4) = players(5)
+                            FirstHalfPlayerScreen.team(4) = Pool6.Text
                     End Select
             End Select
         End If

@@ -16,7 +16,7 @@
         EnterPlayersFile.OpenFile()
 
         'read the topic file names
-        Opening.players = IO.File.ReadAllLines(EnterPlayersFile.FileName)
+        RightToStay.players = IO.File.ReadAllLines(EnterPlayersFile.FileName)
 
         'show the opening and player windows
         Opening.Show()

@@ -117,6 +117,9 @@
                     'Change to 75 Won
                     MasterButton.Text = "75 Won"
                 Else
+                    'change choice to answer
+                    choice = answer
+
                     'perform incorrect
                     incorrect()
 

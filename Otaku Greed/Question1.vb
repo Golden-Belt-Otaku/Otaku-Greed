@@ -120,6 +120,9 @@
                     'hide
                     Hide()
                 Else
+                    'change choice to answer
+                    choice = answer
+
                     'perform correct
                     correct()
 
