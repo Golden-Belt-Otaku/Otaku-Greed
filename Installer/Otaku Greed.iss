@@ -29,6 +29,8 @@ Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
 PrivilegesRequired=admin
+; The optional JoyToKey profile copy goes to the Documents folder on purpose.
+UsedUserAreasWarning=no
 ; .NET Framework 4.8.1 needs Windows 10 version 20H2 or later.
 MinVersion=10.0.19042
 
@@ -37,11 +39,18 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
+Name: "joytokeyprofile"; Description: "Copy the buzzer profile to Documents\JoyToKey"; GroupDescription: "JoyToKey:"
 
 [Files]
 ; The sounds and images are embedded in the exe, so these are the only files.
 Source: "{#BuildDir}\{#AppExeName}"; DestDir: "{app}"; Flags: ignoreversion
 Source: "{#BuildDir}\{#AppExeName}.config"; DestDir: "{app}"; Flags: ignoreversion
+; JoyToKey buzzer profile (Button 1 = the 1 key, Button 16 = the = key).
+; A copy is always kept with the game. The optional second copy goes where
+; JoyToKey looks for profiles; it never replaces an existing profile and is
+; left in place on uninstall.
+Source: "JoyToKey\Otaku Greed.cfg"; DestDir: "{app}\JoyToKey"; Flags: ignoreversion
+Source: "JoyToKey\Otaku Greed.cfg"; DestDir: "{userdocs}\JoyToKey"; Tasks: joytokeyprofile; Flags: onlyifdoesntexist uninsneveruninstall
 
 [Icons]
 Name: "{group}\{#AppName}"; Filename: "{app}\{#AppExeName}"
