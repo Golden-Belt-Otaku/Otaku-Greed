@@ -15,7 +15,7 @@
   <Identity
     Name="GoldenBeltOtaku.OtakuGreed"
     Publisher="CN=Golden Belt Otaku LLC"
-    Version="1.1.0.0" />
+    Version="1.2.0.0" />
 
   <Properties>
     <DisplayName>Otaku Greed</DisplayName>
