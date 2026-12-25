@@ -31,8 +31,8 @@ WizardStyle=modern
 PrivilegesRequired=admin
 ; The optional JoyToKey profile copy goes to the Documents folder on purpose.
 UsedUserAreasWarning=no
-; .NET Framework 4.8.1 needs Windows 10 version 20H2 or later.
-MinVersion=10.0.19042
+; The same minimum Windows version as the MSIX package (Windows 10 version 2004).
+MinVersion=10.0.19041
 
 [Languages]
 Name: "english"; MessagesFile: "compiler:Default.isl"
@@ -62,26 +62,26 @@ Filename: "{app}\{#AppExeName}"; Description: "{cm:LaunchProgram,{#AppName}}"; F
 
 [Code]
 const
-  // "Release" value written by the .NET Framework 4.8.1 installer.
-  DotNet481Release = 533320;
+  // "Release" value written by the .NET Framework 4.8 installer.
+  DotNet48Release = 528040;
 
-function IsDotNet481Installed(): Boolean;
+function IsDotNet48Installed(): Boolean;
 var
   Release: Cardinal;
 begin
   Result := RegQueryDWordValue(HKLM,
     'SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Full', 'Release', Release)
-    and (Release >= DotNet481Release);
+    and (Release >= DotNet48Release);
 end;
 
 function InitializeSetup(): Boolean;
 begin
   Result := True;
-  if not IsDotNet481Installed() then
+  if not IsDotNet48Installed() then
   begin
     Result := MsgBox(
-      '{#AppName} needs Microsoft .NET Framework 4.8.1, which was not found on this computer.' + #13#10 + #13#10 +
-      'You can download it from https://dotnet.microsoft.com/download/dotnet-framework/net481' + #13#10 + #13#10 +
+      '{#AppName} needs Microsoft .NET Framework 4.8, which was not found on this computer.' + #13#10 + #13#10 +
+      'You can download it from https://dotnet.microsoft.com/download/dotnet-framework/net48' + #13#10 + #13#10 +
       'Install {#AppName} anyway?',
       mbConfirmation, MB_YESNO or MB_DEFBUTTON2) = IDYES;
   end;

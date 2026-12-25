@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap rescap">
+
+  <!--
+    Name and Publisher identify this application to Windows. Do not change them
+    between versions, or upgrades will install side by side instead of replacing.
+    Publisher must match the subject of the certificate the package is signed with.
+    Version must match AssemblyVersion in Otaku Greed\Properties\AssemblyInfo.cs
+    (Installer\Build-Msix.ps1 checks this).
+  -->
+  <Identity
+    Name="GoldenBeltOtaku.OtakuGreed"
+    Publisher="CN=Golden Belt Otaku LLC"
+    Version="1.1.0.0" />
+
+  <Properties>
+    <DisplayName>Otaku Greed</DisplayName>
+    <PublisherDisplayName>Golden Belt Otaku LLC</PublisherDisplayName>
+    <Logo>Images\StoreLogo.png</Logo>
+  </Properties>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="en-US" />
+  </Resources>
+
+  <Applications>
+    <Application Id="App" Executable="$targetnametoken$.exe" EntryPoint="$targetentrypoint$">
+      <uap:VisualElements
+        DisplayName="Otaku Greed"
+        Description="Host software for the Otaku Greed team quiz game"
+        BackgroundColor="transparent"
+        Square150x150Logo="Images\Square150x150Logo.png"
+        Square44x44Logo="Images\Square44x44Logo.png">
+        <uap:DefaultTile Wide310x150Logo="Images\Wide310x150Logo.png" />
+      </uap:VisualElements>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>
