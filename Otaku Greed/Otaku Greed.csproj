@@ -9,7 +9,7 @@
     <RootNamespace>Otaku_Greed</RootNamespace>
     <AssemblyName>Otaku Greed</AssemblyName>
     <StartupObject>Otaku_Greed.Program</StartupObject>
-    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <Deterministic>true</Deterministic>
@@ -328,6 +328,12 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="..\Installer\JoyToKey\Otaku Greed.cfg">
+      <Link>JoyToKey\Otaku Greed.cfg</Link>
+      <LogicalName>Otaku_Greed.JoyToKey.cfg</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
     <None Include="Resources\Otaku Greed %28Software%29.png" />
     <None Include="Resources\1M JPY Think Cue.wav" />
     <None Include="Resources\25,000 JPY Think Cue.wav" />
@@ -351,9 +357,9 @@
     <None Include="Resources\Ending Theme.wav" />
   </ItemGroup>
   <ItemGroup>
-    <BootstrapperPackage Include=".NETFramework,Version=v4.8.1">
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
       <Visible>False</Visible>
-      <ProductName>Microsoft .NET Framework 4.8.1 %28x86 and x64%29</ProductName>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 and x64%29</ProductName>
       <Install>true</Install>
     </BootstrapperPackage>
     <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
