@@ -57,3 +57,7 @@ The installer:
 - optionally copies the profile to `Documents\JoyToKey`, without replacing an existing profile of the same name.
 
 It does not install JoyToKey itself.
+
+## License
+
+Otaku-Greed is released under the [MIT License](LICENSE).
