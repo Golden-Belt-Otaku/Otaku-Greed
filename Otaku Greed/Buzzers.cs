@@ -14,6 +14,9 @@ namespace Otaku_Greed
     /// The keys are picked up for the whole game, whichever of its windows has the focus,
     /// so it does not matter if the host screen or the player screen was clicked last.
     /// If the JoyToKey profile is changed, change the two keys below to match.
+    ///
+    /// The host can press the reset key (Backspace) on the keyboard to open the buzzers
+    /// again after a player buzzed in by accident.
     /// </summary>
     internal static class Buzzers
     {
@@ -23,8 +26,12 @@ namespace Otaku_Greed
         /// <summary>Key sent by JoyToKey for buzzer 2 (Button16=1, BB:00:00:00).</summary>
         public const Keys Buzzer2Key = Keys.Oemplus;
 
+        /// <summary>Key the host presses to open the buzzers again after an accidental buzz.</summary>
+        public const Keys ResetKey = Keys.Back;
+
         private static bool installed;
         private static Action<int> buzzedIn;
+        private static Func<bool> resetRequested;
 
         /// <summary>True while the game is waiting for a player to buzz in.</summary>
         public static bool IsArmed
@@ -54,6 +61,15 @@ namespace Otaku_Greed
         }
 
         /// <summary>
+        /// Sets what happens when the host presses the reset key. The handler returns
+        /// true if there was a buzz to reset. Pass null to switch the reset key off.
+        /// </summary>
+        public static void SetResetHandler(Func<bool> onResetRequested)
+        {
+            resetRequested = onResetRequested;
+        }
+
+        /// <summary>
         /// Closes the buzzers, any buzzer pressed after this is ignored.
         /// </summary>
         public static void Disarm()
@@ -79,10 +95,15 @@ namespace Otaku_Greed
 
         /// <summary>
         /// Handles a key that was pressed. Returns true if the key was a buzzer key
-        /// and the buzzers were open.
+        /// and the buzzers were open, or the reset key and there was a buzz to reset.
         /// </summary>
         public static bool KeyPressed(Keys key)
         {
+            if ((key & Keys.KeyCode) == ResetKey)
+            {
+                return resetRequested != null && resetRequested();
+            }
+
             int buzzer = BuzzerFromKey(key);
 
             if (buzzer == 0 || buzzedIn == null)

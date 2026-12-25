@@ -32,9 +32,9 @@ The Terminator showdowns use two buzzers, read as keyboard keys:
 - The first press locks out the other buzzer, turns that player's name red on the host and player screens, and shows who buzzed in on the host script.
 - The buzzers close, and the red clears, when the host clicks the player who lost.
 - The keys work whichever of the game's windows has focus.
-- There is no way to re-open the buzzers after an accidental buzz.
+- After an accidental buzz, the host presses Backspace on the keyboard. This clears the red name, puts the host script back, and opens both buzzers again. Backspace does nothing unless a player has buzzed in.
 
-The keys are two constants at the top of `Otaku Greed\Buzzers.cs`.
+The buzzer keys and the reset key are constants at the top of `Otaku Greed\Buzzers.cs`.
 
 ### JoyToKey
 

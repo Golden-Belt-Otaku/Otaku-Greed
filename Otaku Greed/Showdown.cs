@@ -11,6 +11,9 @@ namespace Otaku_Greed
     /// Buzzer 2 (JoyToKey Button 16, the = key) is given to the player that was called out.
     /// The first buzzer pressed locks the other one out, and the name of the player who
     /// buzzed in turns red on the host screen and on the player screen.
+    ///
+    /// If a player buzzed in by accident, the host presses the reset key (Backspace) to
+    /// clear the buzz and open both buzzers again.
     /// </summary>
     internal static class Showdown
     {
@@ -18,6 +21,7 @@ namespace Otaku_Greed
         private static Label[] hostPlayers;
         private static Label[] screenPlayers;
         private static int challenger;
+        private static string scriptBeforeBuzz;
 
         /// <summary>
         /// Opens the buzzers for the two players in the showdown.
@@ -32,8 +36,35 @@ namespace Otaku_Greed
             hostPlayers = host;
             screenPlayers = screen;
             challenger = selector - 1;
+            scriptBeforeBuzz = null;
 
             Buzzers.Arm(BuzzedIn);
+            Buzzers.SetResetHandler(Reset);
+        }
+
+        /// <summary>
+        /// Clears an accidental buzz and opens both buzzers again. Returns false if
+        /// there is no showdown or nobody has buzzed in yet.
+        /// </summary>
+        public static bool Reset()
+        {
+            if (hostPlayers == null || Buzzers.IsArmed)
+            {
+                return false;
+            }
+
+            ClearBuzzedInMarker();
+
+            //put the host script back to what it said before the buzz
+            if (scriptBeforeBuzz != null)
+            {
+                script.Text = scriptBeforeBuzz;
+                scriptBeforeBuzz = null;
+            }
+
+            Buzzers.Arm(BuzzedIn);
+
+            return true;
         }
 
         /// <summary>
@@ -42,7 +73,18 @@ namespace Otaku_Greed
         public static void Close()
         {
             Buzzers.Disarm();
+            Buzzers.SetResetHandler(null);
 
+            ClearBuzzedInMarker();
+
+            script = null;
+            hostPlayers = null;
+            screenPlayers = null;
+            scriptBeforeBuzz = null;
+        }
+
+        private static void ClearBuzzedInMarker()
+        {
             if (hostPlayers != null)
             {
                 for (int i = 0; i < hostPlayers.Length; i++)
@@ -51,10 +93,6 @@ namespace Otaku_Greed
                     screenPlayers[i].ForeColor = Control.DefaultForeColor;
                 }
             }
-
-            script = null;
-            hostPlayers = null;
-            screenPlayers = null;
         }
 
         private static void BuzzedIn(int buzzer)
@@ -82,14 +120,18 @@ namespace Otaku_Greed
 
             if (player < 0 || player >= hostPlayers.Length)
             {
+                //nobody to mark, so keep the buzzers open
+                Buzzers.Arm(BuzzedIn);
                 return;
             }
+
+            scriptBeforeBuzz = script.Text;
 
             //show who buzzed in on both screens
             hostPlayers[player].ForeColor = Color.Red;
             screenPlayers[player].ForeColor = Color.Red;
 
-            script.Text = hostPlayers[player].Text + " buzzed in!" + Environment.NewLine + "Take the answer, then click the player who lost the showdown.";
+            script.Text = hostPlayers[player].Text + " buzzed in!" + Environment.NewLine + "Take the answer, then click the player who lost the showdown." + Environment.NewLine + "(Accidental buzz? Press Backspace to reset the buzzers.)";
         }
     }
 }
