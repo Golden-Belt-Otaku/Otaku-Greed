@@ -53,7 +53,7 @@ namespace Otaku_Greed
             switch (count)
             {
                 case 1:
-                    Script.Text = Player2.Text + " and " + Player1.Text + ", the next question will be Foregin Language." + Environment.NewLine + "Okay. Here is your ¥100,000 question.";
+                    Script.Text = Player2.Text + " and " + Player1.Text + ", the next question will be " + GameSetup.Topic(4, "Foregin Language") + "." + Environment.NewLine + "Okay. Here is your ¥100,000 question.";
                     break;
                 case 2:
                     //open question4

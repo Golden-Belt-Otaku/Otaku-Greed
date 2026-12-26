@@ -9,7 +9,7 @@ namespace Otaku_Greed
         private string[] answers = new string[5];
         private int[] answerChoice = new int[5];
         private int[] officialAnswers = new int[5];
-        private int seconds = 30000;
+        private int seconds = 30;
         private int count = 0;
         private int answerCount = 0;
         internal int freebieUsed;
@@ -33,30 +33,40 @@ namespace Otaku_Greed
             Audio.Play(Properties.Resources.Questions_5_and_8_Think_Cue, AudioPlayMode.Background);
 
             // Load Data
-            QuestionText1.Text = "";
-            QuestionText2.Text = "";
-            QuestionText3.Text = "";
-            Choice1.Text = "";
-            Choice2.Text = "";
-            Choice3.Text = "";
-            Choice4.Text = "";
-            Choice5.Text = "";
-            Choice6.Text = "";
-            Choice7.Text = "";
-            Choice8.Text = "";
-            Choice9.Text = "";
-            answers[0] = "";
-            answers[1] = "";
-            answers[2] = "";
-            answers[3] = "";
-            answerChoice[0] = 1;
-            answerChoice[1] = 2;
-            answerChoice[2] = 3;
-            answerChoice[3] = 4;
-            officialAnswers[0] = 2;
-            officialAnswers[1] = 3;
-            officialAnswers[2] = 7;
-            officialAnswers[3] = 9;
+            GreedQuestion question = GameSetup.Question(8);
+
+            //take the question before off the player screen
+            GameSetup.ClearPlayerScreen(
+                new[] { Forms.Questions7and8PlayerScreen.QuestionText1, Forms.Questions7and8PlayerScreen.QuestionText2, Forms.Questions7and8PlayerScreen.QuestionText3 },
+                new[] { Forms.Questions7and8PlayerScreen.Choice1, Forms.Questions7and8PlayerScreen.Choice2, Forms.Questions7and8PlayerScreen.Choice3, Forms.Questions7and8PlayerScreen.Choice4, Forms.Questions7and8PlayerScreen.Choice5, Forms.Questions7and8PlayerScreen.Choice6, Forms.Questions7and8PlayerScreen.Choice7, Forms.Questions7and8PlayerScreen.Choice8, Forms.Questions7and8PlayerScreen.Choice9 });
+
+            //the question and its choices, from the question file
+            GameSetup.ShowOnHost(
+                question,
+                new[] { QuestionText1, QuestionText2, QuestionText3 },
+                new ButtonBase[] { Choice1, Choice2, Choice3, Choice4, Choice5, Choice6, Choice7, Choice8, Choice9 });
+
+            //the thinking clock on the player screen starts where the host's does
+            Forms.Questions7and8PlayerScreen.Clock.Text = Clock.Text;
+
+            //the four correct choices: their texts and their numbers
+            for (int i = 0; i < 4; i++)
+            {
+                answers[i] = question.AnswerText(i);
+                officialAnswers[i] = question.AnswerNumber(i);
+            }
+
+            //nothing is chosen yet
+            for (int i = 0; i < 4; i++)
+            {
+                answerChoice[i] = 0;
+            }
+        }
+
+        /// <summary>True when a choice (1 for the first one) is one of the four correct choices.</summary>
+        private bool IsOfficialAnswer(int choice)
+        {
+            return choice > 0 && Array.IndexOf(officialAnswers, choice, 0, 4) >= 0;
         }
 
         private void MasterButton_Click(object sender, EventArgs e)
@@ -193,6 +203,14 @@ namespace Otaku_Greed
                     MasterButton.Text = "Start Thinking Clock";
                     break;
                 case 11:
+                    if (answerCount >= 4)
+                    {
+                        // the four answers are in already, so no clock is needed
+                        count = 12;
+                        MasterButton.Text = "Show First Correct Answer";
+                        break;
+                    }
+
                     // start QuestionClock
                     QuestionClock.Start();
 
@@ -203,6 +221,13 @@ namespace Otaku_Greed
                     MasterButton.Text = "Start Answer Clock";
                     break;
                 case 12:
+                    if (answerCount >= 4)
+                    {
+                        // the four answers are in already, so no clock is needed
+                        MasterButton.Text = "Show First Correct Answer";
+                        break;
+                    }
+
                     // start AnswerClock
                     AnswerClock.Start();
 
@@ -213,7 +238,7 @@ namespace Otaku_Greed
                     MasterButton.Text = "Show First Correct Answer";
                     break;
                 case 13:
-                    if (answerChoice[0] == (officialAnswers[0] | officialAnswers[1] | officialAnswers[2] | officialAnswers[3]))
+                    if (IsOfficialAnswer(answerChoice[0]))
                     {
                         // perform correct
                         correct();
@@ -238,7 +263,7 @@ namespace Otaku_Greed
                     }
                     break;
                 case 14:
-                    if (answerChoice[1] == (officialAnswers[0] | officialAnswers[1] | officialAnswers[2] | officialAnswers[3]))
+                    if (IsOfficialAnswer(answerChoice[1]))
                     {
                         // perform correct
                         correct();
@@ -263,7 +288,7 @@ namespace Otaku_Greed
                     }
                     break;
                 case 15:
-                    if (answerChoice[2] == (officialAnswers[0] | officialAnswers[1] | officialAnswers[2] | officialAnswers[3]))
+                    if (IsOfficialAnswer(answerChoice[2]))
                     {
                         // perform correct
                         correct();
@@ -296,7 +321,7 @@ namespace Otaku_Greed
                     Audio.Stop();
                     Audio.Play(Properties.Resources.Final_Choice, AudioPlayMode.WaitToComplete);
 
-                    if (answerChoice[3] == (officialAnswers[0] | officialAnswers[1] | officialAnswers[2] | officialAnswers[3]))
+                    if (IsOfficialAnswer(answerChoice[3]))
                     {
                         // perform correct
                         correct();
@@ -322,6 +347,9 @@ namespace Otaku_Greed
                     {
                         // Victory
                         Forms.Victory.Show();
+
+                        // hide
+                        Hide();
                     }
                     else
                     {
@@ -347,8 +375,8 @@ namespace Otaku_Greed
             // change choice1 to Blue
             Choice1.BackColor = Color.Blue;
             Choice1.ForeColor = Color.White;
-            Forms.Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor;
-            Forms.Questions5and6PlayerScreen.Choice1.ForeColor = Choice1.ForeColor;
+            Forms.Questions7and8PlayerScreen.Choice1.BackColor = Choice1.BackColor;
+            Forms.Questions7and8PlayerScreen.Choice1.ForeColor = Choice1.ForeColor;
 
             // choice check
             switch (answerCount)
@@ -372,11 +400,7 @@ namespace Otaku_Greed
 
             if (answerCount == 4)
             {
-                // stop QuestionClock
-                QuestionClock.Stop();
-
-                // Enable MasterButton
-                MasterButton.Enabled = true;
+                AllAnswersGiven();
             }
         }
 
@@ -385,8 +409,8 @@ namespace Otaku_Greed
             // change choice2 to Blue
             Choice2.BackColor = Color.Blue;
             Choice2.ForeColor = Color.White;
-            Forms.Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor;
-            Forms.Questions5and6PlayerScreen.Choice2.ForeColor = Choice2.ForeColor;
+            Forms.Questions7and8PlayerScreen.Choice2.BackColor = Choice2.BackColor;
+            Forms.Questions7and8PlayerScreen.Choice2.ForeColor = Choice2.ForeColor;
 
             // choice check
             switch (answerCount)
@@ -410,11 +434,7 @@ namespace Otaku_Greed
 
             if (answerCount == 4)
             {
-                // stop QuestionClock
-                QuestionClock.Stop();
-
-                // Enable MasterButton
-                MasterButton.Enabled = true;
+                AllAnswersGiven();
             }
         }
 
@@ -423,8 +443,8 @@ namespace Otaku_Greed
             // change Choice3 to Blue
             Choice3.BackColor = Color.Blue;
             Choice3.ForeColor = Color.White;
-            Forms.Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor;
-            Forms.Questions5and6PlayerScreen.Choice3.ForeColor = Choice3.ForeColor;
+            Forms.Questions7and8PlayerScreen.Choice3.BackColor = Choice3.BackColor;
+            Forms.Questions7and8PlayerScreen.Choice3.ForeColor = Choice3.ForeColor;
 
             // choice check
             switch (answerCount)
@@ -448,11 +468,7 @@ namespace Otaku_Greed
 
             if (answerCount == 4)
             {
-                // stop QuestionClock
-                QuestionClock.Stop();
-
-                // Enable MasterButton
-                MasterButton.Enabled = true;
+                AllAnswersGiven();
             }
         }
 
@@ -461,8 +477,8 @@ namespace Otaku_Greed
             // change Choice4 to Blue
             Choice4.BackColor = Color.Blue;
             Choice4.ForeColor = Color.White;
-            Forms.Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor;
-            Forms.Questions5and6PlayerScreen.Choice4.ForeColor = Choice4.ForeColor;
+            Forms.Questions7and8PlayerScreen.Choice4.BackColor = Choice4.BackColor;
+            Forms.Questions7and8PlayerScreen.Choice4.ForeColor = Choice4.ForeColor;
 
             // choice check
             switch (answerCount)
@@ -486,11 +502,7 @@ namespace Otaku_Greed
 
             if (answerCount == 4)
             {
-                // stop QuestionClock
-                QuestionClock.Stop();
-
-                // Enable MasterButton
-                MasterButton.Enabled = true;
+                AllAnswersGiven();
             }
         }
 
@@ -499,8 +511,8 @@ namespace Otaku_Greed
             // change Choice5 to Blue
             Choice5.BackColor = Color.Blue;
             Choice5.ForeColor = Color.White;
-            Forms.Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor;
-            Forms.Questions5and6PlayerScreen.Choice5.ForeColor = Choice5.ForeColor;
+            Forms.Questions7and8PlayerScreen.Choice5.BackColor = Choice5.BackColor;
+            Forms.Questions7and8PlayerScreen.Choice5.ForeColor = Choice5.ForeColor;
 
             // choice check
             switch (answerCount)
@@ -524,11 +536,7 @@ namespace Otaku_Greed
 
             if (answerCount == 4)
             {
-                // stop QuestionClock
-                QuestionClock.Stop();
-
-                // Enable MasterButton
-                MasterButton.Enabled = true;
+                AllAnswersGiven();
             }
         }
 
@@ -537,8 +545,8 @@ namespace Otaku_Greed
             // change Choice6 to Blue
             Choice6.BackColor = Color.Blue;
             Choice6.ForeColor = Color.White;
-            Forms.Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor;
-            Forms.Questions5and6PlayerScreen.Choice6.ForeColor = Choice6.ForeColor;
+            Forms.Questions7and8PlayerScreen.Choice6.BackColor = Choice6.BackColor;
+            Forms.Questions7and8PlayerScreen.Choice6.ForeColor = Choice6.ForeColor;
 
             // choice check
             switch (answerCount)
@@ -562,11 +570,7 @@ namespace Otaku_Greed
 
             if (answerCount == 4)
             {
-                // stop QuestionClock
-                QuestionClock.Stop();
-
-                // Enable MasterButton
-                MasterButton.Enabled = true;
+                AllAnswersGiven();
             }
         }
 
@@ -575,8 +579,8 @@ namespace Otaku_Greed
             // change Choice7 to Blue
             Choice7.BackColor = Color.Blue;
             Choice7.ForeColor = Color.White;
-            Forms.Questions5and6PlayerScreen.Choice7.BackColor = Choice7.BackColor;
-            Forms.Questions5and6PlayerScreen.Choice7.ForeColor = Choice7.ForeColor;
+            Forms.Questions7and8PlayerScreen.Choice7.BackColor = Choice7.BackColor;
+            Forms.Questions7and8PlayerScreen.Choice7.ForeColor = Choice7.ForeColor;
 
             // choice check
             switch (answerCount)
@@ -600,11 +604,7 @@ namespace Otaku_Greed
 
             if (answerCount == 4)
             {
-                // stop QuestionClock
-                QuestionClock.Stop();
-
-                // Enable MasterButton
-                MasterButton.Enabled = true;
+                AllAnswersGiven();
             }
         }
 
@@ -638,11 +638,7 @@ namespace Otaku_Greed
 
             if (answerCount == 4)
             {
-                // stop QuestionClock
-                QuestionClock.Stop();
-
-                // Enable MasterButton
-                MasterButton.Enabled = true;
+                AllAnswersGiven();
             }
         }
 
@@ -676,12 +672,27 @@ namespace Otaku_Greed
 
             if (answerCount == 4)
             {
-                // stop AnswerClock
-                AnswerClock.Stop();
-
-                // Enable MasterButton
-                MasterButton.Enabled = true;
+                AllAnswersGiven();
             }
+        }
+
+        /// <summary>
+        /// The fourth answer was given: both clocks stop and the host can show the answers.
+        /// </summary>
+        private void AllAnswersGiven()
+        {
+            QuestionClock.Stop();
+            AnswerClock.Stop();
+
+            if (count == 11)
+            {
+                // the answers came in the thinking time, so there is no answer clock to start
+                count = 12;
+                MasterButton.Text = "Show First Correct Answer";
+            }
+
+            // Enable MasterButton
+            MasterButton.Enabled = true;
         }
 
         private void QuestionClock_Tick(object sender, EventArgs e)
@@ -701,7 +712,7 @@ namespace Otaku_Greed
                 QuestionClock.Stop();
 
                 // reset clock to ten seconds
-                seconds = 10000;
+                seconds = 10;
                 Clock.Text = Convert.ToString(seconds);
                 Forms.Questions7and8PlayerScreen.Clock.Text = Clock.Text;
 
@@ -729,8 +740,8 @@ namespace Otaku_Greed
             }
             else
             {
-                // stop QuestionClock
-                QuestionClock.Stop();
+                // stop AnswerClock
+                AnswerClock.Stop();
 
                 // Enable MasterButton
                 MasterButton.Enabled = true;
@@ -1671,7 +1682,8 @@ namespace Otaku_Greed
             // add one to freebie used
             freebieUsed += 1;
 
-            int wrongAnswerSelector = 0;
+            //start on a correct choice, so that the computer picks until it has a wrong one
+            int wrongAnswerSelector = officialAnswers[0];
             Random computer = new Random();
 
             while (!(wrongAnswerSelector != officialAnswers[0] && wrongAnswerSelector != officialAnswers[1] && wrongAnswerSelector != officialAnswers[2] && wrongAnswerSelector != officialAnswers[3]))

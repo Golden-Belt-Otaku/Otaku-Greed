@@ -56,7 +56,7 @@
             // 
             // QuestionClock
             // 
-            this.QuestionClock.Interval = 1;
+            this.QuestionClock.Interval = 1000;
             this.QuestionClock.Tick += new System.EventHandler(this.QuestionClock_Tick);
             // 
             // Choice8
@@ -234,7 +234,7 @@
             this.Clock.Name = "Clock";
             this.Clock.Size = new System.Drawing.Size(89, 31);
             this.Clock.TabIndex = 170;
-            this.Clock.Text = "30000";
+            this.Clock.Text = "30";
             // 
             // Player3
             // 
@@ -301,7 +301,7 @@
             // 
             // AnswerClock
             // 
-            this.AnswerClock.Interval = 1;
+            this.AnswerClock.Interval = 1000;
             this.AnswerClock.Tick += new System.EventHandler(this.AnswerClock_Tick);
             // 
             // Question8

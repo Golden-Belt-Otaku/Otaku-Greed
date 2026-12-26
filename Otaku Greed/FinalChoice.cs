@@ -59,7 +59,7 @@ namespace Otaku_Greed
                         //check if players is showen
                         if (Player2.Text != "")
                         {
-                            DialogResult player2Result = MessageBox.Show("Did " + Player2.Text + " decided to Played on?", "Player 2 Choice", MessageBoxButtons.YesNo);
+                            DialogResult player2Result = MessageBox.Show("Did " + GameSetup.FromLabel(Player2.Text) + " decided to Played on?", "Player 2 Choice", MessageBoxButtons.YesNo);
 
                             if (player2Result == DialogResult.No)
                             {
@@ -83,7 +83,7 @@ namespace Otaku_Greed
 
                         if (Player3.Text != "")
                         {
-                            DialogResult player3Result = MessageBox.Show("Did " + Player3.Text + " decided to Played on?", "Player 3 Choice", MessageBoxButtons.YesNo);
+                            DialogResult player3Result = MessageBox.Show("Did " + GameSetup.FromLabel(Player3.Text) + " decided to Played on?", "Player 3 Choice", MessageBoxButtons.YesNo);
 
                             if (player3Result == DialogResult.No)
                             {
@@ -107,7 +107,7 @@ namespace Otaku_Greed
 
                         if (Player4.Text != "")
                         {
-                            DialogResult player4Result = MessageBox.Show("Did " + Player4.Text + " decided to Played on?", "Player 4 Choice", MessageBoxButtons.YesNo);
+                            DialogResult player4Result = MessageBox.Show("Did " + GameSetup.FromLabel(Player4.Text) + " decided to Played on?", "Player 4 Choice", MessageBoxButtons.YesNo);
 
                             if (player4Result == DialogResult.No)
                             {
@@ -131,7 +131,7 @@ namespace Otaku_Greed
 
                         if (Player5.Text != "")
                         {
-                            DialogResult player5Result = MessageBox.Show("Did " + Player5.Text + " decided to Played on?", "Player 5 Choice", MessageBoxButtons.YesNo);
+                            DialogResult player5Result = MessageBox.Show("Did " + GameSetup.FromLabel(Player5.Text) + " decided to Played on?", "Player 5 Choice", MessageBoxButtons.YesNo);
 
                             if (player5Result == DialogResult.No)
                             {
@@ -154,7 +154,7 @@ namespace Otaku_Greed
                         }
 
                         //check Player 1 wants to play
-                        DialogResult player1Result = MessageBox.Show("Did " + Player1.Text + " decided to Played on?", "Player 1 Choice", MessageBoxButtons.YesNo);
+                        DialogResult player1Result = MessageBox.Show("Did " + GameSetup.FromLabel(Player1.Text) + " decided to Played on?", "Player 1 Choice", MessageBoxButtons.YesNo);
 
                         if (player1Result == DialogResult.No)
                         {
