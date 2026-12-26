@@ -8,6 +8,7 @@ namespace Otaku_Greed
     {
         private string[] answers = new string[5];
         private string[] answerChoice = new string[5];
+        private int[] officialAnswers = new int[5];
         private int seconds = 120;
         private int count = 0;
         private int answerCount = 0;
@@ -32,23 +33,31 @@ namespace Otaku_Greed
             Audio.Play(Properties.Resources.Questions_5_and_8_Think_Cue, AudioPlayMode.BackgroundLoop);
 
             //Load Data
-            QuestionText1.Text = "";
-            QuestionText2.Text = "";
-            QuestionText3.Text = "";
-            Choice1.Text = "";
-            Choice2.Text = "";
-            Choice3.Text = "";
-            Choice4.Text = "";
-            Choice5.Text = "";
-            Choice6.Text = "";
-            answers[0] = "";
-            answers[1] = "";
-            answers[2] = "";
-            answers[3] = "";
-            answerChoice[0] = "";
-            answerChoice[1] = "";
-            answerChoice[2] = "";
-            answerChoice[3] = "";
+            GreedQuestion question = GameSetup.Question(5);
+
+            //take the question before off the player screen
+            GameSetup.ClearPlayerScreen(
+                new[] { Forms.Questions5and6PlayerScreen.QuestionText1, Forms.Questions5and6PlayerScreen.QuestionText2, Forms.Questions5and6PlayerScreen.QuestionText3 },
+                new[] { Forms.Questions5and6PlayerScreen.Choice1, Forms.Questions5and6PlayerScreen.Choice2, Forms.Questions5and6PlayerScreen.Choice3, Forms.Questions5and6PlayerScreen.Choice4, Forms.Questions5and6PlayerScreen.Choice5, Forms.Questions5and6PlayerScreen.Choice6, Forms.Questions5and6PlayerScreen.Choice7 });
+
+            //the question and its choices, from the question file
+            GameSetup.ShowOnHost(
+                question,
+                new[] { QuestionText1, QuestionText2, QuestionText3 },
+                new ButtonBase[] { Choice1, Choice2, Choice3, Choice4, Choice5, Choice6 });
+
+            //the four correct choices: their texts and their numbers
+            for (int i = 0; i < 4; i++)
+            {
+                answers[i] = question.AnswerText(i);
+                officialAnswers[i] = question.AnswerNumber(i);
+            }
+
+            //nothing is chosen yet
+            for (int i = 0; i < 4; i++)
+            {
+                answerChoice[i] = "";
+            }
         }
 
         private void MasterButton_Click(object sender, EventArgs e)
@@ -245,8 +254,8 @@ namespace Otaku_Greed
                         //perform correct
                         correct();
 
-                        //Change to Show Third Correct Answer
-                        MasterButton.Text = "Show Third Correct Answer";
+                        //Change to 200 Won
+                        MasterButton.Text = "200 Won";
                     }
                     else
                     {
@@ -692,153 +701,20 @@ namespace Otaku_Greed
                     }
                     break;
                 case 13:
-                    if (answerChoice[0] == Choice1.Text)
-                    {
-                        //turn choice1 to green
-                        Choice1.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor;
-                    }
-                    else if (answerChoice[0] == Choice2.Text)
-                    {
-                        //turn choice2 to green
-                        Choice2.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor;
-                    }
-                    else if (answerChoice[0] == Choice3.Text)
-                    {
-                        //turn choice3 to green
-                        Choice3.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor;
-                    }
-                    else if (answerChoice[0] == Choice4.Text)
-                    {
-                        //turn choice4 to green
-                        Choice4.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor;
-                    }
-                    else if (answerChoice[0] == Choice5.Text)
-                    {
-                        //turn choice5 to green
-                        Choice5.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor;
-                    }
-                    else if (answerChoice[0] == Choice6.Text)
-                    {
-                        //turn choice6 to green
-                        Choice6.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor;
-                    }
-                    break;
-                default:
-                    if (answers[1] == Choice1.Text)
-                    {
-                        //turn choice1 to green
-                        Choice1.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor;
-                    }
-                    else if (answers[1] == Choice2.Text)
-                    {
-                        //turn choice2 to green
-                        Choice2.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor;
-                    }
-                    else if (answers[1] == Choice3.Text)
-                    {
-                        //turn choice3 to green
-                        Choice3.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor;
-                    }
-                    else if (answers[1] == Choice4.Text)
-                    {
-                        //turn choice4 to green
-                        Choice4.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor;
-                    }
-                    else if (answers[1] == Choice5.Text)
-                    {
-                        //turn choice5 to green
-                        Choice5.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor;
-                    }
-                    else if (answers[1] == Choice6.Text)
-                    {
-                        //turn choice6 to green
-                        Choice6.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor;
-                    }
+                    //show the four correct answers
+                    CheckBox[] hostChoices = { Choice1, Choice2, Choice3, Choice4, Choice5, Choice6 };
+                    Label[] screenChoices = { Forms.Questions5and6PlayerScreen.Choice1, Forms.Questions5and6PlayerScreen.Choice2, Forms.Questions5and6PlayerScreen.Choice3, Forms.Questions5and6PlayerScreen.Choice4, Forms.Questions5and6PlayerScreen.Choice5, Forms.Questions5and6PlayerScreen.Choice6 };
 
-                    if (answers[2] == Choice1.Text)
+                    for (int i = 0; i < 4; i++)
                     {
-                        //turn choice1 to green
-                        Choice1.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor;
-                    }
-                    else if (answers[2] == Choice2.Text)
-                    {
-                        //turn choice2 to green
-                        Choice2.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor;
-                    }
-                    else if (answers[2] == Choice3.Text)
-                    {
-                        //turn choice3 to green
-                        Choice3.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor;
-                    }
-                    else if (answers[2] == Choice4.Text)
-                    {
-                        //turn choice4 to green
-                        Choice4.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor;
-                    }
-                    else if (answers[2] == Choice5.Text)
-                    {
-                        //turn choice5 to green
-                        Choice5.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor;
-                    }
-                    else if (answers[2] == Choice6.Text)
-                    {
-                        //turn choice6 to green
-                        Choice6.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor;
-                    }
+                        int number = officialAnswers[i];
 
-                    if (answers[3] == Choice1.Text)
-                    {
-                        //turn choice1 to green
-                        Choice1.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor;
-                    }
-                    else if (answers[3] == Choice2.Text)
-                    {
-                        //turn choice2 to green
-                        Choice2.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor;
-                    }
-                    else if (answers[3] == Choice3.Text)
-                    {
-                        //turn choice3 to green
-                        Choice3.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor;
-                    }
-                    else if (answers[3] == Choice4.Text)
-                    {
-                        //turn choice4 to green
-                        Choice4.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor;
-                    }
-                    else if (answers[3] == Choice5.Text)
-                    {
-                        //turn choice5 to green
-                        Choice5.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor;
-                    }
-                    else if (answers[3] == Choice6.Text)
-                    {
-                        //turn choice6 to green
-                        Choice6.BackColor = Color.Green;
-                        Forms.Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor;
+                        if (number >= 1 && number <= hostChoices.Length)
+                        {
+                            //turn the choice to green
+                            hostChoices[number - 1].BackColor = Color.Green;
+                            screenChoices[number - 1].BackColor = Color.Green;
+                        }
                     }
                     break;
             }
@@ -1230,10 +1106,11 @@ namespace Otaku_Greed
             //add one to freebie used
             freebieUsed += 1;
 
-            int wrongAnswerSelector = 0;
+            //start on a correct choice, so that the computer picks until it has a wrong one
+            int wrongAnswerSelector = officialAnswers[0];
             Random computer = new Random();
 
-            while (!(wrongAnswerSelector != Convert.ToDouble(answers[0]) & wrongAnswerSelector != Convert.ToDouble(answers[1]) & wrongAnswerSelector != Convert.ToDouble(answers[2]) & wrongAnswerSelector != Convert.ToDouble(answers[3])))
+            while (!(wrongAnswerSelector != officialAnswers[0] && wrongAnswerSelector != officialAnswers[1] && wrongAnswerSelector != officialAnswers[2] && wrongAnswerSelector != officialAnswers[3]))
             {
                 wrongAnswerSelector = computer.Next(1, 7);
             }

@@ -33,29 +33,37 @@ namespace Otaku_Greed
             Audio.Play(Properties.Resources.Question_7_Think_Cue, AudioPlayMode.Background);
 
             //Load Data
-            QuestionText1.Text = "";
-            QuestionText2.Text = "";
-            QuestionText3.Text = "";
-            Choice1.Text = "";
-            Choice2.Text = "";
-            Choice3.Text = "";
-            Choice4.Text = "";
-            Choice5.Text = "";
-            Choice6.Text = "";
-            Choice7.Text = "";
-            Choice8.Text = "";
-            answers[0] = "";
-            answers[1] = "";
-            answers[2] = "";
-            answers[3] = "";
-            answerChoice[0] = 1;
-            answerChoice[1] = 2;
-            answerChoice[2] = 3;
-            answerChoice[3] = 4;
-            officialAnswers[0] = 1;
-            officialAnswers[1] = 4;
-            officialAnswers[2] = 6;
-            officialAnswers[3] = 8;
+            GreedQuestion question = GameSetup.Question(7);
+
+            //take the question before off the player screen
+            GameSetup.ClearPlayerScreen(
+                new[] { Forms.Questions7and8PlayerScreen.QuestionText1, Forms.Questions7and8PlayerScreen.QuestionText2, Forms.Questions7and8PlayerScreen.QuestionText3 },
+                new[] { Forms.Questions7and8PlayerScreen.Choice1, Forms.Questions7and8PlayerScreen.Choice2, Forms.Questions7and8PlayerScreen.Choice3, Forms.Questions7and8PlayerScreen.Choice4, Forms.Questions7and8PlayerScreen.Choice5, Forms.Questions7and8PlayerScreen.Choice6, Forms.Questions7and8PlayerScreen.Choice7, Forms.Questions7and8PlayerScreen.Choice8, Forms.Questions7and8PlayerScreen.Choice9 });
+
+            //the question and its choices, from the question file
+            GameSetup.ShowOnHost(
+                question,
+                new[] { QuestionText1, QuestionText2, QuestionText3 },
+                new ButtonBase[] { Choice1, Choice2, Choice3, Choice4, Choice5, Choice6, Choice7, Choice8 });
+
+            //the four correct choices: their texts and their numbers
+            for (int i = 0; i < 4; i++)
+            {
+                answers[i] = question.AnswerText(i);
+                officialAnswers[i] = question.AnswerNumber(i);
+            }
+
+            //nothing is chosen yet
+            for (int i = 0; i < 4; i++)
+            {
+                answerChoice[i] = 0;
+            }
+        }
+
+        /// <summary>True when a choice (1 for the first one) is one of the four correct choices.</summary>
+        private bool IsOfficialAnswer(int choice)
+        {
+            return choice > 0 && Array.IndexOf(officialAnswers, choice, 0, 4) >= 0;
         }
 
         private void MasterButton_Click(object sender, EventArgs e)
@@ -191,7 +199,7 @@ namespace Otaku_Greed
                     MasterButton.Text = "Show First Correct Answer";
                     break;
                 case 11:
-                    if (answerChoice[0] == (officialAnswers[0] | officialAnswers[1] | officialAnswers[2] | officialAnswers[3]))
+                    if (IsOfficialAnswer(answerChoice[0]))
                     {
                         //perform correct
                         correct();
@@ -216,7 +224,7 @@ namespace Otaku_Greed
                     }
                     break;
                 case 12:
-                    if (answerChoice[1] == (officialAnswers[0] | officialAnswers[1] | officialAnswers[2] | officialAnswers[3]))
+                    if (IsOfficialAnswer(answerChoice[1]))
                     {
                         //perform correct
                         correct();
@@ -241,7 +249,7 @@ namespace Otaku_Greed
                     }
                     break;
                 case 13:
-                    if (answerChoice[2] == (officialAnswers[0] | officialAnswers[1] | officialAnswers[2] | officialAnswers[3]))
+                    if (IsOfficialAnswer(answerChoice[2]))
                     {
                         //perform correct
                         correct();
@@ -270,13 +278,13 @@ namespace Otaku_Greed
                     }
                     break;
                 case 14:
-                    if (answerChoice[3] == (officialAnswers[0] | officialAnswers[1] | officialAnswers[2] | officialAnswers[3]))
+                    if (IsOfficialAnswer(answerChoice[3]))
                     {
                         //perform correct
                         correct();
 
-                        //Change to 200 Won
-                        MasterButton.Text = "200 Won";
+                        //Change to One Million Won
+                        MasterButton.Text = "One Million Won";
                     }
                     else
                     {
@@ -296,6 +304,9 @@ namespace Otaku_Greed
                     {
                         //Final YT Break and Final Choice
                         Forms.FinalChoice.Show();
+
+                        //hide
+                        Hide();
                     }
                     else
                     {
@@ -306,16 +317,13 @@ namespace Otaku_Greed
                         MasterButton.Text = "Post Script";
                     }
                     break;
-                // The VB source has a second "Case 15" here. In VB only the first matching
-                // Case runs, so this branch can never be reached; C# does not allow a
-                // duplicate case label, so it is kept as a comment to preserve behaviour.
-                //case 15:
-                //    //play ending theme
-                //    Audio.Play(Properties.Resources.Ending_Theme, AudioPlayMode.WaitToComplete);
-                //
-                //    //end the game
-                //    Environment.Exit(0);
-                //    break;
+                case 16:
+                    //play ending theme
+                    Audio.Play(Properties.Resources.Ending_Theme, AudioPlayMode.WaitToComplete);
+
+                    //end the game
+                    Environment.Exit(0);
+                    break;
             }
         }
 
@@ -324,8 +332,8 @@ namespace Otaku_Greed
             //change choice1 to Blue
             Choice1.BackColor = Color.Blue;
             Choice1.ForeColor = Color.White;
-            Forms.Questions5and6PlayerScreen.Choice1.BackColor = Choice1.BackColor;
-            Forms.Questions5and6PlayerScreen.Choice1.ForeColor = Choice1.ForeColor;
+            Forms.Questions7and8PlayerScreen.Choice1.BackColor = Choice1.BackColor;
+            Forms.Questions7and8PlayerScreen.Choice1.ForeColor = Choice1.ForeColor;
 
             //choice check
             switch (answerCount)
@@ -362,8 +370,8 @@ namespace Otaku_Greed
             //change choice2 to Blue
             Choice2.BackColor = Color.Blue;
             Choice2.ForeColor = Color.White;
-            Forms.Questions5and6PlayerScreen.Choice2.BackColor = Choice2.BackColor;
-            Forms.Questions5and6PlayerScreen.Choice2.ForeColor = Choice2.ForeColor;
+            Forms.Questions7and8PlayerScreen.Choice2.BackColor = Choice2.BackColor;
+            Forms.Questions7and8PlayerScreen.Choice2.ForeColor = Choice2.ForeColor;
 
             //choice check
             switch (answerCount)
@@ -400,8 +408,8 @@ namespace Otaku_Greed
             //change Choice3 to Blue
             Choice3.BackColor = Color.Blue;
             Choice3.ForeColor = Color.White;
-            Forms.Questions5and6PlayerScreen.Choice3.BackColor = Choice3.BackColor;
-            Forms.Questions5and6PlayerScreen.Choice3.ForeColor = Choice3.ForeColor;
+            Forms.Questions7and8PlayerScreen.Choice3.BackColor = Choice3.BackColor;
+            Forms.Questions7and8PlayerScreen.Choice3.ForeColor = Choice3.ForeColor;
 
             //choice check
             switch (answerCount)
@@ -438,8 +446,8 @@ namespace Otaku_Greed
             //change Choice4 to Blue
             Choice4.BackColor = Color.Blue;
             Choice4.ForeColor = Color.White;
-            Forms.Questions5and6PlayerScreen.Choice4.BackColor = Choice4.BackColor;
-            Forms.Questions5and6PlayerScreen.Choice4.ForeColor = Choice4.ForeColor;
+            Forms.Questions7and8PlayerScreen.Choice4.BackColor = Choice4.BackColor;
+            Forms.Questions7and8PlayerScreen.Choice4.ForeColor = Choice4.ForeColor;
 
             //choice check
             switch (answerCount)
@@ -476,8 +484,8 @@ namespace Otaku_Greed
             //change Choice5 to Blue
             Choice5.BackColor = Color.Blue;
             Choice5.ForeColor = Color.White;
-            Forms.Questions5and6PlayerScreen.Choice5.BackColor = Choice5.BackColor;
-            Forms.Questions5and6PlayerScreen.Choice5.ForeColor = Choice5.ForeColor;
+            Forms.Questions7and8PlayerScreen.Choice5.BackColor = Choice5.BackColor;
+            Forms.Questions7and8PlayerScreen.Choice5.ForeColor = Choice5.ForeColor;
 
             //choice check
             switch (answerCount)
@@ -514,8 +522,8 @@ namespace Otaku_Greed
             //change Choice6 to Blue
             Choice6.BackColor = Color.Blue;
             Choice6.ForeColor = Color.White;
-            Forms.Questions5and6PlayerScreen.Choice6.BackColor = Choice6.BackColor;
-            Forms.Questions5and6PlayerScreen.Choice6.ForeColor = Choice6.ForeColor;
+            Forms.Questions7and8PlayerScreen.Choice6.BackColor = Choice6.BackColor;
+            Forms.Questions7and8PlayerScreen.Choice6.ForeColor = Choice6.ForeColor;
 
             //choice check
             switch (answerCount)
@@ -552,8 +560,8 @@ namespace Otaku_Greed
             //change Choice7 to Blue
             Choice7.BackColor = Color.Blue;
             Choice7.ForeColor = Color.White;
-            Forms.Questions5and6PlayerScreen.Choice7.BackColor = Choice7.BackColor;
-            Forms.Questions5and6PlayerScreen.Choice7.ForeColor = Choice7.ForeColor;
+            Forms.Questions7and8PlayerScreen.Choice7.BackColor = Choice7.BackColor;
+            Forms.Questions7and8PlayerScreen.Choice7.ForeColor = Choice7.ForeColor;
 
             //choice check
             switch (answerCount)
@@ -1484,7 +1492,8 @@ namespace Otaku_Greed
             //add one to freebie used
             freebieUsed += 1;
 
-            int wrongAnswerSelector = 0;
+            //start on a correct choice, so that the computer picks until it has a wrong one
+            int wrongAnswerSelector = officialAnswers[0];
             Random computer = new Random();
 
             while (!(wrongAnswerSelector != officialAnswers[0] && wrongAnswerSelector != officialAnswers[1] && wrongAnswerSelector != officialAnswers[2] && wrongAnswerSelector != officialAnswers[3]))

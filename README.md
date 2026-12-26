@@ -19,6 +19,70 @@ The project is a C# Windows Forms application targeting .NET Framework 4.8.
 
 The sounds and images are embedded in the exe, so it runs on its own alongside `Otaku Greed.exe.config`.
 
+## Setting up a show
+
+The Welcome window is where the players and the questions are set up. It shows only each file's name, its topic and whether it can be used, never a question or its answer, so it can be on screen while people are in the room.
+
+1. **Import the eight question files** (see below).
+2. **Type the six players' names**, in the order they choose in the Right to Stay. Five of them make the team. A name that is left empty is played as "Player 1" to "Player 6".
+3. Click **Start The Show**. It can be clicked once every question has a usable file. The files are read once more at that moment, so a file that was corrected after the import is played as it is now.
+
+### Importing the question files
+
+Each question is one plain text file. Any of these brings the files in:
+
+- **Import Question Files...**: select all eight files at once.
+- **Browse...**: choose the file for the selected question. A double click on a question does the same.
+- Drag the files, or the folder that holds them, onto the window.
+
+The number in a file's name says which question it is for: `Question 1.txt` to `Question 8.txt`, `Q3.txt`, `3 - Studio Ghibli.txt` or `Anime Quiz 03.txt`. A number after "Question" or "Q" counts first, then the number the name begins with, then the last number in the name. Files without a number from 1 to 8 take the questions that are still free, in the order of their names. Eight or more files replace the whole list; fewer only replace the questions they are named for.
+
+**Move Up** and **Move Down** swap the selected question's file with its neighbour, **Remove** takes it off the list and **Clear All** empties the list. The text under the list says what was imported and what is wrong with a file.
+
+A file is marked **Ready**, **Ready - check** (it can be used, but something should be looked at: a text that is probably too long for the Player Screen, a blank topic, the same question twice) or with what is wrong with it.
+
+### Question file format
+
+Plain text, as Notepad saves it. The questions do not all have the same number of choices and answers, so their files do not have the same number of lines:
+
+| Question | Played for | Choices | Correct answers | Lines in the file |
+| --- | --- | --- | --- | --- |
+| 1 | ¥25,000 | 4 | 1 | 9 |
+| 2 | ¥50,000 | 4 | 1 | 9 |
+| 3 | ¥75,000 | 5 | 1 | 10 |
+| 4 | ¥100,000 | 5 | 1 | 10 |
+| 5 | ¥200,000 | 6 | 4 | 14 |
+| 6 | ¥500,000 | 7 | 4 | 15 |
+| 7 | ¥1,000,000 | 8 | 4 | 16 |
+| 8 | ¥2,000,000 | 9 | 4 | 17 |
+
+| Lines | Content |
+| --- | --- |
+| 1 | The topic. The host's script names the topic of Questions 4 and 5 before they are asked. |
+| 2 to 4 | The question, on up to three lines. Leave the lines you do not need empty. |
+| next | The choices, one on each line. Every choice needs a text of its own. |
+| last | The correct answer, or for Questions 5 to 8 the four correct answers, one on each line: the text of the choice, or its letter (A for the first choice). |
+
+Example for Question 1:
+
+```text
+Anime Basics
+What is the Japanese word for
+hand-drawn or computer animation?
+
+Anime
+Manga
+Kawaii
+Sushi
+Anime
+```
+
+An answer line is read the way people write it: `B`, `b.`, `(B)`, `Choice B`, `Answer: B`, `Kyoto`, `Answer: Kyoto`, `B: Kyoto`. It is refused when it does not say which choice is meant, for example a text that is none of the choices, or a single letter that is also the text of another choice. For Questions 5 to 8 the four answers have to be four different choices.
+
+Each line of the question and each choice is shown on a single line of the screens, so keep them short.
+
+`Sample Questions` holds eight ready-made files for trying the program out.
+
 ## Buzzers
 
 The Terminator showdowns use two buzzers, read as keyboard keys:

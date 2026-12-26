@@ -65,7 +65,9 @@
     <Compile Include="Audio.cs" />
     <Compile Include="Buzzers.cs" />
     <Compile Include="Forms.cs" />
+    <Compile Include="GameSetup.cs" />
     <Compile Include="Program.cs" />
+    <Compile Include="QuestionFile.cs" />
     <Compile Include="Showdown.cs" />
     <Compile Include="FiftyWon.cs">
       <SubType>Form</SubType>

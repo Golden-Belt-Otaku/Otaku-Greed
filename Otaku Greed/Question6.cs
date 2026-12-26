@@ -33,28 +33,37 @@ namespace Otaku_Greed
             Audio.Play(Properties.Resources.Question_6_Think_Cue, AudioPlayMode.Background);
 
             // Load Data
-            QuestionText1.Text = "";
-            QuestionText2.Text = "";
-            QuestionText3.Text = "";
-            Choice1.Text = "";
-            Choice2.Text = "";
-            Choice3.Text = "";
-            Choice4.Text = "";
-            Choice5.Text = "";
-            Choice6.Text = "";
-            Choice7.Text = "";
-            answers[0] = "";
-            answers[1] = "";
-            answers[2] = "";
-            answers[3] = "";
-            answerChoice[0] = 1;
-            answerChoice[1] = 2;
-            answerChoice[2] = 3;
-            answerChoice[3] = 4;
-            officialAnswers[0] = 3;
-            officialAnswers[1] = 4;
-            officialAnswers[2] = 6;
-            officialAnswers[3] = 7;
+            GreedQuestion question = GameSetup.Question(6);
+
+            //take the question before off the player screen
+            GameSetup.ClearPlayerScreen(
+                new[] { Forms.Questions5and6PlayerScreen.QuestionText1, Forms.Questions5and6PlayerScreen.QuestionText2, Forms.Questions5and6PlayerScreen.QuestionText3 },
+                new[] { Forms.Questions5and6PlayerScreen.Choice1, Forms.Questions5and6PlayerScreen.Choice2, Forms.Questions5and6PlayerScreen.Choice3, Forms.Questions5and6PlayerScreen.Choice4, Forms.Questions5and6PlayerScreen.Choice5, Forms.Questions5and6PlayerScreen.Choice6, Forms.Questions5and6PlayerScreen.Choice7 });
+
+            //the question and its choices, from the question file
+            GameSetup.ShowOnHost(
+                question,
+                new[] { QuestionText1, QuestionText2, QuestionText3 },
+                new ButtonBase[] { Choice1, Choice2, Choice3, Choice4, Choice5, Choice6, Choice7 });
+
+            //the four correct choices: their texts and their numbers
+            for (int i = 0; i < 4; i++)
+            {
+                answers[i] = question.AnswerText(i);
+                officialAnswers[i] = question.AnswerNumber(i);
+            }
+
+            //nothing is chosen yet
+            for (int i = 0; i < 4; i++)
+            {
+                answerChoice[i] = 0;
+            }
+        }
+
+        /// <summary>True when a choice (1 for the first one) is one of the four correct choices.</summary>
+        private bool IsOfficialAnswer(int choice)
+        {
+            return choice > 0 && Array.IndexOf(officialAnswers, choice, 0, 4) >= 0;
         }
 
         private void MasterButton_Click(object sender, EventArgs e)
@@ -179,7 +188,7 @@ namespace Otaku_Greed
                     MasterButton.Text = "Show First Correct Answer";
                     break;
                 case 10:
-                    if (answerChoice[0] == (officialAnswers[0] | officialAnswers[1] | officialAnswers[2] | officialAnswers[3]))
+                    if (IsOfficialAnswer(answerChoice[0]))
                     {
                         // perform correct
                         correct();
@@ -204,7 +213,7 @@ namespace Otaku_Greed
                     }
                     break;
                 case 11:
-                    if (answerChoice[1] == (officialAnswers[0] | officialAnswers[1] | officialAnswers[2] | officialAnswers[3]))
+                    if (IsOfficialAnswer(answerChoice[1]))
                     {
                         // perform correct
                         correct();
@@ -229,7 +238,7 @@ namespace Otaku_Greed
                     }
                     break;
                 case 12:
-                    if (answerChoice[2] == (officialAnswers[0] | officialAnswers[1] | officialAnswers[2] | officialAnswers[3]))
+                    if (IsOfficialAnswer(answerChoice[2]))
                     {
                         // perform correct
                         correct();
@@ -258,13 +267,13 @@ namespace Otaku_Greed
                     }
                     break;
                 case 13:
-                    if (answerChoice[3] == (officialAnswers[0] | officialAnswers[1] | officialAnswers[2] | officialAnswers[3]))
+                    if (IsOfficialAnswer(answerChoice[3]))
                     {
                         // perform correct
                         correct();
 
-                        // Change to 200 Won
-                        MasterButton.Text = "200 Won";
+                        // Change to 500 Won
+                        MasterButton.Text = "500 Won";
                     }
                     else
                     {
@@ -1340,7 +1349,8 @@ namespace Otaku_Greed
             // add one to freebie used
             freebieUsed += 1;
 
-            int wrongAnswerSelector = 0;
+            //start on a correct choice, so that the computer picks until it has a wrong one
+            int wrongAnswerSelector = officialAnswers[0];
             Random computer = new Random();
 
             while (!(wrongAnswerSelector != officialAnswers[0] && wrongAnswerSelector != officialAnswers[1] && wrongAnswerSelector != officialAnswers[2] && wrongAnswerSelector != officialAnswers[3]))

@@ -28,15 +28,21 @@ namespace Otaku_Greed
             Audio.Play(Properties.Resources.Question_4_Think_Cue, AudioPlayMode.Background);
 
             // Load Data
-            QuestionText1.Text = "";
-            QuestionText2.Text = "";
-            QuestionText3.Text = "";
-            Choice1.Text = "";
-            Choice2.Text = "";
-            Choice3.Text = "";
-            Choice4.Text = "";
-            Choice5.Text = "";
-            answer = "";
+            GreedQuestion question = GameSetup.Question(4);
+
+            //take the question before off the player screen
+            GameSetup.ClearPlayerScreen(
+                new[] { Forms.FirstHalfPlayerScreen.QuestionText1, Forms.FirstHalfPlayerScreen.QuestionText2, Forms.FirstHalfPlayerScreen.QuestionText3 },
+                new[] { Forms.FirstHalfPlayerScreen.Choice1, Forms.FirstHalfPlayerScreen.Choice2, Forms.FirstHalfPlayerScreen.Choice3, Forms.FirstHalfPlayerScreen.Choice4, Forms.FirstHalfPlayerScreen.Choice5 });
+
+            //the question and its choices, from the question file
+            GameSetup.ShowOnHost(
+                question,
+                new[] { QuestionText1, QuestionText2, QuestionText3 },
+                new ButtonBase[] { Choice1, Choice2, Choice3, Choice4, Choice5 });
+
+            //the correct choice
+            answer = question.AnswerText(0);
         }
 
         private void MasterButton_Click(object sender, EventArgs e)
